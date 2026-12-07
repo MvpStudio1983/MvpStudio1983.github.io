@@ -96,7 +96,7 @@ h3 { font-size: 1.3rem; margin: 0 0 .55rem; }
   box-shadow: 0 34px 90px rgba(0,0,0,.52), 0 0 56px rgba(255,201,74,.16);
   transform: rotate(1deg);
 }
-.hero-art img { width: 100%; border-radius: 23px; }
+.hero-art img { width: 100%; height: auto; border-radius: 23px; }
 .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
 .button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: .76rem 1.2rem; border-radius: 999px; text-decoration: none; font-weight: 900; border: 1px solid transparent; transition: transform .18s ease, box-shadow .18s ease; }
 .button-primary { background: linear-gradient(180deg, #ff4d3e, var(--red)); color: #fff; border-color: #ffcf65; box-shadow: 0 14px 35px rgba(233,45,36,.27), inset 0 -3px 0 rgba(110,9,7,.38); }
