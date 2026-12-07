@@ -1,14 +1,136 @@
 <!doctype html>
 <html lang="pl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111827">
-<meta name="description" content="Ściemniacz — lokalna gra towarzyska dla 3–12 osób.">
-<title>Ściemniacz — gra towarzyska</title>
-<style>
-:root{color-scheme:dark;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#111827;color:#f8fafc}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:28px;background:radial-gradient(ellipse at 50% -15%,#4338a8 0,#20264b 38%,#111827 72%)}main{width:min(100%,760px)}.card{padding:clamp(28px,7vw,64px);border:1px solid #ffffff1c;border-radius:28px;background:#111827bf;box-shadow:0 28px 90px #05071380}.eyebrow{color:#a5b4fc;font-size:.78rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}h1{margin:14px 0;font-size:clamp(2.5rem,8vw,4.8rem);line-height:1;letter-spacing:-.055em}.lead{max-width:570px;margin:22px 0 30px;color:#cbd5e1;font-size:clamp(1.08rem,2.4vw,1.3rem);line-height:1.65}.actions{display:flex;flex-wrap:wrap;gap:12px}a{color:#c7d2fe;text-underline-offset:4px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:1px solid #ffffff32;border-radius:12px;font-weight:700;text-decoration:none}.primary{border-color:#a5b4fc;background:#818cf8;color:#111827}.button:hover{filter:brightness(1.12)}footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:28px;padding:0 8px;color:#94a3b8;font-size:.92rem}footer a{color:#c7d2fe}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ściemniacz – gra towarzyska na jeden telefon lub tablet</title>
+  <meta name="description" content="Ściemniacz to polska gra towarzyska dla 3–12 osób. Jedno urządzenie, szybkie rundy, blef, dedukcja i mnóstwo śmiechu. Pobierz grę z Google Play.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/">
+  <link rel="stylesheet" href="/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Ściemniacz – gra towarzyska na jeden telefon">
+  <meta property="og:description" content="Blefuj, obserwuj i odkryj, kto jest Ściemniaczem. Gra imprezowa dla 3–12 osób na jednym urządzeniu.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Ściemniacz",
+    "alternateName": "Ściemniacz – gra towarzyska",
+    "description": "Polska gra towarzyska oparta na blefie i dedukcji, przeznaczona dla 3–12 osób grających na jednym telefonie lub tablecie.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Android",
+    "inLanguage": ["pl", "en", "de", "fr", "es", "it"],
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"},
+    "installUrl": "https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult",
+    "url": "https://mvpstudio1983.github.io/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Czy do gry w Ściemniacza potrzeba kilku telefonów?","acceptedAnswer":{"@type":"Answer","text":"Nie. Cała rozgrywka odbywa się na jednym telefonie lub tablecie przekazywanym kolejnym graczom."}},
+      {"@type":"Question","name":"Ile osób może grać w Ściemniacza?","acceptedAnswer":{"@type":"Answer","text":"Ściemniacz jest przeznaczony dla grup od 3 do 12 osób."}},
+      {"@type":"Question","name":"Czy trzeba znać zasady gier dedukcyjnych?","acceptedAnswer":{"@type":"Answer","text":"Nie. Aplikacja prowadzi uczestników przez przygotowanie i kolejne etapy rundy."}},
+      {"@type":"Question","name":"Czy można grać na tablecie?","acceptedAnswer":{"@type":"Answer","text":"Tak. Układ gry jest przygotowany zarówno dla telefonów, jak i tabletów z Androidem."}}
+    ]
+  }
+  </script>
 </head>
-<body><main><section class="card" aria-labelledby="title"><div class="eyebrow">Gra towarzyska · 3–12 osób</div><h1 id="title">Ściemniacz</h1><p class="lead">Wspólna gra w blef i dedukcję na jednym urządzeniu. Odkrywajcie hasła, podawajcie skojarzenia i sprawdźcie, kto ukrywa swoją rolę.</p><div class="actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult">Zobacz w Google Play</a><a class="button" href="https://github.com/MvpStudio1983/-ciemniacz/blob/main/PRIVACY_POLICY.md">Polityka prywatności</a></div></section><footer><span>Deweloper: Wojciech Wola</span><a href="mailto:mvpstudio1983@gmail.com">mvpstudio1983@gmail.com</a></footer></main></body>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Główna nawigacja">
+      <a class="brand" href="/" aria-label="Ściemniacz – strona główna"><span class="brand-mark" aria-hidden="true">◈</span><span>Ściemniacz</span></a>
+      <div class="nav-links">
+        <a href="/jak-grac/">Jak grać</a>
+        <a href="/gra-towarzyska-na-impreze/">Na imprezę</a>
+        <a class="nav-download" href="#pobierz">Pobierz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Gra towarzyska na jeden telefon lub tablet</p>
+          <h1>Odkryj, kto naprawdę ściemnia.</h1>
+          <p class="lead">Ściemniacz to polska gra imprezowa dla 3–12 osób. Poznaj tajne hasło, improwizuj, słuchaj uważnie i nie daj się zdemaskować. Wystarczy jedno urządzenie z Androidem.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult" rel="noopener">Pobierz Ściemniacza</a>
+            <a class="button button-secondary" href="/jak-grac/">Poznaj zasady</a>
+          </div>
+          <div class="pill-row" aria-label="Najważniejsze cechy">
+            <span class="pill">3–12 graczy</span><span class="pill">jedno urządzenie</span><span class="pill">krótkie rundy</span><span class="pill">6 języków</span>
+          </div>
+        </div>
+        <div class="game-card" aria-label="Złota maska – symbol gry Ściemniacz">
+          <div class="mask" aria-hidden="true"></div>
+          <div class="card-label">Blef • dedukcja • dobra zabawa</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Proste wejście, dużo emocji</p>
+          <h2>Jak wygląda jedna runda?</h2>
+          <p>Nie potrzebujesz planszy, kart ani prowadzącego. Aplikacja przydziela role i prowadzi grupę przez kolejne etapy.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="number">1</span><h3>Poznaj swoją rolę</h3><p>Każdy gracz po kolei odkrywa kartę. Większość poznaje hasło, a Ściemniacz musi poradzić sobie bez niego.</p></article>
+          <article class="card"><span class="number">2</span><h3>Mów i obserwuj</h3><p>Uczestnicy odpowiadają tak, by potwierdzić znajomość hasła, ale nie zdradzić go osobie, która blefuje.</p></article>
+          <article class="card"><span class="number">3</span><h3>Głosuj</h3><p>Po dyskusji grupa typuje Ściemniacza. Punkty premiują trafną dedukcję, odważny blef i dobre wyczucie innych.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap grid-2">
+        <div class="section-head">
+          <p class="eyebrow">Na każdą okazję</p>
+          <h2>Gra, która rozkręca rozmowę</h2>
+          <p>Ściemniacz sprawdza się na domówce, wyjeździe, spotkaniu ze znajomymi i rodzinnym wieczorze. Zasady można wyjaśnić w kilka minut, a długość zabawy dopasować liczbą rund.</p>
+          <a class="button button-secondary" href="/gra-towarzyska-na-impreze/">Dlaczego działa na imprezie</a>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3>Bez przygotowań</h3><p>Uruchamiasz aplikację, wpisujesz imiona i zaczynasz. Wszystkie materiały potrzebne do gry są w telefonie.</p></article>
+          <article class="card"><h3>Dla małych i dużych grup</h3><p>Od kameralnych 3 osób po pełny stół 12 graczy. Ustawiasz liczbę Ściemniaczy i tempo rozgrywki.</p></article>
+          <article class="card"><h3>Na telefon i tablet</h3><p>Jedno urządzenie krąży między uczestnikami, więc nikt nie musi niczego instalować poza gospodarzem.</p></article>
+          <article class="card"><h3>Szybki start</h3><p>Aplikacja prowadzi grupę przez role, wypowiedzi i głosowanie, więc można zacząć bez długiego tłumaczenia zasad.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pobierz">
+      <div class="wrap download-box">
+        <div><p class="eyebrow">Dostępne w Google Play</p><h2>Pobierz Ściemniacza</h2><p>Klasyczna gra towarzyska dla znajomych i dorosłych jest dostępna na urządzenia z Androidem.</p></div>
+        <div class="actions">
+          <a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult" rel="noopener">Pobierz z Google Play</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Najczęstsze pytania</p><h2>Wszystko, co warto wiedzieć przed grą</h2></div>
+        <div class="faq">
+          <details><summary>Czy do gry potrzeba kilku telefonów?</summary><p>Nie. Cała grupa gra na jednym urządzeniu, które jest przekazywane kolejno uczestnikom.</p></details>
+          <details><summary>Ile osób może grać?</summary><p>Od 3 do 12 osób. Aplikacja pozwala dopasować liczbę graczy i liczbę Ściemniaczy.</p></details>
+          <details><summary>Czy trzeba znać podobne gry?</summary><p>Nie. Aplikacja prowadzi uczestników przez konfigurację, role, wypowiedzi i głosowanie.</p></details>
+          <details><summary>Czy można grać na tablecie?</summary><p>Tak. Większy ekran tabletu dobrze sprawdza się przy większej grupie, ale telefon z Androidem również wystarczy.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-grid"><span>© 2026 Ściemniacz · Wojciech Wola · <a href="mailto:mvpstudio1983@gmail.com">Kontakt</a></span><span><a href="/jak-grac/">Zasady</a> · <a href="/polityka-prywatnosci/">Prywatność</a> · <a href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult">Google Play</a></span></div></footer>
+</body>
 </html>
