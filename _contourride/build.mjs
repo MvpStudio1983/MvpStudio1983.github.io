@@ -138,7 +138,7 @@ function render(language, key) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${title}</title>
   <meta name="description" content="${description}">
-  <link rel="canonical" href="${url}">
+  ${language === 'pl' && key === 'home' ? '<meta name="google-site-verification" content="ZgZ03JBFTQxa0vkweUHmC1EJalXHgInArcWvalb57Pw">\n  ' : ''}<link rel="canonical" href="${url}">
   ${languages.map(code => `<link rel="alternate" hreflang="${code}" href="${pageUrl(code, key)}">`).join('\n  ')}
   <link rel="alternate" hreflang="x-default" href="${pageUrl('pl', key)}">
   <meta property="og:type" content="${key === 'home' ? 'website' : 'article'}">
