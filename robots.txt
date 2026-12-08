@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mvpstudio1983.github.io/Sciemniacz/sitemap.xml
+Sitemap: https://mvpstudio1983.github.io/ContourRide/sitemap.xml
