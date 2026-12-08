@@ -13,16 +13,22 @@ const origin = 'https://mvpstudio1983.github.io';
 const base = '/Sciemniacz/';
 const app = 'https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult';
 const languages = { pl, en, de, fr, es, it };
-const topics = ['home', 'rules', 'party', 'roles', 'words', 'three', 'device', 'categories', 'strategy'];
+const topics = [
+  'home', 'rules', 'party', 'roles', 'words', 'three', 'device', 'categories', 'strategy',
+  'largeGroup', 'offline', 'icebreaker',
+];
 const related = {
   rules: ['roles', 'words', 'strategy'],
-  party: ['three', 'device', 'rules'],
+  party: ['three', 'device', 'rules', 'largeGroup', 'icebreaker'],
   roles: ['rules', 'strategy', 'words'],
   words: ['categories', 'strategy', 'rules'],
-  three: ['rules', 'strategy', 'party'],
-  device: ['rules', 'party', 'three'],
+  three: ['rules', 'strategy', 'party', 'largeGroup'],
+  device: ['rules', 'party', 'three', 'offline'],
   categories: ['words', 'rules', 'party'],
   strategy: ['roles', 'words', 'rules'],
+  largeGroup: ['party', 'icebreaker', 'rules'],
+  offline: ['device', 'rules', 'words'],
+  icebreaker: ['largeGroup', 'party', 'rules'],
 };
 
 function escape(value) {
