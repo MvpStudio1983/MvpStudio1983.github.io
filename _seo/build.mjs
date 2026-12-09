@@ -12,6 +12,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://mvpstudio1983.github.io';
 const base = '/Sciemniacz/';
 const app = 'https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult';
+const favicon = '<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">';
 const languages = { pl, en, de, fr, es, it };
 const topics = [
   'home', 'rules', 'party', 'roles', 'words', 'three', 'device', 'categories', 'strategy',
@@ -132,7 +133,10 @@ function existingPage(path, language, topic) {
   html = html.replace(/<title>[^<]*<\/title>\s*<meta name="description" content="[^"]*">/,
     () => textMetadata(language, topic))
     .replace(/\n{3,}/g, '\n')
-    .replace(/styles\.css\?v=[^"]+/, 'styles.css?v=seo-20261208');
+    .replace(/styles\.css\?v=[^"]+/, 'styles.css?v=seo-20261208')
+    .replace(/<link rel="icon" [^>]+>/, favicon)
+    .replaceAll('href="' + app + '"', 'href="' + escape(play(language)) + '"')
+    .replaceAll('"installUrl": "' + app + '"', '"installUrl": "' + play(language) + '"');
   if (!html.includes('<!-- SEO metadata -->')) {
     html = html.replace(/^ *<(?:link rel="(?:canonical|alternate)"|meta (?:property="og:|name="twitter:card"))[^\n]*\n/gm, '')
       .replace('</head>', '<!-- SEO metadata --><!-- /SEO metadata -->\n</head>')
@@ -184,7 +188,7 @@ function generatedPage(language, topic) {
     '  ' + textMetadata(language, topic),
     '  <meta name="robots" content="index,follow,max-image-preview:large">',
     indentLines(metadata(language, topic), '  '),
-    '  <link rel="icon" href="' + base + 'assets/app-icon.png">',
+    '  ' + favicon,
     '  <link rel="stylesheet" href="' + base + 'styles.css?v=seo-20261208">',
     '  ' + (home ? jsonLd(application) : jsonLd(article) + '\n  ' + jsonLd(breadcrumbs)),
     '</head>',
