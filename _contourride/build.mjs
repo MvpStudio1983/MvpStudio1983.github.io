@@ -8,6 +8,20 @@ const origin = 'https://mvpstudio1983.github.io';
 const base = '/ContourRide/';
 const languages = Object.keys(copy);
 const products = { demo: '9mx1nxkztd6g', pro: '9pmhpnr9klxw' };
+const topicSections = {
+  guides: ['art', 'gpx', 'gravel', 'loops', 'edit'],
+  alternatives: ['komoot', 'rwgps', 'strava'],
+};
+const relatedTopics = {
+  art: ['komoot', 'loops', 'gpx'],
+  gpx: ['edit', 'rwgps', 'strava'],
+  gravel: ['loops', 'edit', 'gpx'],
+  loops: ['gravel', 'art', 'gpx'],
+  edit: ['gravel', 'rwgps', 'gpx'],
+  komoot: ['art', 'gpx', 'rwgps'],
+  rwgps: ['edit', 'gpx', 'komoot'],
+  strava: ['art', 'gpx', 'komoot'],
+};
 const releaseUrl = (product, language) => {
   const locale = language === 'pl' ? '?hl=pl-PL&gl=PL' : '?hl=en-US';
   return `https://apps.microsoft.com/detail/${products[product]}${locale}`;
@@ -33,12 +47,12 @@ function figure(language) {
   </figure>`;
 }
 
-function guideCards(language) {
+function topicCards(language, section, keys) {
   const { labels, pages } = copy[language];
-  return `<section class="section" aria-labelledby="guides">
-    <h2 id="guides">${labels.guides}</h2>
+  return `<section class="section" id="${section}" aria-labelledby="${section}-title">
+    <h2 id="${section}-title">${labels[section]}</h2>
     <div class="guide-grid">
-      ${['art', 'gpx'].map(key => `<a class="guide-card" href="${pagePath(language, key)}">
+      ${keys.map(key => `<a class="guide-card" href="${pagePath(language, key)}">
         <h3>${pages[key].nav}</h3>
         <p>${pages[key].teaser}</p>
         <span class="guide-arrow" aria-hidden="true">→</span>
@@ -80,11 +94,17 @@ function home(language, page) {
     <p class="requirements">${labels.requirements}</p>
   </section>
   ${editionComparison(language)}
-  ${guideCards(language)}`;
+  ${Object.entries(topicSections).map(([section, keys]) => topicCards(language, section, keys)).join('\n  ')}`;
 }
 
-function guide(language, page) {
-  const { labels } = copy[language];
+function guide(language, key) {
+  const { labels, pages } = copy[language];
+  const page = pages[key];
+  const sourceLinks = page.sources ? `
+    <section class="article-links" aria-labelledby="sources">
+      <h2 id="sources">${labels.sources}</h2>
+      <ul>${page.sources.map(([label, url]) => `<li><a href="${escape(url)}">${escape(label)}</a></li>`).join('')}</ul>
+    </section>` : '';
   return `<article class="guide">
     <div class="article-header">
       <a class="back" href="${pagePath(language, 'home')}">← ContourRide</a>
@@ -98,11 +118,15 @@ function guide(language, page) {
       </ol>
       <h2>${page.noteHeading}</h2>
       <p>${page.note}</p>
-    </section>
+    </section>${sourceLinks}
     <aside class="article-cta" aria-label="Microsoft Store">
       <h2>${labels.editions}</h2>
       ${actions(language)}
     </aside>
+    <nav class="article-links" aria-labelledby="related">
+      <h2 id="related">${labels.related}</h2>
+      <ul>${relatedTopics[key].map(topic => `<li><a href="${pagePath(language, topic)}">${pages[topic].nav}</a></li>`).join('')}</ul>
+    </nav>
   </article>`;
 }
 
@@ -159,13 +183,13 @@ function render(language, key) {
     <div class="shell header-layout">
       <a class="brand" href="${pagePath(language, 'home')}"><img src="${base}assets/icon.png" alt="" width="34" height="34">ContourRide</a>
       <nav aria-label="${labels.navigation}">
-        ${['art', 'gpx'].map(category => `<a href="${pagePath(language, category)}"${key === category ? ' aria-current="page"' : ''}>${pages[category].nav}</a>`).join('\n        ')}
+        ${Object.keys(topicSections).map(section => `<a href="${pagePath(language, 'home')}#${section}">${labels[section + 'Nav']}</a>`).join('\n        ')}
         <a class="language" href="${pagePath(otherLanguage, key)}" hreflang="${otherLanguage}" lang="${otherLanguage}">${otherLanguage === 'pl' ? 'Polski' : 'English'}</a>
       </nav>
     </div>
   </header>
   <main class="shell" id="main">
-    ${key === 'home' ? home(language, page) : guide(language, page)}
+    ${key === 'home' ? home(language, page) : guide(language, key)}
   </main>
   <footer class="site-footer">
     <div class="shell footer-layout"><span>ContourRide · MVPStudio1983</span><a href="${pagePath(language, 'home')}#microsoft-store">Microsoft Store</a></div>

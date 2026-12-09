@@ -1,3 +1,5 @@
+import { expansion } from './expansion.mjs';
+
 export const copy = {
   pl: {
     labels: {
@@ -8,6 +10,11 @@ export const copy = {
       editions: 'ContourRide Demo i Pro',
       routeModes: 'Trzy sposoby planowania trasy',
       guides: 'Poradniki planowania tras',
+      guidesNav: 'Poradniki',
+      alternatives: 'Porównania planerów tras',
+      alternativesNav: 'Porównania',
+      related: 'Powiązane tematy',
+      sources: 'Instrukcje producentów',
       requirements: 'Windows 10 lub 11 (x64). Wyznaczanie tras po drogach wymaga połączenia z internetem.',
     },
     image: {
@@ -66,6 +73,7 @@ export const copy = {
         noteHeading: 'Jak otworzyć istniejący plik GPX',
         note: 'Wybierz „Importuj GPX” na ekranie wyboru modelu albo w bibliotece. ContourRide otworzy ślad na mapie i zapisze go lokalnie. Sprawdzisz w ten sposób także plik otrzymany od innego rowerzysty.',
       },
+      ...expansion.pl,
     },
   },
   en: {
@@ -77,6 +85,11 @@ export const copy = {
       editions: 'ContourRide Demo and Pro',
       routeModes: 'Three ways to plan a ride',
       guides: 'Cycling route planning guides',
+      guidesNav: 'Guides',
+      alternatives: 'Route planner comparisons',
+      alternativesNav: 'Comparisons',
+      related: 'Related topics',
+      sources: 'Official help articles',
       requirements: 'Windows 10 or 11 (x64). An internet connection is required to calculate routes along roads.',
     },
     image: {
@@ -135,6 +148,7 @@ export const copy = {
         noteHeading: 'How to open an existing GPX file',
         note: 'Use the GPX import control on the planning screen or in the library. ContourRide opens the track on the map and saves it locally. You can use this to look at a track another rider shared with you.',
       },
+      ...expansion.en,
     },
   },
 };
