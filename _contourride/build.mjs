@@ -173,7 +173,7 @@ function render(language, key) {
   <meta property="og:image" content="${origin + base}assets/${image.file}">
   <meta property="og:image:alt" content="${escape(image.alt)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="${base}assets/icon.png" type="image/png">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="${base}styles.css">
   <script type="application/ld+json">${JSON.stringify(structuredData).replaceAll('<', '\\u003c')}</script>
 </head>
