@@ -21,8 +21,8 @@ const topics = [
 const related = {
   rules: ['roles', 'words', 'strategy'],
   party: ['three', 'device', 'rules', 'largeGroup', 'icebreaker'],
-  roles: ['rules', 'strategy', 'words'],
-  words: ['categories', 'strategy', 'rules'],
+  roles: ['words', 'rules', 'three', 'offline'],
+  words: ['roles', 'categories', 'strategy', 'rules'],
   three: ['rules', 'strategy', 'party', 'largeGroup'],
   device: ['rules', 'party', 'three', 'offline'],
   categories: ['words', 'rules', 'party'],
@@ -122,6 +122,19 @@ function indentLines(content, indent) {
     .map(line => indent + line).join('\n');
 }
 
+function wordTables(groups) {
+  return groups.map(([category, entries]) => [
+    '      <table class="word-table">',
+    '        <caption>' + escape(category) + '</caption>',
+    '        <thead><tr><th scope="col">Tajne hasło</th><th scope="col">Podpowiedź dla impostora</th></tr></thead>',
+    '        <tbody>',
+    ...entries.map(([word, hint]) =>
+      '          <tr><th scope="row">' + escape(word) + '</th><td>' + escape(hint) + '</td></tr>'),
+    '        </tbody>',
+    '      </table>',
+  ].join('\n')).join('\n');
+}
+
 function replaceMarked(html, name, content, indent) {
   const pattern = new RegExp('^ *<!-- SEO ' + name + ' -->[\\s\\S]*?<!-- /SEO ' + name + ' -->', 'm');
   const block = ['<!-- SEO ' + name + ' -->', content, '<!-- /SEO ' + name + ' -->'].join('\n');
@@ -149,9 +162,10 @@ function existingPage(path, language, topic) {
 }
 
 function generatedPage(language, topic) {
-  const { name, nav, pages } = languages[language];
+  const { name, nav, pages, wordLists } = languages[language];
   const [, title, description, heading, ...sections] = pages[topic];
   const home = topic === 'home';
+  const showWordList = topic === 'words' && Boolean(wordLists);
   const homeUrl = canonical(language, 'home');
   const url = canonical(language, topic);
   const breadcrumbs = {
@@ -208,12 +222,14 @@ function generatedPage(language, topic) {
     '          <h1>' + escape(heading) + '</h1>',
     '          <p class="lead">' + escape(description) + '</p>',
     '          <div class="actions"><a class="button button-primary" href="' + escape(play(language)) + '">Google Play</a>' +
-      (home ? ' <a class="button button-secondary" href="' + route(language, 'rules') + '">' + escape(nav.rules) + '</a>' : '') + '</div>',
+      (home ? ' <a class="button button-secondary" href="' + route(language, 'rules') + '">' + escape(nav.rules) + '</a>' : '') +
+      (showWordList ? ' <a class="button button-secondary" href="#lista-hasel">Zobacz listę haseł</a>' : '') + '</div>',
     '        </div>',
     home ? '        <figure class="photo-frame square-frame"><img src="' + imageFor(language) + '" width="900" height="900" alt="' + escape(nav.image) + '"></figure>' : '',
     '      </div>',
     '    </section>',
     '    <article class="section section-alt"><div class="wrap prose">',
+    showWordList ? '      <h2 id="lista-hasel">48 przykładowych haseł z podpowiedziami</h2>\n' + wordTables(wordLists) : '',
     sectionList,
     '    </div></article>',
     indentLines(navigation(language, topic), '    '),
@@ -242,13 +258,14 @@ for (const language of Object.keys(languages)) {
   }
 }
 
+const sitemapUrls = [...urls, origin + base + 'polityka-prywatnosci/', origin + base + 'en/privacy/'];
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...[...urls, origin + base + 'polityka-prywatnosci/', origin + base + 'en/privacy/'].map(url =>
-    '  <url><loc>' + url + '</loc></url>'),
+  ...sitemapUrls.map(url => '  <url><loc>' + url + '</loc></url>'),
   '</urlset>',
   '',
 ].join('\n');
 writeFileSync(join(root, 'Sciemniacz', 'sitemap.xml'), sitemap);
 writeFileSync(join(root, 'sitemap.xml'), sitemap);
+writeFileSync(join(root, 'Sciemniacz', 'sitemap.txt'), sitemapUrls.join('\n') + '\n');

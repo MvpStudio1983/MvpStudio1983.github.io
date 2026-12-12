@@ -177,6 +177,12 @@ details p { color: var(--muted); margin-bottom: .2rem; }
 .prose h2 { margin-top: 2.5rem; }
 .prose h3 { margin-top: 1.8rem; }
 .prose li { margin-bottom: .45rem; color: var(--muted); }
+.word-table { width: 100%; margin: 0 0 1.75rem; border-collapse: collapse; text-align: left; }
+.word-table caption { margin-bottom: .55rem; color: var(--gold-soft); font-weight: 800; text-align: left; }
+.word-table th, .word-table td { padding: .5rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.word-table thead th { color: var(--gold-soft); }
+.word-table td { color: var(--muted); }
+#lista-hasel { scroll-margin-top: 6rem; }
 .breadcrumbs { padding-top: 1.25rem; color: var(--muted); font-size: .9rem; }
 .breadcrumbs a { text-decoration: none; }
 .page-hero { position: relative; padding: clamp(3rem, 8vw, 6rem) 0 3rem; overflow: hidden; }
