@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://mvpstudio1983.github.io/Sciemniacz/sitemap.xml
 Sitemap: https://mvpstudio1983.github.io/Sciemniacz/sitemap.txt
 Sitemap: https://mvpstudio1983.github.io/ContourRide/sitemap.xml
+Sitemap: https://mvpstudio1983.github.io/ContourRide/sitemap.txt

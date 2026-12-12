@@ -1,4 +1,8 @@
 import { expansion } from './expansion.mjs';
+import { gpxTopics } from './gpx-topics.mjs';
+import { french } from './fr.mjs';
+import { spanish } from './es.mjs';
+import { german } from './de.mjs';
 
 export const copy = {
   pl: {
@@ -6,6 +10,7 @@ export const copy = {
       demo: 'Pobierz bezpłatne Demo',
       pro: 'Zobacz Pro w Microsoft Store',
       navigation: 'Nawigacja główna',
+      languages: 'Język strony',
       skip: 'Przejdź do treści',
       editions: 'ContourRide Demo i Pro',
       routeModes: 'Trzy sposoby planowania trasy',
@@ -74,6 +79,7 @@ export const copy = {
         note: 'Wybierz „Importuj GPX” na ekranie wyboru modelu albo w bibliotece. ContourRide otworzy ślad na mapie i zapisze go lokalnie. Sprawdzisz w ten sposób także plik otrzymany od innego rowerzysty.',
       },
       ...expansion.pl,
+      ...gpxTopics.pl,
     },
   },
   en: {
@@ -81,6 +87,7 @@ export const copy = {
       demo: 'Get the free Demo',
       pro: 'View Pro in the Microsoft Store',
       navigation: 'Main navigation',
+      languages: 'Website language',
       skip: 'Skip to content',
       editions: 'ContourRide Demo and Pro',
       routeModes: 'Three ways to plan a ride',
@@ -109,10 +116,10 @@ export const copy = {
     pages: {
       home: {
         path: 'en/',
-        title: 'ContourRide – Cycling Route Planner for Windows',
-        description: 'Plan bicycle routes on Windows 10 and 11. Fit a drawing to roads, plan through waypoints, and export GPX with Pro. Get Demo from the Microsoft Store.',
+        title: 'Cycling Route Planner for Windows with GPX | ContourRide',
+        description: 'Plan bike routes on Windows, open GPX tracks from Komoot, and edit a section on the map. Export routes with ContourRide Pro.',
         heading: 'Cycling route planner for Windows',
-        lead: 'Turn a drawing into a ride, plan through points on a map, or find an out-and-back route. Get ContourRide from the Microsoft Store.',
+        lead: 'Design a route from a sketch or waypoints, or open a GPX track from Komoot and review it on your PC. ContourRide is available in the Microsoft Store.',
       },
       art: {
         path: 'en/cycling-gps-art/',
@@ -133,15 +140,15 @@ export const copy = {
       },
       gpx: {
         path: 'en/gpx-cycling-route-planner/',
-        title: 'GPX Cycling Route Planner for Windows | ContourRide',
-        description: 'Plan a bike route on your PC, import GPX files in ContourRide Demo or Pro, and export a finished route to a compatible device with Pro.',
-        heading: 'Plan and export a GPX bike route on Windows',
-        nav: 'GPX bike routes',
-        teaser: 'Plan on your PC, then transfer the track to a compatible device.',
-        lead: 'A GPX file lets you move a planned cycling route from your PC to a compatible app or GPS device. ContourRide Demo and Pro can import GPX files. Pro adds export.',
+        title: 'Create a GPX Cycling Route on Windows | ContourRide',
+        description: 'Create a GPX bike route from map waypoints or a drawing. Review the track on Windows and export it to your GPS with ContourRide Pro.',
+        heading: 'How to create a GPX cycling route on Windows',
+        nav: 'Create a GPX bike route',
+        teaser: 'Plan a ride on your PC and save the track for a compatible GPS.',
+        lead: 'Create a route from waypoints on a map, an out-and-back plan, or a drawing. Save the finished ride as a GPX track to transfer it to a compatible app or GPS device.',
         stepsHeading: 'How to create and export a route',
         steps: [
-          ['Pick a planning mode', 'Build a loop from an outline, plot a route through waypoints, or plan an out-and-back ride. Choose a road, gravel, or MTB profile.'],
+          ['Pick a planning mode', 'Use waypoints when the ride must go through specific places, such as a bridge or the entrance to a greenway. Use an outline to design a shaped loop or the out-and-back mode to return to the start. Choose a road, gravel, or MTB profile.'],
           ['Check the track', 'Review the distance and route on the map. For outline or point-to-point routes, choose anchors A and B to recalculate a specific section.'],
           ['Export in ContourRide Pro', 'Export GPX from the results screen or the library. Then open the file in your GPX-compatible app or device.'],
         ],
@@ -149,6 +156,10 @@ export const copy = {
         note: 'Use the GPX import control on the planning screen or in the library. ContourRide opens the track on the map and saves it locally. You can use this to look at a track another rider shared with you.',
       },
       ...expansion.en,
+      ...gpxTopics.en,
     },
   },
+  fr: french,
+  es: spanish,
+  de: german,
 };

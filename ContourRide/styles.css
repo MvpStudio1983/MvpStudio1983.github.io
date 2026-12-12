@@ -35,7 +35,8 @@ img { display: block; max-width: 100%; }
 .site-header nav { display: flex; align-items: center; gap: .25rem 1.4rem; flex-wrap: wrap; }
 .site-header nav a { display: inline-block; padding-block: .25rem; font-size: .92rem; color: #e2eee3; text-decoration: none; }
 .site-header nav a:hover { color: var(--white); text-decoration: underline; }
-.site-header .language { color: var(--amber); }
+.site-header .language-nav { column-gap: .85rem; }
+.language-nav span { font-size: .92rem; color: var(--amber); }
 
 .hero { display: grid; grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr); gap: clamp(1.7rem, 4vw, 4rem); align-items: center; padding-block: clamp(3rem, 7vw, 6.5rem); }
 .platform { margin-bottom: 1.15rem; color: var(--green); font-size: .9rem; font-weight: 740; }

@@ -8,23 +8,32 @@ const origin = 'https://mvpstudio1983.github.io';
 const base = '/ContourRide/';
 const languages = Object.keys(copy);
 const products = { demo: '9mx1nxkztd6g', pro: '9pmhpnr9klxw' };
+const localeDetails = {
+  pl: ['Polski', 'pl-PL', 'PL'],
+  en: ['English', 'en-US'],
+  fr: ['Français', 'fr-FR'],
+  es: ['Español', 'es-ES'],
+  de: ['Deutsch', 'de-DE'],
+};
 const topicSections = {
-  guides: ['art', 'gpx', 'gravel', 'loops', 'edit'],
+  guides: ['gpx', 'komootGpx', 'device', 'edit', 'art', 'gravel', 'loops'],
   alternatives: ['komoot', 'rwgps', 'strava'],
 };
 const relatedTopics = {
   art: ['komoot', 'loops', 'gpx'],
-  gpx: ['edit', 'rwgps', 'strava'],
+  gpx: ['komootGpx', 'edit', 'device'],
   gravel: ['loops', 'edit', 'gpx'],
   loops: ['gravel', 'art', 'gpx'],
-  edit: ['gravel', 'rwgps', 'gpx'],
-  komoot: ['art', 'gpx', 'rwgps'],
+  edit: ['komootGpx', 'gpx', 'device'],
+  komoot: ['komootGpx', 'art', 'gpx'],
+  komootGpx: ['edit', 'device', 'komoot'],
+  device: ['gpx', 'komootGpx', 'edit'],
   rwgps: ['edit', 'gpx', 'komoot'],
   strava: ['art', 'gpx', 'komoot'],
 };
 const releaseUrl = (product, language) => {
-  const locale = language === 'pl' ? '?hl=pl-PL&gl=PL' : '?hl=en-US';
-  return `https://apps.microsoft.com/detail/${products[product]}${locale}`;
+  const [, locale, market] = localeDetails[language];
+  return `https://apps.microsoft.com/detail/${products[product]}?hl=${locale}${market ? '&gl=' + market : ''}`;
 };
 const pagePath = (language, key) => base + copy[language].pages[key].path;
 const pageUrl = (language, key) => origin + pagePath(language, key);
@@ -52,7 +61,7 @@ function topicCards(language, section, keys) {
   return `<section class="section" id="${section}" aria-labelledby="${section}-title">
     <h2 id="${section}-title">${labels[section]}</h2>
     <div class="guide-grid">
-      ${keys.map(key => `<a class="guide-card" href="${pagePath(language, key)}">
+      ${keys.filter(key => pages[key]).map(key => `<a class="guide-card" href="${pagePath(language, key)}">
         <h3>${pages[key].nav}</h3>
         <p>${pages[key].teaser}</p>
         <span class="guide-arrow" aria-hidden="true">→</span>
@@ -120,12 +129,12 @@ function guide(language, key) {
       <p>${page.note}</p>
     </section>${sourceLinks}
     <aside class="article-cta" aria-label="Microsoft Store">
-      <h2>${labels.editions}</h2>
+      <h2>${labels.editions}</h2>${labels.appLanguage ? `\n      <p class="requirements">${labels.appLanguage}</p>` : ''}
       ${actions(language)}
     </aside>
     <nav class="article-links" aria-labelledby="related">
       <h2 id="related">${labels.related}</h2>
-      <ul>${relatedTopics[key].map(topic => `<li><a href="${pagePath(language, topic)}">${pages[topic].nav}</a></li>`).join('')}</ul>
+      <ul>${relatedTopics[key].filter(topic => pages[topic]).map(topic => `<li><a href="${pagePath(language, topic)}">${pages[topic].nav}</a></li>`).join('')}</ul>
     </nav>
   </article>`;
 }
@@ -134,7 +143,8 @@ function render(language, key) {
   const { labels, pages, image } = copy[language];
   const page = pages[key];
   const url = pageUrl(language, key);
-  const otherLanguage = language === 'pl' ? 'en' : 'pl';
+  const alternateLanguages = languages.filter(code => copy[code].pages[key]);
+  const defaultLanguage = alternateLanguages.includes('en') ? 'en' : alternateLanguages[0];
   const title = escape(page.title);
   const description = escape(page.description);
   const structuredData = key === 'home' ? {
@@ -163,8 +173,8 @@ function render(language, key) {
   <title>${title}</title>
   <meta name="description" content="${description}">
   ${language === 'pl' && key === 'home' ? '<meta name="google-site-verification" content="ZgZ03JBFTQxa0vkweUHmC1EJalXHgInArcWvalb57Pw">\n  ' : ''}<link rel="canonical" href="${url}">
-  ${languages.map(code => `<link rel="alternate" hreflang="${code}" href="${pageUrl(code, key)}">`).join('\n  ')}
-  <link rel="alternate" hreflang="x-default" href="${pageUrl('pl', key)}">
+  ${alternateLanguages.map(code => `<link rel="alternate" hreflang="${code}" href="${pageUrl(code, key)}">`).join('\n  ')}
+  <link rel="alternate" hreflang="x-default" href="${pageUrl(defaultLanguage, key)}">
   <meta property="og:type" content="${key === 'home' ? 'website' : 'article'}">
   <meta property="og:site_name" content="ContourRide">
   <meta property="og:title" content="${title}">
@@ -173,7 +183,7 @@ function render(language, key) {
   <meta property="og:image" content="${origin + base}assets/${image.file}">
   <meta property="og:image:alt" content="${escape(image.alt)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
+  <link rel="icon" href="${base}assets/icon.png" type="image/png">
   <link rel="stylesheet" href="${base}styles.css">
   <script type="application/ld+json">${JSON.stringify(structuredData).replaceAll('<', '\\u003c')}</script>
 </head>
@@ -184,7 +194,11 @@ function render(language, key) {
       <a class="brand" href="${pagePath(language, 'home')}"><img src="${base}assets/icon.png" alt="" width="34" height="34">ContourRide</a>
       <nav aria-label="${labels.navigation}">
         ${Object.keys(topicSections).map(section => `<a href="${pagePath(language, 'home')}#${section}">${labels[section + 'Nav']}</a>`).join('\n        ')}
-        <a class="language" href="${pagePath(otherLanguage, key)}" hreflang="${otherLanguage}" lang="${otherLanguage}">${otherLanguage === 'pl' ? 'Polski' : 'English'}</a>
+      </nav>
+      <nav class="language-nav" aria-label="${labels.languages}">
+        ${languages.map(code => code === language
+          ? `<span aria-current="true">${localeDetails[code][0]}</span>`
+          : `<a href="${pagePath(code, copy[code].pages[key] ? key : 'home')}" hreflang="${code}" lang="${code}">${localeDetails[code][0]}</a>`).join('\n        ')}
       </nav>
     </div>
   </header>
@@ -214,5 +228,6 @@ await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-
 ${entries.map(url => `  <url><loc>${url}</loc></url>`).join('\n')}
 </urlset>
 `);
+await writeFile(join(output, 'sitemap.txt'), entries.join('\n') + '\n');
 await readFile(join(output, 'styles.css'));
 console.log(`Built ${entries.length} ContourRide pages.`);

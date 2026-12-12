@@ -9,7 +9,10 @@
   <link rel="canonical" href="https://mvpstudio1983.github.io/ContourRide/">
   <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/ContourRide/">
   <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/ContourRide/en/">
-  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/ContourRide/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/ContourRide/fr/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/ContourRide/es/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/ContourRide/de/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/ContourRide/en/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ContourRide">
   <meta property="og:title" content="ContourRide – planer tras rowerowych na Windows">
@@ -18,7 +21,7 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/ContourRide/assets/contourride-windows-pl.png">
   <meta property="og:image:alt" content="ContourRide Pro na Windows. Edytor fragmentu trasy rowerowej na mapie Warszawy.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
+  <link rel="icon" href="/ContourRide/assets/icon.png" type="image/png">
   <link rel="stylesheet" href="/ContourRide/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ContourRide","url":"https://mvpstudio1983.github.io/ContourRide/","operatingSystem":"Windows 10, Windows 11","applicationCategory":"TravelApplication","description":"Zaplanuj trasy rowerowe na Windows 10 i 11. Dopasuj rysunek do dróg, wybierz profil szosa, gravel lub MTB i eksportuj GPX w Pro. Pobierz Demo z Microsoft Store.","screenshot":"https://mvpstudio1983.github.io/ContourRide/assets/contourride-windows-pl.png","downloadUrl":"https://apps.microsoft.com/detail/9mx1nxkztd6g?hl=pl-PL&gl=PL"}</script>
 </head>
@@ -30,7 +33,13 @@
       <nav aria-label="Nawigacja główna">
         <a href="/ContourRide/#guides">Poradniki</a>
         <a href="/ContourRide/#alternatives">Porównania</a>
-        <a class="language" href="/ContourRide/en/" hreflang="en" lang="en">English</a>
+      </nav>
+      <nav class="language-nav" aria-label="Język strony">
+        <span aria-current="true">Polski</span>
+        <a href="/ContourRide/en/" hreflang="en" lang="en">English</a>
+        <a href="/ContourRide/fr/" hreflang="fr" lang="fr">Français</a>
+        <a href="/ContourRide/es/" hreflang="es" lang="es">Español</a>
+        <a href="/ContourRide/de/" hreflang="de" lang="de">Deutsch</a>
       </nav>
     </div>
   </header>
@@ -77,14 +86,29 @@
   <section class="section" id="guides" aria-labelledby="guides-title">
     <h2 id="guides-title">Poradniki planowania tras</h2>
     <div class="guide-grid">
-      <a class="guide-card" href="/ContourRide/gps-art-rowerem/">
-        <h3>GPS art rowerem</h3>
-        <p>Zamień serce, gwiazdę lub własny szkic w pętlę po drogach.</p>
-        <span class="guide-arrow" aria-hidden="true">→</span>
-      </a>
-<a class="guide-card" href="/ContourRide/planowanie-tras-rowerowych-gpx/">
+      <a class="guide-card" href="/ContourRide/planowanie-tras-rowerowych-gpx/">
         <h3>Trasy rowerowe GPX</h3>
         <p>Zaplanuj przejazd na komputerze i przenieś ślad do zgodnej nawigacji.</p>
+        <span class="guide-arrow" aria-hidden="true">→</span>
+      </a>
+<a class="guide-card" href="/ContourRide/komoot-eksport-import-gpx/">
+        <h3>Komoot: eksport i import GPX</h3>
+        <p>Pobierz trasę z Komoot, sprawdź ślad na mapie i zapisz wersję po korekcie.</p>
+        <span class="guide-arrow" aria-hidden="true">→</span>
+      </a>
+<a class="guide-card" href="/ContourRide/trasa-gpx-garmin-wahoo/">
+        <h3>GPX na Garmin i Wahoo</h3>
+        <p>Przenieś trasę z komputera do zgodnego licznika GPS.</p>
+        <span class="guide-arrow" aria-hidden="true">→</span>
+      </a>
+<a class="guide-card" href="/ContourRide/edycja-odcinka-trasy-rowerowej/">
+        <h3>Ręczna edycja trasy</h3>
+        <p>Wyznacz objazd, przeliczając odcinek między dwiema kotwicami.</p>
+        <span class="guide-arrow" aria-hidden="true">→</span>
+      </a>
+<a class="guide-card" href="/ContourRide/gps-art-rowerem/">
+        <h3>GPS art rowerem</h3>
+        <p>Zamień serce, gwiazdę lub własny szkic w pętlę po drogach.</p>
         <span class="guide-arrow" aria-hidden="true">→</span>
       </a>
 <a class="guide-card" href="/ContourRide/planer-tras-gravelowych/">
@@ -95,11 +119,6 @@
 <a class="guide-card" href="/ContourRide/petla-rowerowa-tam-i-z-powrotem/">
         <h3>Pętla rowerowa i powrót</h3>
         <p>Wybierz punkt nawrotu i zdecyduj, którędy wrócisz.</p>
-        <span class="guide-arrow" aria-hidden="true">→</span>
-      </a>
-<a class="guide-card" href="/ContourRide/edycja-odcinka-trasy-rowerowej/">
-        <h3>Ręczna edycja trasy</h3>
-        <p>Wyznacz objazd, przeliczając odcinek między dwiema kotwicami.</p>
         <span class="guide-arrow" aria-hidden="true">→</span>
       </a>
     </div>
