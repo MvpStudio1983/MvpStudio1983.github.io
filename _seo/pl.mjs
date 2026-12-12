@@ -7,6 +7,10 @@ export default {
     rules: 'Jak grać', guides: 'Poradniki do gry', related: 'Przeczytaj też',
     download: 'Pobierz', privacy: 'Prywatność', languages: 'Wersje językowe',
     breadcrumbs: 'Ścieżka nawigacji', image: 'Ściemniacz na tablecie',
+    wordList: {
+      id: 'lista-hasel', jump: 'Zobacz listę haseł', title: '48 przykładowych haseł z podpowiedziami',
+      word: 'Tajne hasło', hint: 'Podpowiedź dla impostora',
+    },
   },
   wordLists: [
     ['Jedzenie i napoje', [

@@ -48,7 +48,8 @@ function canonical(language, topic) {
 }
 
 function imageFor(language) {
-  return base + 'assets/' + ({ pl: 'hero-pl.png', en: 'hero-en.png' }[language] ?? 'app-showcase.jpg');
+  const { image } = languages[language];
+  return base + 'assets/' + (image?.file ?? { pl: 'hero-pl.png', en: 'hero-en.png' }[language] ?? 'app-showcase.jpg');
 }
 
 function play(language) {
@@ -122,11 +123,11 @@ function indentLines(content, indent) {
     .map(line => indent + line).join('\n');
 }
 
-function wordTables(groups) {
+function wordTables(groups, labels) {
   return groups.map(([category, entries]) => [
     '      <table class="word-table">',
     '        <caption>' + escape(category) + '</caption>',
-    '        <thead><tr><th scope="col">Tajne hasło</th><th scope="col">Podpowiedź dla impostora</th></tr></thead>',
+    '        <thead><tr><th scope="col">' + escape(labels.word) + '</th><th scope="col">' + escape(labels.hint) + '</th></tr></thead>',
     '        <tbody>',
     ...entries.map(([word, hint]) =>
       '          <tr><th scope="row">' + escape(word) + '</th><td>' + escape(hint) + '</td></tr>'),
@@ -162,10 +163,14 @@ function existingPage(path, language, topic) {
 }
 
 function generatedPage(language, topic) {
-  const { name, nav, pages, wordLists } = languages[language];
+  const { name, nav, pages, wordLists, image } = languages[language];
   const [, title, description, heading, ...sections] = pages[topic];
   const home = topic === 'home';
   const showWordList = topic === 'words' && Boolean(wordLists);
+  const wordsNav = nav.wordList;
+  const homeGuide = wordLists ? 'roles' : 'rules';
+  const homeGuideLabel = wordLists ? pages.roles[3] : nav.rules;
+  const imageSize = image?.size ?? 900;
   const homeUrl = canonical(language, 'home');
   const url = canonical(language, topic);
   const breadcrumbs = {
@@ -222,21 +227,23 @@ function generatedPage(language, topic) {
     '          <h1>' + escape(heading) + '</h1>',
     '          <p class="lead">' + escape(description) + '</p>',
     '          <div class="actions"><a class="button button-primary" href="' + escape(play(language)) + '">Google Play</a>' +
-      (home ? ' <a class="button button-secondary" href="' + route(language, 'rules') + '">' + escape(nav.rules) + '</a>' : '') +
-      (showWordList ? ' <a class="button button-secondary" href="#lista-hasel">Zobacz listę haseł</a>' : '') + '</div>',
+      (home ? ' <a class="button button-secondary" href="' + route(language, homeGuide) + '">' + escape(homeGuideLabel) + '</a>' : '') +
+      (showWordList ? ' <a class="button button-secondary" href="#' + escape(wordsNav.id) + '">' + escape(wordsNav.jump) + '</a>' : '') + '</div>',
     '        </div>',
-    home ? '        <figure class="photo-frame square-frame"><img src="' + imageFor(language) + '" width="900" height="900" alt="' + escape(nav.image) + '"></figure>' : '',
+    home ? '        <figure class="photo-frame square-frame"><img src="' + imageFor(language) + '" width="' + imageSize +
+      '" height="' + imageSize + '" alt="' + escape(nav.image) + '"></figure>' : '',
     '      </div>',
     '    </section>',
     '    <article class="section section-alt"><div class="wrap prose">',
-    showWordList ? '      <h2 id="lista-hasel">48 przykładowych haseł z podpowiedziami</h2>\n' + wordTables(wordLists) : '',
+    showWordList ? '      <h2 class="word-list-heading" id="' + escape(wordsNav.id) + '">' + escape(wordsNav.title) +
+      '</h2>\n' + wordTables(wordLists, wordsNav) : '',
     sectionList,
     '    </div></article>',
     indentLines(navigation(language, topic), '    '),
     '  </main>',
     '  <footer class="site-footer">',
     '    <div class="wrap footer-grid"><span>' + escape(name) + ' · MvpStudio1983</span><a href="' +
-      privacy + '">' + escape(nav.privacy) + '</a></div>',
+      privacy + '"' + (nav.privacyLanguage ? ' hreflang="' + escape(nav.privacyLanguage) + '"' : '') + '>' + escape(nav.privacy) + '</a></div>',
     indentLines(languageNavigation(language, topic), '    '),
     '  </footer>',
     '</body>',

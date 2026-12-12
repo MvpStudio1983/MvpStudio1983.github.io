@@ -182,7 +182,7 @@ details p { color: var(--muted); margin-bottom: .2rem; }
 .word-table th, .word-table td { padding: .5rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .word-table thead th { color: var(--gold-soft); }
 .word-table td { color: var(--muted); }
-#lista-hasel { scroll-margin-top: 6rem; }
+.word-list-heading { scroll-margin-top: 6rem; }
 .breadcrumbs { padding-top: 1.25rem; color: var(--muted); font-size: .9rem; }
 .breadcrumbs a { text-decoration: none; }
 .page-hero { position: relative; padding: clamp(3rem, 8vw, 6rem) 0 3rem; overflow: hidden; }
