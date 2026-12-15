@@ -77,7 +77,6 @@ img { display: block; max-width: 100%; height: auto; }
 .prose ol, .prose ul, .related ul { padding-inline-start: 1.35rem; }
 .prose li, .related li { margin-block: .4rem; }
 .prose .app-figure { margin-block: 1.3rem; }
-.app-figure img.config-preview { aspect-ratio: 1386 / 440; object-fit: cover; object-position: top; }
 .guide-cta { padding: clamp(1.2rem, 3vw, 2rem); margin-block: 2rem; border-radius: .55rem; background: #e7f2f2; }
 .site-footer { color: var(--muted); background: white; border-top: 1px solid var(--line); }
 
