@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Optymalizacja rozkroju profili stalowych | ProfileCUT</title>
-  <meta name="description" content="Planuj rozkrój profili stalowych w ProfileCUT. Wczytaj zestawienie detali, uwzględnij rzaz piły i odcinki z magazynu, sprawdź plan cięcia prętów.">
+  <meta name="description" content="Planuj rozkrój profili stalowych w ProfileCUT. Zobacz, jak wykorzystać resztki po cięciu i w kilku krokach podłączyć wspólny magazyn odpadów SQLite.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="TECHNOLOG">
   <meta property="og:title" content="Optymalizacja rozkroju profili stalowych | ProfileCUT">
-  <meta property="og:description" content="Planuj rozkrój profili stalowych w ProfileCUT. Wczytaj zestawienie detali, uwzględnij rzaz piły i odcinki z magazynu, sprawdź plan cięcia prętów.">
+  <meta property="og:description" content="Planuj rozkrój profili stalowych w ProfileCUT. Zobacz, jak wykorzystać resztki po cięciu i w kilku krokach podłączyć wspólny magazyn odpadów SQLite.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg">
   <meta property="og:image:width" content="1386">
@@ -27,7 +27,7 @@
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/",
         "name": "Optymalizacja rozkroju profili stalowych | ProfileCUT",
-        "description": "Planuj rozkrój profili stalowych w ProfileCUT. Wczytaj zestawienie detali, uwzględnij rzaz piły i odcinki z magazynu, sprawdź plan cięcia prętów.",
+        "description": "Planuj rozkrój profili stalowych w ProfileCUT. Zobacz, jak wykorzystać resztki po cięciu i w kilku krokach podłączyć wspólny magazyn odpadów SQLite.",
         "inLanguage": "pl",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -78,6 +78,10 @@
         </nav>
         <h1>Optymalizacja rozkroju profili stalowych</h1>
         <p class="lead">ProfileCUT układa detale na prętach, rurach i profilach dostępnych w magazynie. Przy obliczaniu planu uwzględnia długości handlowe, liczbę sztuk, rzaz piły, naddatki na końcach i odcinki z poprzednich zleceń.</p>
+        <nav class="actions" aria-label="Przejdź do opisu magazynu">
+          <a href="#magazyn-odpadow">Jak działa magazyn odpadów</a>
+          <a href="#baza-sqlite">Jak skonfigurować bazę SQLite</a>
+        </nav>
       </header>
       <figure class="app-figure">
         <a href="/Technolog/assets/profilecut-plan-rozkroju.jpg" aria-label="Powiększ zrzut. Plan cięcia przykładowych profili RHS z podziałem detali na pręty i podsumowaniem rozkroju"><img src="/Technolog/assets/profilecut-plan-rozkroju.jpg" width="1386" height="863" alt="Plan cięcia przykładowych profili RHS z podziałem detali na pręty i podsumowaniem rozkroju" fetchpriority="high"></a>
@@ -91,15 +95,36 @@
           <li>Dodaj dostępne pręty o długościach handlowych, np. 6000 i 3000 mm. Ustaw szerokość rzazu i naddatki na końcach.</li>
           <li>Przelicz plan. Sprawdź układ detali na każdym pręcie, zużycie materiału i długości pozostałych odcinków przed przekazaniem zestawienia operatorowi. Plan można zapisać jako XLSX lub CSV oraz wydrukować.</li>
         </ol>
+        <p>Przykładowa rama ma pozycje długości 1250, 860, 540 i 315 mm. Przy rzazie 2 mm i naddatku 5 mm na każdym końcu wykorzystanie materiału w pokazanym planie wyniosło 92%, a jeden odcinek pozostał do wykorzystania.</p>
         <figure class="app-figure">
           <a href="/Technolog/assets/profilecut-lista-detali.jpg" aria-label="Powiększ zrzut. ProfileCUT z listą czterech pozycji ramy, ich długościami, ilościami i kątami cięcia"><img src="/Technolog/assets/profilecut-lista-detali.jpg" width="1386" height="863" alt="ProfileCUT z listą czterech pozycji ramy, ich długościami, ilościami i kątami cięcia" loading="lazy" decoding="async"></a>
           <figcaption>Lista detali przykładowej ramy przed obliczeniem planu</figcaption>
         </figure>
       </section>
-      <section>
-        <h2>Jak wykorzystać resztki z poprzednich zleceń</h2>
-        <p>ProfileCUT może uwzględnić zapas odcinków ze wspólnej bazy SQLite. Opcja „Najpierw wykorzystuj odpady” nadaje pierwszeństwo dostępnym resztkom. Po wykonaniu rozkroju można zaksięgować pozostałości na podstawie planu. Odcinki od 1000 mm trafiają do magazynu, krótsze pozycje są oznaczane jako złom.</p>
-        <p>Przykładowa rama ma pozycje długości 1250, 860, 540 i 315 mm. Rzaz piły wynosi w przykładzie 2 mm, a naddatek 5 mm na każdym końcu. W pokazanym planie wykorzystanie materiału wyniosło 92%, a jeden odcinek pozostał do wykorzystania.</p>
+      <section id="magazyn-odpadow">
+        <h2>Jak działa wspólny magazyn odpadów</h2>
+        <p>Magazyn przechowuje odcinki profili, które można wykorzystać w kolejnych zleceniach. W zakładce „Magazyn odpadów” możesz przyjąć istniejące odcinki przyciskiem „Przyjmij odpad” i skorygować liczbę sztuk po sprawdzeniu zapasu. Listę możesz filtrować według profilu, gatunku stali, zakresu długości i zlecenia źródłowego. Aby wyświetlić cały stan, wybierz „Wszystkie profile” i zostaw pozostałe filtry puste.</p>
+        <ol>
+          <li><strong>Zaplanuj cięcie z dostępnych odcinków.</strong> W „Danych projektu” zaznacz „Uwzględnij wspólny magazyn odpadów”. Opcja „Najpierw wykorzystuj odpady” daje pierwszeństwo pasującym resztkom przed prętami handlowymi.</li>
+          <li><strong>Zaksięguj rozkrój po wykonaniu.</strong> Wpisz numer zlecenia i w zakładce „Plan rozkroju” wybierz „Zaksięguj wykonany rozkrój”. ProfileCUT odejmuje wykorzystane sztuki i dopisuje nowe resztki o długości co najmniej 1000 mm. Krótsze pozostałości plan oznacza jako złom.</li>
+          <li><strong>Wykorzystaj pozostałości w następnym zleceniu.</strong> Kolejny projekt może od razu uwzględnić dopisane odcinki. Każde stanowisko korzystające z tego samego pliku pracuje na wspólnym stanie magazynu.</li>
+        </ol>
+        <p>Na przykład odcinek RHS 40 × 20 × 2 mm o długości 1800 mm pozostały z jednego zlecenia może posłużyć do wykonania detalu 1250 mm w następnym, jeśli zgadza się gatunek i po doliczeniu rzazu oraz naddatków odcinek wciąż wystarcza.</p>
+        <p>Przy księgowaniu program ponownie sprawdza liczbę dostępnych sztuk. Jeśli po zmianie stanu na innym stanowisku zabraknie potrzebnych odcinków, ProfileCUT wyświetli komunikat. Wtedy odśwież stan i ponownie przelicz plan.</p>
+      </section>
+      <section id="baza-sqlite">
+        <h2>Jak skonfigurować bazę SQLite w ProfileCUT</h2>
+        <p>Bazę tworzysz raz z poziomu aplikacji. Na kolejnych stanowiskach wystarczy wskazać ten sam plik. ProfileCUT zapamięta wybraną ścieżkę.</p>
+        <ol>
+          <li><strong>Utwórz plik na pierwszym stanowisku.</strong> Otwórz zakładkę „Baza SQLite”, kliknij „Utwórz bazę” i zapisz plik, np. <code>ProfilCut-Odpady.sqlite</code>. Dla kilku stanowisk wybierz folder współdzielony w sieci. Dla jednego komputera wystarczy folder lokalny.</li>
+          <li><strong>Podłącz pozostałe komputery.</strong> Na każdym z nich otwórz „Baza SQLite”, kliknij „Wybierz bazę” i wskaż zapisany plik. Możesz użyć ścieżki udziału sieciowego, jeśli komputery mają różne litery dysków. Przycisk „Sprawdź połączenie” pozwala sprawdzić dostęp.</li>
+          <li><strong>Włącz magazyn w projekcie.</strong> Zaznacz „Uwzględnij wspólny magazyn odpadów” w „Danych projektu” i przelicz rozkrój.</li>
+        </ol>
+        <p>Operatorzy potrzebują uprawnień do odczytu i zapisu w folderze bazy. Na wszystkich podłączonych stanowiskach używaj tej samej wersji ProfileCUT.</p>
+        <figure class="app-figure">
+          <a href="/Technolog/assets/profilecut-konfiguracja-bazy.jpg" aria-label="Powiększ zrzut zakładki Baza SQLite"><img class="config-preview" src="/Technolog/assets/profilecut-konfiguracja-bazy.jpg" width="1386" height="863" alt="Zakładka Baza SQLite w ProfileCUT z przyciskami Wybierz bazę, Utwórz bazę i Sprawdź połączenie" loading="lazy" decoding="async"></a>
+          <figcaption>Tworzenie i podłączanie wspólnej bazy w ProfileCUT</figcaption>
+        </figure>
       </section>
       </div>
     </article>
