@@ -1,0 +1,25 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #172936; background: #f0f5f7; }
+body { margin: 0; padding: 2rem 1rem; line-height: 1.65; }
+main { max-width: 46rem; margin-inline: auto; padding: clamp(1rem, 5vw, 3rem); background: white; border-top: 5px solid #12756f; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin-bottom: 2rem; }
+h1, h2 { line-height: 1.25; }
+h1 { margin-bottom: .35rem; }
+h2 { font-size: 1.25rem; margin-top: 1.9rem; }
+a { color: #075e69; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #075e69; outline-offset: 3px; }
+.date { margin: 0 0 1.7rem; color: #4b606c; }
+.line { display: block; min-height: 1.5rem; border-bottom: 1px solid #667d89; }
+main.product { max-width: 62rem; }
+.product h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); letter-spacing: -.035em; }
+.summary { max-width: 45rem; font-size: 1.125rem; }
+.app-preview { display: block; width: 100%; height: auto; margin: 1.75rem 0 2.25rem; border: 1px solid #375264; }
+.modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .75rem; }
+.modules div, .plans section { padding: .8rem 1rem; border: 1px solid #c8d8dd; }
+.modules dt { font-weight: 700; }
+.modules dd { margin: .2rem 0 0; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .75rem; }
+.plans section { background: #f0f7f8; }
+.plans h3, .plans p { margin: .35rem 0; }
+.price { font-size: 1.35rem; font-weight: 700; }
+.product footer { margin-top: 2rem; border-top: 1px solid #c8d8dd; }
+@media print { body { padding: 0; background: white; } main { padding: 0; border: 0; } nav { display: none; } }
