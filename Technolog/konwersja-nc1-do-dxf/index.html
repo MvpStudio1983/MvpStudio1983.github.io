@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Konwersja plików NC i NC1 do DXF | NC Steel</title>
-  <meta name="description" content="Zobacz, jak otworzyć pliki DSTV NC i NC1, sprawdzić obrysy i otwory blach w podglądzie 2D i wyeksportować DXF w NC Steel na Windows.">
+  <title>Konwersja NC i NC1 do DXF oraz detale z DWG | NC Steel</title>
+  <meta name="description" content="Konwertuj NC i NC1 do DXF. Wyodrębnij pojedyncze detale ze zbiorczego DWG, dopasuj skalę z wymiarowania i zapisz znaczniki gięcia.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Konwersja plików NC i NC1 do DXF | NC Steel">
-  <meta property="og:description" content="Zobacz, jak otworzyć pliki DSTV NC i NC1, sprawdzić obrysy i otwory blach w podglądzie 2D i wyeksportować DXF w NC Steel na Windows.">
+  <meta property="og:title" content="Konwersja NC i NC1 do DXF oraz detale z DWG | NC Steel">
+  <meta property="og:description" content="Konwertuj NC i NC1 do DXF. Wyodrębnij pojedyncze detale ze zbiorczego DWG, dopasuj skalę z wymiarowania i zapisz znaczniki gięcia.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-nc1.jpg">
   <meta property="og:image:width" content="1386">
@@ -26,8 +26,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/",
-        "name": "Konwersja plików NC i NC1 do DXF | NC Steel",
-        "description": "Zobacz, jak otworzyć pliki DSTV NC i NC1, sprawdzić obrysy i otwory blach w podglądzie 2D i wyeksportować DXF w NC Steel na Windows.",
+        "name": "Konwersja NC i NC1 do DXF oraz detale z DWG | NC Steel",
+        "description": "Konwertuj NC i NC1 do DXF. Wyodrębnij pojedyncze detale ze zbiorczego DWG, dopasuj skalę z wymiarowania i zapisz znaczniki gięcia.",
         "inLanguage": "pl",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -77,7 +77,12 @@
           <ol class="breadcrumb"><li><a href="/Technolog/">TECHNOLOG</a></li><li aria-current="page">NC Steel</li></ol>
         </nav>
         <h1>Konwersja plików NC i NC1 do DXF</h1>
-        <p class="lead">NC Steel pomaga przygotować detale blachowe zapisane w formacie DSTV. Wczytasz pliki NC i NC1, sprawdzisz geometrię na podglądzie 2D i zapiszesz zakwalifikowane detale w formacie DXF.</p>
+        <p class="lead">W NC Steel wczytasz pliki DSTV NC i NC1, sprawdzisz geometrię na podglądzie 2D i zapiszesz detale w formacie DXF. Ze zbiorczego rysunku DWG lub DXF możesz też wybrać pojedynczy detal, dopasować skalę do wymiarowania i zapisać osobny plik ze znacznikami gięcia, jeśli rysunek zawiera osie gięcia.</p>
+        <nav class="actions" aria-label="Instrukcje dla rysunków zbiorczych">
+          <a href="#detale-z-dwg">Detale z rysunku DWG</a>
+          <a href="#skalowanie-z-wymiarow">Skalowanie z wymiarów</a>
+          <a href="#znaczniki-giecia">Znaczniki gięcia</a>
+        </nav>
       </header>
       <figure class="app-figure">
         <a href="/Technolog/assets/nc-steel-detale-nc1.jpg" aria-label="Powiększ zrzut. NC Steel z trzema detalami NC1 i podglądem blachy 240 × 140 mm z czterema otworami"><img src="/Technolog/assets/nc-steel-detale-nc1.jpg" width="1386" height="863" alt="NC Steel z trzema detalami NC1 i podglądem blachy 240 × 140 mm z czterema otworami" fetchpriority="high"></a>
@@ -97,6 +102,26 @@
         <p>W pliku DSTV obrys zewnętrzny opisuje blok AK, wycięcia wewnętrzne blok IK, a otwory blok BO. W NC Steel możesz porównać te elementy na podglądzie. Dla detalu BL-101 widać prostokąt 240 × 140 mm i cztery otwory.</p>
         <p>NC Steel zapisuje DXF 2018 w milimetrach, w skali 1:1. Przy pozycji oznaczonej do weryfikacji najpierw odczytaj diagnostykę. Przed przekazaniem pliku porównaj jego obrys i otwory z dokumentacją zlecenia.</p>
         <p><a href="https://help.trimble.com/doc/tekla-structures/2025/int_create_nc_files">Dokumentacja formatu DSTV w Tekla Structures</a></p>
+      </section>
+      <section id="detale-z-dwg">
+        <h2>Jak wyciągnąć pojedynczy detal ze zbiorczego DWG</h2>
+        <p>Dwa kliknięcia wokół detalu wystarczą, żeby zaznaczyć jego obrys i otwory. Każdą pozycję możesz zapisać jako osobny plik DXF z tego samego rysunku zbiorczego.</p>
+        <ol>
+          <li>Kliknij „Detale z DWG/DXF” i otwórz rysunek zbiorczy. Na liście warstw zostaw geometrię właściwego rzutu. Jeśli rysunek ma nagłówek „Single Parts”, możesz przejść do niego przyciskiem nad podglądem.</li>
+          <li>W trybie „Wybór oknem” kliknij dwa przeciwległe narożniki wokół jednego detalu. W trybie „Wskaż obiekty” możesz dodać lub odznaczyć pojedyncze krawędzie i otwory. Sprawdź numer pozycji odczytany przez program albo wpisz go ręcznie.</li>
+          <li>Wybierz skalę eksportu i ustawienia znaczników. Kliknij „Sprawdź detal”, aby zweryfikować geometrię, a potem „Zapisz detal w DXF 2018”. Przed zapisem aplikacja pokaże wymiary pliku wynikowego do potwierdzenia.</li>
+        </ol>
+        <figure class="app-figure">
+          <a href="/Technolog/assets/nc-steel-detale-dwg-skala.jpg" aria-label="Powiększ zrzut wyboru detalu ze zbiorczego DWG"><img src="/Technolog/assets/nc-steel-detale-dwg-skala.jpg" width="1166" height="783" alt="NC Steel ze zbiorczym DWG i zaznaczoną pozycją 101. Tryb Z wymiarowania zmienia gabaryty ze 120 × 70 mm na 240 × 140 mm. Pasek stanu potwierdza zapis dwóch znaczników gięcia." loading="lazy" decoding="async"></a>
+          <figcaption>Pozycja 101 wybrana ze zbiorczego DWG i zapisana jako osobny DXF o wymiarach 240 × 140 mm z dwoma znacznikami gięcia</figcaption>
+        </figure>
+
+        <h3 id="skalowanie-z-wymiarow">Automatyczne dopasowanie skali z wymiarów</h3>
+        <p>W polu „Skala eksportu” wybierz „Z wymiarowania”. NC Steel porównuje odległość między punktami, do których odnosi się wymiar liniowy, z wartością zapisaną w wymiarowaniu. Na tej podstawie wylicza mnożnik dla całego detalu. W pokazanym przykładzie geometria 120 × 70 mm dała po przeliczeniu osobny DXF o wymiarach 240 × 140 mm.</p>
+        <p>Jeśli rzuty na jednym arkuszu mają różne skale, sprawdź gabaryty każdego detalu przed zapisem. Przy braku odpowiedniego wymiarowania możesz ustawić mnożnik, dzielnik albo podać jeden znany wymiar docelowy.</p>
+
+        <h3 id="znaczniki-giecia">Nanoszenie znaczników gięcia w DXF</h3>
+        <p>Jeśli detal zawiera osie gięcia na warstwie <code>BEND_LINES</code> lub <code>Biegungsmittellinie (ISO)</code>, zostaw zaznaczoną opcję „Znaczniki gięcia 10 mm”. Po dopasowaniu skali NC Steel zapisuje przy każdym końcu osi odcinek o długości 10 mm, zaczynający się 5 mm od obrysu. Znaczniki trafiają na warstwę <code>BEND_MARKS</code>, którą w programie do nestingu możesz przypisać do znakowania.</p>
       </section>
       </div>
     </article>
