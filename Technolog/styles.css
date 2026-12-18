@@ -46,6 +46,24 @@ img { display: block; max-width: 100%; height: auto; }
 .hero .button-outline:hover { background: #244454; }
 .hero a:focus-visible { outline-color: var(--mint); }
 
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  max-width: 100%;
+  min-height: 3.375rem;
+  padding: .35rem .7rem;
+  border: 1px solid #676767;
+  border-radius: .4rem;
+  background: #202020;
+  color: #fff;
+  font: 600 1.25rem/1.1 "Segoe UI", system-ui, sans-serif;
+  text-decoration: none;
+}
+.store-badge:hover { background: #303030; color: #fff; }
+.store-badge img { display: block; flex: none; }
+.store-badge small { display: block; margin-bottom: .12rem; font-size: .75rem; font-weight: 400; }
+
 .app-figure { margin: 0; }
 .app-figure img { width: 100%; border: 1px solid var(--line); border-radius: .55rem; background: #e8f0f3; }
 .app-figure figcaption { margin-top: .55rem; color: var(--muted); font-size: .9rem; }
