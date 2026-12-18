@@ -40,11 +40,17 @@ img { display: block; max-width: 100%; height: auto; }
 .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
 .button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .5rem 1rem; border: 1px solid transparent; border-radius: .4rem; background: var(--teal); color: white; font-weight: 700; text-decoration: none; }
 .button:hover { background: #114742; }
+.button-outline { border-color: var(--teal); background: transparent; color: var(--teal); }
+.button-outline:hover { background: #d3ebe8; }
 .hero .button { background: var(--mint); color: #102b30; }
 .hero .button:hover { background: #a8e9df; }
 .hero .button-outline { border-color: #9ab5bd; background: transparent; color: #f4fbfc; }
 .hero .button-outline:hover { background: #244454; }
 .hero a:focus-visible { outline-color: var(--mint); }
+
+.demo-hero .breadcrumb, .demo-hero .breadcrumb li + li::before { color: #c4d6dc; }
+.demo-hero .breadcrumb a { color: #f4fbfc; }
+.demo-hero h1 { font-size: clamp(2.35rem, 5vw, 3.8rem); }
 
 .store-badge {
   display: inline-flex;
@@ -76,6 +82,7 @@ img { display: block; max-width: 100%; height: auto; }
 .module-card:hover { border-color: var(--teal); }
 .module-card:hover strong { text-decoration: underline; }
 .module-name { color: var(--teal); font-weight: 750; font-size: .9rem; }
+.resources { background: #e7f2f2; border-bottom: 1px solid var(--line); }
 .availability { background: #e7f2f2; border-block: 1px solid var(--line); }
 .availability p { max-width: 47rem; }
 .plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; max-width: 51rem; margin-block: 1.5rem; }
@@ -96,6 +103,36 @@ img { display: block; max-width: 100%; height: auto; }
 .prose li, .related li { margin-block: .4rem; }
 .prose .app-figure { margin-block: 1.3rem; }
 .guide-cta { padding: clamp(1.2rem, 3vw, 2rem); margin-block: 2rem; border-radius: .55rem; background: #e7f2f2; }
+.demo-steps { margin-bottom: 2rem; }
+.demo-steps code, .prose code { overflow-wrap: anywhere; }
+.demo-result { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; margin-block: 1.25rem; }
+.demo-result div { padding: .9rem 1rem; border: 1px solid var(--line); border-radius: .55rem; background: white; }
+.demo-result dt { color: var(--muted); font-size: .9rem; }
+.demo-result dd { margin: .2rem 0 0; font-size: 1.15rem; font-weight: 750; overflow-wrap: anywhere; }
+
+.price-calculator { margin-block: 1.5rem; padding: clamp(1rem, 4vw, 2rem); border: 1px solid var(--line); border-radius: .65rem; background: white; }
+.price-calculator h2 { font-size: clamp(1.35rem, 2.8vw, 1.9rem); }
+.calculator-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .8rem; }
+.calculator-fields label { min-width: 0; font-size: .95rem; font-weight: 650; }
+.calculator-fields input, .calculator-fields select {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: .3rem;
+  padding: .45rem .6rem;
+  border: 1px solid #6f8995;
+  border-radius: .4rem;
+  background: #f5f8f9;
+  color: var(--ink);
+  font: inherit;
+}
+.calculator-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 1rem; }
+.calculator-actions button { cursor: pointer; font: inherit; font-weight: 700; }
+.price-calculator :is(input, select, button):focus-visible { outline: 3px solid #08786d; outline-offset: 3px; }
+.price-calculator input[aria-invalid="true"] { border-color: #9c292d; }
+.calculator-result { max-width: 100%; color: var(--teal); font-weight: 750; overflow-wrap: anywhere; }
+.calculator-result[data-state="error"] { color: #9c292d; font-weight: 650; }
+.calculator-example { margin: 1rem 0 0; color: var(--muted); font-size: .92rem; }
 .site-footer { color: var(--muted); background: white; border-top: 1px solid var(--line); }
 
 @media (max-width: 49rem) {

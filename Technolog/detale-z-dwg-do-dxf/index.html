@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jak wyciąć detal z DWG do DXF | Przykład NC Steel</title>
+  <meta name="description" content="Pobierz przykładowy zbiorczy DWG i gotowy DXF. Zobacz, jak w NC Steel wybrać pojedynczy detal, dopasować skalę z wymiarów i zapisać znaczniki gięcia.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/detale-z-dwg-do-dxf/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Pojedynczy detal ze zbiorczego DWG do DXF">
+  <meta property="og:description" content="Przećwicz wybór detalu, skalowanie z wymiarów i zapis znaczników gięcia na przykładzie z NC Steel. Pliki DWG, DXF i NC1 do pobrania.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/detale-z-dwg-do-dxf/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-dwg-skala.jpg">
+  <meta property="og:image:width" content="1166">
+  <meta property="og:image:height" content="783">
+  <meta property="og:image:alt" content="NC Steel ze zbiorczym rysunkiem DWG i zaznaczonym detalem 101">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=3">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "TECHNOLOG", "item": "https://mvpstudio1983.github.io/Technolog/"},
+      {"@type": "ListItem", "position": 2, "name": "NC Steel", "item": "https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"},
+      {"@type": "ListItem", "position": 3, "name": "Detal z DWG do DXF", "item": "https://mvpstudio1983.github.io/Technolog/detale-z-dwg-do-dxf/"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Nawigacja główna">
+        <a href="/Technolog/#moduly">Moduły</a>
+        <a href="/Technolog/#dostepnosc">Licencje</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-dwg-demo">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+  <main id="tresc">
+    <section class="hero demo-hero" aria-labelledby="demo-tytul">
+      <div class="shell hero-layout">
+        <div>
+          <nav aria-label="Ścieżka nawigacji">
+            <ol class="breadcrumb">
+              <li><a href="/Technolog/">TECHNOLOG</a></li>
+              <li><a href="/Technolog/konwersja-nc1-do-dxf/">NC Steel</a></li>
+              <li aria-current="page">Detal z DWG do DXF</li>
+            </ol>
+          </nav>
+          <h1 id="demo-tytul">Wytnij pojedynczy detal z DWG do DXF</h1>
+          <p class="lead">W zbiorczym rysunku są trzy blachy. Wybierz pozycję 101 i zobacz, jak NC Steel dopasowuje skalę z wymiarowania oraz zapisuje gotowy DXF z otworami i znacznikami gięcia.</p>
+          <div class="actions">
+            <a class="button" href="/Technolog/assets/nc-steel-demo.zip" download>Pobierz pliki ćwiczenia (ZIP)</a>
+            <a class="button button-outline" href="#kroki">Zobacz kroki</a>
+          </div>
+        </div>
+        <figure class="app-figure hero-figure">
+          <a href="/Technolog/assets/nc-steel-detale-dwg-skala.jpg" aria-label="Powiększ zrzut wyboru detalu ze zbiorczego DWG">
+            <img src="/Technolog/assets/nc-steel-detale-dwg-skala.jpg" width="1166" height="783" alt="NC Steel pokazuje trzy pozycje zbiorczego DWG. Zaznaczona pozycja 101 jest żółta, a eksport zmienia jej wymiary ze 120 × 70 mm na 240 × 140 mm." fetchpriority="high">
+          </a>
+          <figcaption>Pozycja 101 i potwierdzenie zapisu DXF w NC Steel</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="shell guide section">
+      <section id="kroki" aria-labelledby="kroki-tytul">
+        <div class="prose">
+          <h2 id="kroki-tytul">Od rysunku zbiorczego do detalu 101</h2>
+          <p>Rozpakuj ZIP. Zawiera rysunek <code>Zestaw-blach-demo.dwg</code>, zapisany w aplikacji wynik <code>Zestaw-blach-demo__p101.dxf</code> i trzy dodatkowe pliki NC1 do osobnego ćwiczenia z konwersji DSTV.</p>
+          <ol class="demo-steps">
+            <li><strong>Otwórz rysunek zbiorczy.</strong> W NC Steel wybierz „Detale z DWG/DXF”, kliknij „Otwórz DWG/DXF” i wskaż plik <code>Zestaw-blach-demo.dwg</code>. Przycisk „Przejdź do «Single Parts»” przeniesie widok na zestaw trzech pozycji.</li>
+            <li><strong>Zaznacz lewą blachę, pozycję 101.</strong> Zostaw włączone warstwy <code>CUT</code> i <code>BEND_LINES</code>. W trybie „Wybór oknem” kliknij dwa przeciwległe narożniki wokół obrysu lewego detalu, zostawiając sąsiednie pozycje poza oknem.</li>
+            <li><strong>Dopasuj skalę i zapisz DXF.</strong> Ustaw „Z wymiarowania” i zostaw włączone „Znaczniki gięcia 10 mm”. Po „Sprawdź detal” wybierz „Zapisz detal w DXF 2018” i potwierdź wyświetlone gabaryty.</li>
+          </ol>
+        </div>
+        <h2>Co zawiera wynikowy DXF</h2>
+        <dl class="demo-result">
+          <div><dt>Wymiar detalu</dt><dd>240 × 140 mm</dd></div>
+          <div><dt>Otwory</dt><dd>4</dd></div>
+          <div><dt>Znaczniki gięcia</dt><dd>2 na warstwie <code>BEND_MARKS</code></dd></div>
+        </dl>
+        <p class="prose">W modelu obrys miał 120 × 70 mm. Wymiarowanie w rysunku wskazało dwukrotnie większy detal, dlatego wynikowy DXF ma 240 × 140 mm. Otwórz plik wynikowy z ZIP-a w przeglądarce CAD i porównaj go z wynikiem z ćwiczenia.</p>
+      </section>
+      <aside class="guide-cta" aria-labelledby="sprawdz-aplikacje">
+        <h2 id="sprawdz-aplikacje">Sprawdź swój rysunek w NC Steel</h2>
+        <p>NC Steel jest częścią TECHNOLOG na Windows. Aplikację pobierzesz bezpłatnie z Microsoft Store. Dostęp do modułów aktywujesz w aplikacji przez subskrypcję roczną albo licencję bezterminową.</p>
+        <div class="actions">
+          <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-dwg-demo" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
+          </a>
+          <a class="button button-outline" href="/Technolog/#dostepnosc">Zobacz plany licencji</a>
+        </div>
+      </aside>
+      <nav class="related" aria-labelledby="wiecej-nc">
+        <h2 id="wiecej-nc">Więcej z NC Steel</h2>
+        <ul>
+          <li><a href="/Technolog/konwersja-nc1-do-dxf/">Konwersja plików NC i NC1 do DXF</a></li>
+          <li><a href="/Technolog/konwersja-nc1-do-dxf/#znaczniki-giecia">Jak NC Steel zapisuje znaczniki gięcia</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav aria-label="Dokumenty i pomoc">
+        <a href="/Technolog/polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="/Technolog/regulamin.html">Regulamin</a>
+        <a href="/Technolog/regulamin.html#pomoc">Pomoc i odstąpienie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

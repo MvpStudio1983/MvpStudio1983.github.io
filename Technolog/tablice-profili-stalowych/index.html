@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tablice profili stalowych i przelicznik cen | Steel Converter</title>
-  <meta name="description" content="Sprawdź wymiary, pole przekroju i masę profili stalowych w kg/m. Przelicz cenę za metr na zł/kg lub odwrotnie w Steel Converter na Windows.">
+  <title>Kalkulator ceny stali zł/m ↔ zł/kg | Steel Converter</title>
+  <meta name="description" content="Przelicz cenę stali za metr na zł/kg lub odwrotnie w kalkulatorze online. Podaj masę profilu w kg/m i zobacz, gdzie w TECHNOLOG szukać tablic profili.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Tablice profili stalowych i przelicznik cen | Steel Converter">
+  <meta property="og:title" content="Kalkulator ceny stali zł/m ↔ zł/kg | Steel Converter">
   <meta property="og:description" content="Sprawdź wymiary, pole przekroju i masę profili stalowych w kg/m. Przelicz cenę za metr na zł/kg lub odwrotnie w Steel Converter na Windows.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/steel-converter-ipe100.jpg">
@@ -18,7 +18,8 @@
   <meta property="og:image:alt" content="Steel Converter z wymiarami IPE 100, masą 8,104 kg/m i przykładowym przeliczeniem 80 zł/m na 9,87 zł/kg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
-  <link rel="stylesheet" href="/Technolog/styles.css?v=2">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=3">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,7 +66,7 @@
       <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
       <nav aria-label="Nawigacja główna">
         <a href="/Technolog/#moduly">Moduły</a>
-        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL">Microsoft Store</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-cena-stali">Microsoft Store</a>
         <a href="/Technolog/regulamin.html#pomoc">Pomoc</a>
       </nav>
     </div>
@@ -76,17 +77,48 @@
         <nav aria-label="Ścieżka nawigacji">
           <ol class="breadcrumb"><li><a href="/Technolog/">TECHNOLOG</a></li><li aria-current="page">Steel Converter</li></ol>
         </nav>
-        <h1>Tablice profili stalowych i przelicznik cen</h1>
-        <p class="lead">Steel Converter łączy katalog przekrojów z kalkulatorem cen stali. Wyszukasz oznaczenie profilu, odczytasz jego masę liniową i porównasz oferty podane w zł/m oraz zł/kg.</p>
+        <h1>Kalkulator ceny stali i tablice profili</h1>
+        <p class="lead">Porównaj oferty podane w zł/m i zł/kg. Wpisz masę jednego metra profilu oraz cenę z oferty, a kalkulator przeliczy ją na wybraną jednostkę.</p>
+      </header>
+      <section class="price-calculator" id="kalkulator" aria-labelledby="kalkulator-tytul">
+        <h2 id="kalkulator-tytul">Przelicz cenę za metr lub kilogram</h2>
+        <form id="kalkulator-ceny-formularz" hidden novalidate>
+          <div class="calculator-fields">
+            <label>
+              Kierunek przeliczenia
+              <select name="direction">
+                <option value="m-kg">Zł za metr → zł za kilogram</option>
+                <option value="kg-m">Zł za kilogram → zł za metr</option>
+              </select>
+            </label>
+            <label>
+              Cena (<span id="jednostka-ceny">zł/m</span>)
+              <input name="price" type="text" inputmode="decimal" value="80" required>
+            </label>
+            <label>
+              Masa jednego metra (kg/m)
+              <input name="mass" type="text" inputmode="decimal" value="8,104" required>
+            </label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Przelicz cenę</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Przykład z aplikacji. Przy masie 8,104 kg/m cena 80 zł/m odpowiada 9,87 zł/kg.</p>
+      </section>
+      <div class="guide-cta">
+        <h2>Sprawdź masę profilu w TECHNOLOG</h2>
+        <p>W Steel Converter wyszukasz oznaczenie przekroju i sprawdzisz jego wymiary oraz masę w kg/m. Uzyskaną wartość możesz od razu wykorzystać do porównania ofert.</p>
         <p>
-          <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+          <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-cena-stali" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
           </a>
         </p>
-      </header>
+      </div>
       <figure class="app-figure">
-        <a href="/Technolog/assets/steel-converter-ipe100.jpg" aria-label="Powiększ zrzut. Steel Converter z wymiarami IPE 100, masą 8,104 kg/m i przykładowym przeliczeniem 80 zł/m na 9,87 zł/kg"><img src="/Technolog/assets/steel-converter-ipe100.jpg" width="1392" height="852" alt="Steel Converter z wymiarami IPE 100, masą 8,104 kg/m i przykładowym przeliczeniem 80 zł/m na 9,87 zł/kg" fetchpriority="high"></a>
+        <a href="/Technolog/assets/steel-converter-ipe100.jpg" aria-label="Powiększ zrzut. Steel Converter z wymiarami IPE 100, masą 8,104 kg/m i przykładowym przeliczeniem 80 zł/m na 9,87 zł/kg"><img src="/Technolog/assets/steel-converter-ipe100.jpg" width="1392" height="852" alt="Steel Converter z wymiarami IPE 100, masą 8,104 kg/m i przykładowym przeliczeniem 80 zł/m na 9,87 zł/kg" loading="lazy" decoding="async"></a>
         <figcaption>Profil IPE 100 i przykładowa kalkulacja ceny za kilogram</figcaption>
       </figure>
       <div class="prose">
@@ -97,7 +129,6 @@
           <li>Sprawdź masę liniową w kg/m. Przy porównywaniu ofert upewnij się, że obie dotyczą tego samego wymiaru i grubości ścianki.</li>
           <li>Wybierz kierunek przeliczenia. Cenę za metr podziel przez masę jednego metra, aby uzyskać cenę za kilogram. W przeciwnym kierunku pomnóż cenę za kilogram przez masę jednego metra.</li>
         </ol>
-        <p>Przykład IPE 100 pokazuje masę obliczeniową 8,104 kg/m. Cena 80 zł/m odpowiada w przybliżeniu 9,87 zł/kg przy tej masie.</p>
       </section>
       <section>
         <h2>Jakie dane pokazują tablice</h2>
@@ -109,7 +140,7 @@
     <aside class="guide-cta">
       <h2>Steel Converter w aplikacji TECHNOLOG</h2>
       <p>Moduł jest częścią pakietu do przygotowania produkcji stalowej na Windows.</p>
-      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-cena-stali" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
         <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
         <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
       </a>
