@@ -7,3 +7,4 @@ Sitemap: https://mvpstudio1983.github.io/ContourRide/sitemap.xml
 Sitemap: https://mvpstudio1983.github.io/ContourRide/sitemap.txt
 Sitemap: https://mvpstudio1983.github.io/Technolog/sitemap.xml
 Sitemap: https://mvpstudio1983.github.io/Technolog/sitemap.txt
+Sitemap: https://mvpstudio1983.github.io/MySWITCH/sitemap.xml
