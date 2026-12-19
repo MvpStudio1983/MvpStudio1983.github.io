@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BillOfMaterials>
+  <Part Profile="RHS 40x20x2" MaterialGrade="S355J2" CutLength="1250" Qty="8" Mark="Rama" Position="P-01" UnitWeight="2,71" StartCutAngle="45" EndCutAngle="45"/>
+  <Part Profile="RHS 40x20x2" MaterialGrade="S355J2" CutLength="860" Qty="12" Mark="Rama" Position="P-02" UnitWeight="1,86" StartCutAngle="90" EndCutAngle="90"/>
+  <Part Profile="RHS 40x20x2" MaterialGrade="S355J2" CutLength="540" Qty="10" Mark="Rama" Position="P-03" UnitWeight="1,17" StartCutAngle="60" EndCutAngle="90"/>
+  <Part Profile="RHS 40x20x2" MaterialGrade="S355J2" CutLength="315" Qty="6" Mark="Rama" Position="P-04" UnitWeight="0,68" StartCutAngle="90" EndCutAngle="90"/>
+</BillOfMaterials>

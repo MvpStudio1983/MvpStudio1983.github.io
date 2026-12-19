@@ -1,0 +1,4 @@
+Profilbezeichnung;Werkstoffgüte;Zuschnittslänge [mm];Stückzahl;Teilnummer;Positionsnummer;Einzelgewicht [kg];Sägewinkel links [Grad];Sägewinkel rechts [Grad]
+HEB 200;S355J2;2450;2;B-01;10;150,3;45;90
+HEB 200;S355J2;1875;4;B-02;11;115,1;90;60
+RHS 100x50x4;S235JR;1260;6;R-01;12;17,2;45;45

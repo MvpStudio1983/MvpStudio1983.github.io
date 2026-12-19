@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Import list cięć Excel, CSV i PDF do ProfileCUT | Pliki BOM</title>
+  <meta name="description" content="Pobierz gotowe listy cięć do ProfileCUT w formatach XLSX, XLS, CSV, TSV, PDF, XML i ZIP. Zobacz, jak przygotować kolumny i wczytać zestawienie BOM.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/import-list-ciec-bom/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Przykładowe listy cięć do importu w ProfileCUT">
+  <meta property="og:description" content="Sprawdź nagłówki i pobierz pliki Excel, CSV, PDF i XML oraz przykłady zestawień w układzie Tekla, Revit i Advance Steel.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/import-list-ciec-bom/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/profilecut-lista-detali.jpg">
+  <meta property="og:image:width" content="1386">
+  <meta property="og:image:height" content="863">
+  <meta property="og:image:alt" content="Lista pozycji ProfileCUT z przyciskiem Dodaj listy BOM">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "TECHNOLOG", "item": "https://mvpstudio1983.github.io/Technolog/"},
+      {"@type": "ListItem", "position": 2, "name": "ProfileCUT", "item": "https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"},
+      {"@type": "ListItem", "position": 3, "name": "Import list cięć i zestawień BOM", "item": "https://mvpstudio1983.github.io/Technolog/import-list-ciec-bom/"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Nawigacja główna">
+        <a href="/Technolog/#przyklady">Przykłady</a>
+        <a href="/Technolog/#moduly">Moduły</a>
+        <a href="/Technolog/#dostepnosc">Licencje</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-profilecut-bom">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+  <main id="tresc">
+    <article>
+      <header class="hero demo-hero">
+        <div class="shell hero-layout">
+          <div>
+            <nav aria-label="Ścieżka nawigacji">
+              <ol class="breadcrumb">
+                <li><a href="/Technolog/">TECHNOLOG</a></li>
+                <li><a href="/Technolog/rozkroj-profili-stalowych/">ProfileCUT</a></li>
+                <li aria-current="page">Import list cięć i BOM</li>
+              </ol>
+            </nav>
+            <h1>Import list cięć i zestawień BOM do ProfileCUT</h1>
+            <p class="lead">Wczytaj dane do rozkroju z Excela, CSV, pliku tekstowego, tekstowego PDF, XML albo ZIP-a. Pobierz gotową listę i zobacz, jak aplikacja odczytuje profil, długość, liczbę sztuk i kąty cięcia.</p>
+            <div class="actions">
+              <a class="button" href="#pliki">Pobierz przykładowe listy</a>
+              <a class="button button-outline" href="#import">Jak zaimportować listę</a>
+            </div>
+          </div>
+          <figure class="app-figure hero-figure">
+            <a href="/Technolog/assets/profilecut-lista-detali.jpg" aria-label="Powiększ zrzut listy pozycji w ProfileCUT">
+              <img src="/Technolog/assets/profilecut-lista-detali.jpg" width="1386" height="863" alt="ProfileCUT z przyciskiem Dodaj listy BOM i czterema pozycjami ramy. Widać profile, gatunki, długości, ilości i kąty cięcia." fetchpriority="high">
+            </a>
+            <figcaption>Cztery pozycje przykładowej ramy w widoku listy.</figcaption>
+          </figure>
+        </div>
+      </header>
+      <div class="shell guide section">
+        <div class="prose">
+          <section id="pliki" aria-labelledby="pliki-tytul">
+            <h2 id="pliki-tytul">Przykładowe listy cięć do pobrania</h2>
+            <p>Pliki z nazwą „lista-ciec” opisują tę samą ramę z profili RHS 40 × 20 × 2 mm. Wybierz jeden format, aby otrzymać cztery pozycje i 36 sztuk. Paczka ZIP zawiera dwa różne zestawienia i wczytuje sześć pozycji.</p>
+            <h3>Arkusze, pliki tekstowe i ZIP</h3>
+            <ul>
+              <li><a href="/Technolog/assets/listy-bom/lista-ciec.xlsx" download>Lista cięć Excel (XLSX)</a> i <a href="/Technolog/assets/listy-bom/lista-ciec.xls" download>wersja dla starszego Excela (XLS)</a>.</li>
+              <li><a href="/Technolog/assets/listy-bom/lista-ciec.csv" download>Lista cięć CSV ze średnikami</a> oraz <a href="/Technolog/assets/listy-bom/lista-ciec.tsv" download>wersja tekstowa z tabulatorami (TSV)</a>. Importer odczytuje także pliki TXT z rozdzielonymi kolumnami.</li>
+              <li><a href="/Technolog/assets/listy-bom/lista-ciec.pdf" download>Tekstowa tabela listy cięć w PDF</a>. Dla dokumentu zeskanowanego wybierz zestawienie w Excelu lub CSV.</li>
+              <li><a href="/Technolog/assets/listy-bom/lista-ciec.xml" download>Zestawienie BOM w XML</a>. Każdy element <code>Part</code> opisuje jedną pozycję.</li>
+              <li><a href="/Technolog/assets/listy-bom/dwie-listy-bom.zip" download>Archiwum ZIP z dwiema listami BOM</a>. Wskaż spakowany plik bezpośrednio w oknie „Dodaj listy BOM”.</li>
+            </ul>
+            <h3>Przykładowe układy kolumn z programów CAD</h3>
+            <ul>
+              <li><a href="/Technolog/assets/listy-bom/tekla-material-list.csv" download>Zestawienie w układzie Tekla (CSV)</a> z kolumnami <code>PROFILE</code>, <code>LENGTH</code>, <code>QUANTITY</code> i kątami cięcia.</li>
+              <li><a href="/Technolog/assets/listy-bom/revit-structural-schedule.csv" download>Zestawienie w układzie Revit (CSV)</a> z kolumnami <code>Family and Type</code>, <code>Length</code>, <code>Count</code> i <code>Mark</code>.</li>
+              <li><a href="/Technolog/assets/listy-bom/advance-steel-bom.csv" download>Zestawienie w układzie Advance Steel (CSV)</a> z kolumnami <code>SECTION</code>, <code>CUT_LENGTH</code>, <code>QTY</code> i numerem pozycji.</li>
+              <li><a href="/Technolog/assets/listy-bom/deutsche-stueckliste.csv" download>Zestawienie z niemieckimi nagłówkami (CSV)</a> z kolumnami <code>Profilbezeichnung</code>, <code>Zuschnittslänge</code> i <code>Stückzahl</code>.</li>
+            </ul>
+          </section>
+          <section id="import" aria-labelledby="import-tytul">
+            <h2 id="import-tytul">Jak zaimportować listę cięć</h2>
+            <ol>
+              <li>W ProfileCUT otwórz „Dane projektu” i kliknij „Dodaj listy BOM”. Wskaż jeden plik, kilka plików naraz albo paczkę ZIP.</li>
+              <li>Na „Liście pozycji” sprawdź profil, gatunek, długość i liczbę sztuk. Otwórz „Pominięte pozycje”, jeśli importer zgłosi braki lub nierozpoznane wiersze.</li>
+              <li>Sprawdź dostępne długości handlowe, ustaw rzaz i naddatki, a potem kliknij „Oblicz rozkrój”. Gotowy plan z innego projektu otworzysz przyciskiem „Importuj rozkrój XLSX / ZIP”.</li>
+            </ol>
+            <h3>Jak przygotować własną tabelę</h3>
+            <p>Zacznij od nagłówków <strong>Profil, Gatunek, Długość, Ilość, Pozycja</strong> i wpisuj jeden detal w wierszu. Podaj długości w milimetrach i ilości w pełnych sztukach. Do tabeli możesz dodać oznaczenie, masę sztuki oraz kąty początku i końca. Przy liczbach z przecinkiem dziesiętnym użyj w CSV średnika jako separatora kolumn.</p>
+            <p>W PDF nagłówki i wartości muszą występować jako tekst. Możesz to sprawdzić, zaznaczając i kopiując fragment tabeli w przeglądarce PDF.</p>
+          </section>
+        </div>
+        <aside class="guide-cta" aria-labelledby="cta-tytul">
+          <h2 id="cta-tytul">Wczytaj własne zestawienie w ProfileCUT</h2>
+          <p>ProfileCUT jest częścią TECHNOLOG na Windows. Zaimportowane pozycje możesz przeliczyć z uwzględnieniem długości handlowych, rzazu i odcinków magazynowych.</p>
+          <div class="actions">
+            <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-profilecut-bom" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+              <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+              <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
+            </a>
+            <a class="button button-outline" href="/Technolog/#dostepnosc">Zobacz plany licencji</a>
+          </div>
+        </aside>
+        <nav class="related" aria-labelledby="wiecej">
+          <h2 id="wiecej">Powiązane instrukcje</h2>
+          <ul>
+            <li><a href="/Technolog/rozkroj-profili-stalowych/">Optymalizacja rozkroju profili stalowych</a></li>
+            <li><a href="/Technolog/rozkroj-profili-z-resztek/">Ćwiczenie z rozkroju profili z resztek magazynowych</a></li>
+          </ul>
+        </nav>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav aria-label="Dokumenty i pomoc">
+        <a href="/Technolog/polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="/Technolog/regulamin.html">Regulamin</a>
+        <a href="/Technolog/regulamin.html#pomoc">Pomoc i odstąpienie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
