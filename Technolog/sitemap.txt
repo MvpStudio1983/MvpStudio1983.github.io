@@ -2,6 +2,8 @@ https://mvpstudio1983.github.io/Technolog/
 https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/
 https://mvpstudio1983.github.io/Technolog/detale-z-dwg-do-dxf/
 https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/
+https://mvpstudio1983.github.io/Technolog/rozkroj-profili-z-resztek/
 https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/
 https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/
+https://mvpstudio1983.github.io/Technolog/drukowanie-plikow-z-folderu/
 https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/

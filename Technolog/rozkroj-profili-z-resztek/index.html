@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rozkrój profili z resztek magazynowych | ProfileCUT</title>
+  <meta name="description" content="Pobierz projekt ProfileCUT i sprawdź, jak wykorzystać resztki stalowych profili w kolejnym rozkroju. Ćwiczenie z bazą SQLite i planem cięcia.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-z-resztek/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Rozkrój profili z resztek magazynowych">
+  <meta property="og:description" content="Pobierz projekt ProfileCUT i sprawdź, jak wykorzystać resztki stalowych profili w kolejnym rozkroju. Ćwiczenie z bazą SQLite i planem cięcia.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-z-resztek/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg">
+  <meta property="og:image:width" content="1386">
+  <meta property="og:image:height" content="863">
+  <meta property="og:image:alt" content="Plan rozkroju przykładowej ramy z profili RHS z podziałem detali na pręty">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "TECHNOLOG",
+        "item": "https://mvpstudio1983.github.io/Technolog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "ProfileCUT",
+        "item": "https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Rozkrój z resztek",
+        "item": "https://mvpstudio1983.github.io/Technolog/rozkroj-profili-z-resztek/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Nawigacja główna">
+        <a href="/Technolog/#przyklady">Przykłady</a>
+        <a href="/Technolog/#moduly">Moduły</a>
+        <a href="/Technolog/#dostepnosc">Licencje</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-profilecut-resztki">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+  <main id="tresc">
+    <article>
+      <header class="hero demo-hero">
+        <div class="shell hero-layout">
+          <div>
+            <nav aria-label="Ścieżka nawigacji">
+              <ol class="breadcrumb">
+                <li><a href="/Technolog/">TECHNOLOG</a></li>
+                <li><a href="/Technolog/rozkroj-profili-stalowych/">ProfileCUT</a></li>
+                <li aria-current="page">Rozkrój z resztek</li>
+              </ol>
+            </nav>
+            <h1>Rozkrój profili z resztek magazynowych</h1>
+            <p class="lead">Masz w magazynie odcinek RHS długości 1800 mm? Zobacz, jak zaplanować z niego detal 1250 mm. Pobierz dwa projekty i sprawdź, co zmienia włączenie magazynu w ProfileCUT.</p>
+            <div class="actions">
+              <a class="button" href="/Technolog/assets/profilecut-demo.zip" download>Pobierz pliki ćwiczenia (ZIP)</a>
+              <a class="button button-outline" href="#kroki">Zobacz kroki</a>
+            </div>
+          </div>
+          <figure class="app-figure hero-figure">
+            <a href="/Technolog/assets/profilecut-plan-rozkroju.jpg" aria-label="Powiększ zrzut ProfileCUT">
+              <img src="/Technolog/assets/profilecut-plan-rozkroju.jpg" width="1386" height="863" alt="Plan rozkroju przykładowej ramy z profili RHS z podziałem detali na pręty" fetchpriority="high">
+            </a>
+            <figcaption>Plan przykładowej ramy. Ten projekt również znajdziesz w paczce.</figcaption>
+          </figure>
+        </div>
+      </header>
+      <div class="shell guide section">
+        <section class="prose" id="kroki" aria-labelledby="kroki-tytul">
+          <h2 id="kroki-tytul">Jak przydzielić resztkę do następnego zlecenia</h2>
+          <p>W paczce znajdziesz <code>Jedna-resztka-demo.json</code> do krótkiego porównania oraz <code>Rama-demo.json</code> z czterema pozycjami ramy. Otwórz pierwszy plik przyciskiem „Otwórz JSON”.</p>
+          <ol class="demo-steps">
+            <li><strong>Oblicz plan początkowy.</strong> Projekt zawiera jedną sztangę 6000 mm i jeden detal 1250 mm. W „Danych projektu” wyłącz automatyczny dobór długości handlowych i uwzględnianie wspólnego magazynu odpadów. Następnie kliknij „Oblicz rozkrój” i sprawdź użycie sztangi 6000 mm w planie.</li>
+            <li><strong>Przyjmij odcinek do magazynu.</strong> W zakładce „Baza SQLite” utwórz osobną lokalną bazę do ćwiczenia. W „Magazynie odpadów” wybierz „Przyjmij odpad” i dodaj jedną sztukę <strong>RHS 40 × 20 × 2 mm, S355J2, 1800 mm</strong>.</li>
+            <li><strong>Przelicz z odcinkiem magazynowym.</strong> W „Danych projektu” włącz „Uwzględnij wspólny magazyn odpadów” i „Najpierw wykorzystuj odpady”. Przelicz plan i odczytaj źródło materiału. Odcinek 1800 mm wystarcza na ten detal przy ustawionym rzazie i naddatkach.</li>
+          </ol>
+          <h2>Jak odczytać wynik</h2>
+          <p>Po przydzieleniu resztki sztanga 6000 mm zostaje w zapasie. Jeśli chcesz przećwiczyć aktualizację stanu, wpisz numer ćwiczeniowy i użyj „Zaksięguj wykonany rozkrój” w planie. Sprawdź zmianę liczby odcinków w bazie ćwiczeniowej. ProfileCUT dopisuje nowe resztki od 1000 mm, a krótsze pozostałości oznacza jako złom.</p>
+          <p>Otwórz następnie <code>Rama-demo.json</code>, aby powtórzyć porównanie dla czterech długości i dwóch długości handlowych. Sprawdź liczbę użytych sztang, wykorzystanie materiału i długości pozostałości.</p>
+        </section>
+        <aside class="guide-cta" aria-labelledby="sprawdz-aplikacje">
+          <h2 id="sprawdz-aplikacje">Wypróbuj ProfileCUT na swoim zestawieniu</h2>
+          <p>ProfileCUT w TECHNOLOG oblicza plan cięcia z dostępnych długości i aktualnego stanu magazynu. Projekt możesz zapisać, a plan przekazać operatorowi jako wydruk, XLSX lub CSV.</p>
+          <div class="actions">
+            <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-profilecut-resztki" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+              <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+              <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
+            </a>
+            <a class="button button-outline" href="/Technolog/#dostepnosc">Zobacz plany licencji</a>
+          </div>
+        </aside>
+        <nav class="related" aria-labelledby="wiecej">
+          <h2 id="wiecej">Powiązane instrukcje</h2>
+          <ul>
+            <li><a href="/Technolog/rozkroj-profili-stalowych/#baza-sqlite">Jak skonfigurować wspólną bazę SQLite</a></li>
+            <li><a href="/Technolog/rozkroj-profili-stalowych/">Jak działa optymalizacja rozkroju profili</a></li>
+            <li><a href="/Technolog/tablice-profili-stalowych/#kalkulator">Kalkulator ceny stali i tablice profili</a></li>
+          </ul>
+        </nav>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav aria-label="Dokumenty i pomoc">
+        <a href="/Technolog/polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="/Technolog/regulamin.html">Regulamin</a>
+        <a href="/Technolog/regulamin.html#pomoc">Pomoc i odstąpienie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
