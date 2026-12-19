@@ -5,6 +5,7 @@ https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/
 https://mvpstudio1983.github.io/Technolog/rozkroj-profili-z-resztek/
 https://mvpstudio1983.github.io/Technolog/import-list-ciec-bom/
 https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/
+https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/
 https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/
 https://mvpstudio1983.github.io/Technolog/drukowanie-plikow-z-folderu/
 https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/

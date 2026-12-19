@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rozwinięcie stożka ściętego – kalkulator i DXF | BendCALC</title>
+  <meta name="description" content="Oblicz rozwinięcie stożka ściętego z dwóch średnic i wysokości. Sprawdź promienie, kąt i długości łuków wycinka. Pobierz przykładowy DXF w milimetrach.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Kalkulator rozwinięcia stożka ściętego i przykładowy DXF">
+  <meta property="og:description" content="Z dwóch średnic i wysokości oblicz parametry wycinka pierścienia. Zobacz, jak przygotować rozwinięcie stożka ściętego w BendCALC.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/bendcalc-stozek.jpg">
+  <meta property="og:image:width" content="1212">
+  <meta property="og:image:height" content="842">
+  <meta property="og:image:alt" content="BendCALC pokazuje rozwinięcie stożka ściętego obok rzutu z dwiema średnicami">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=6">
+  <script src="/Technolog/assets/kalkulator-stozka.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/#kalkulator",
+        "name": "Kalkulator rozwinięcia stożka ściętego",
+        "url": "https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/",
+        "description": "Oblicza promienie, kąt i długości łuków rozwinięcia stożka ściętego z dwóch średnic i wysokości osiowej.",
+        "inLanguage": "pl",
+        "isAccessibleForFree": true,
+        "applicationCategory": "UtilitiesApplication",
+        "browserRequirements": "JavaScript",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "TECHNOLOG", "item": "https://mvpstudio1983.github.io/Technolog/"},
+          {"@type": "ListItem", "position": 2, "name": "BendCALC", "item": "https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"},
+          {"@type": "ListItem", "position": 3, "name": "Rozwinięcie stożka ściętego", "item": "https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Nawigacja główna">
+        <a href="/Technolog/#przyklady">Przykłady</a>
+        <a href="/Technolog/#moduly">Moduły</a>
+        <a href="/Technolog/#dostepnosc">Licencje</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-bendcalc-stozek">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell guide section" id="tresc">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Ścieżka nawigacji">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/rozwiniecia-blach/">BendCALC</a></li>
+            <li aria-current="page">Rozwinięcie stożka ściętego</li>
+          </ol>
+        </nav>
+        <h1>Kalkulator rozwinięcia stożka ściętego</h1>
+        <p class="lead">Podaj dwie średnice i wysokość osiową stożka prostego. Otrzymasz wymiary wycinka pierścienia, który odpowiada pobocznicy stożka po rozłożeniu na płasko.</p>
+        <nav class="actions" aria-label="Wzory i plik ćwiczeniowy">
+          <a href="#przyklad">Przykładowy plik DXF</a>
+          <a href="#wzor">Jak obliczyć promienie i kąt</a>
+        </nav>
+      </header>
+
+      <section class="price-calculator" id="kalkulator" aria-labelledby="stozek-tytul">
+        <h2 id="stozek-tytul">Oblicz wymiary wycinka</h2>
+        <p id="wymiary-stozka">Wpisz obie średnice z tej samej powierzchni oraz wysokość między płaszczyznami końców. Wynik dotyczy pełnego obwodu bez korekty na szew.</p>
+        <form id="kalkulator-stozka-formularz" aria-describedby="wymiary-stozka" hidden novalidate>
+          <div class="calculator-fields">
+            <label>
+              Większa średnica (mm)
+              <input name="largeDiameter" type="text" inputmode="decimal" value="400" required>
+            </label>
+            <label>
+              Mniejsza średnica (mm)
+              <input name="smallDiameter" type="text" inputmode="decimal" value="240" required>
+            </label>
+            <label>
+              Wysokość osiowa (mm)
+              <input name="height" type="text" inputmode="decimal" value="300" required>
+            </label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Oblicz rozwinięcie</button>
+            <output class="calculator-result" id="status-stozka"></output>
+          </div>
+        </form>
+        <div id="wynik-stozka">
+          <h3 id="tytul-wyniku-stozka">Wynik dla 400 × 240 × 300 mm</h3>
+          <dl class="demo-result">
+            <div><dt>Promień zewnętrzny</dt><dd><span id="promien-zewnetrzny-stozka">776,209</span> mm</dd></div>
+            <div><dt>Promień wewnętrzny</dt><dd><span id="promien-wewnetrzny-stozka">465,725</span> mm</dd></div>
+            <div><dt>Kąt sektora</dt><dd><span id="kat-sektora-stozka">92,759</span>°</dd></div>
+            <div><dt>Długość większego łuku</dt><dd><span id="luk-zewnetrzny-stozka">1 256,637</span> mm</dd></div>
+            <div><dt>Długość mniejszego łuku</dt><dd><span id="luk-wewnetrzny-stozka">753,982</span> mm</dd></div>
+            <div><dt>Tworząca</dt><dd><span id="tworzaca-stozka">310,483</span> mm</dd></div>
+            <div><dt>Pole rozwinięcia</dt><dd><span id="pole-sektora-stozka">312 132,052</span> mm²</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <div class="prose">
+        <section id="przyklad" aria-labelledby="przyklad-tytul">
+          <h2 id="przyklad-tytul">Przykładowe rozwinięcie stożka ściętego w DXF</h2>
+          <p>Plik przedstawia wynik dla średnic 400 i 240 mm oraz wysokości 300 mm. Kontur składa się z dwóch współśrodkowych łuków i dwóch odcinków. Otwórz DXF w CAD i sprawdź, czy większy łuk ma około 1 256,637 mm, czyli obwód większej podstawy.</p>
+          <p><a class="button" href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Pobierz przykładowy DXF (mm)</a></p>
+        </section>
+        <section id="wzor" aria-labelledby="wzor-tytul">
+          <h2 id="wzor-tytul">Jak obliczyć promienie i kąt sektora</h2>
+          <p>Podziel różnicę średnic przez dwa. Wraz z wysokością osiową tworzy ona przyprostokątne trójkąta. Przeciwprostokątna to tworząca stożka. Dla średnic 400 i 240 mm różnica promieni wynosi 80 mm, a tworząca przy wysokości 300 mm ma 310,483 mm.</p>
+          <p>Promień zewnętrzny wycinka otrzymasz, mnożąc tworzącą przez większy promień podstawy i dzieląc przez różnicę promieni podstaw. W ten sam sposób oblicz promień wewnętrzny, używając mniejszej podstawy. Kąt sektora to 360° pomnożone przez stosunek różnicy promieni podstaw do tworzącej.</p>
+          <p><a href="https://opentextbc.ca/patterndevelopment/chapter/frustum-of-a-cone/">Zobacz konstrukcję graficzną rozwinięcia stożka w podręczniku BCcampus</a>.</p>
+        </section>
+      </div>
+      <section class="guide-cta" aria-labelledby="bendcalc-tytul">
+        <h2 id="bendcalc-tytul">Rozwinięcie blachy z grubością i korektą na szew</h2>
+        <p>W BendCALC wybierz „Stożek ścięty”. Ustaw odniesienie średnicy, grubość blachy, współczynnik K i korektę na szew. Zobaczysz jednocześnie płaski sektor i rzut osiowy po walcowaniu. Gotowy wynik możesz wyeksportować do DXF lub CSV.</p>
+        <div class="actions">
+          <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-bendcalc-stozek" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
+          </a>
+          <a class="button button-outline" href="/Technolog/rozwiniecia-blach/">Zobacz funkcje BendCALC</a>
+        </div>
+      </section>
+      <figure class="app-figure">
+        <a href="/Technolog/assets/bendcalc-stozek.jpg" aria-label="Powiększ widok rozwinięcia stożka w BendCALC">
+          <img src="/Technolog/assets/bendcalc-stozek.jpg" width="1212" height="842" alt="BendCALC z płaskim wycinkiem, rzutem osiowym stożka oraz polami grubości blachy i korekty na szew." loading="lazy" decoding="async">
+        </a>
+        <figcaption>W przykładzie z BendCALC średnice odnoszą się do wewnętrznej powierzchni blachy o grubości 3 mm. Program uwzględnia położenie warstwy obojętnej.</figcaption>
+      </figure>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav aria-label="Dokumenty i pomoc">
+        <a href="/Technolog/polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="/Technolog/regulamin.html">Regulamin</a>
+        <a href="/Technolog/regulamin.html#pomoc">Pomoc i odstąpienie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
