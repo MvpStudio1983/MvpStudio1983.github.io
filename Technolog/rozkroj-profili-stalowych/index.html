@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Optymalizacja rozkroju profili stalowych | ProfileCUT</title>
-  <meta name="description" content="Planuj rozkrój profili stalowych w ProfileCUT. Zobacz, jak wykorzystać resztki po cięciu i w kilku krokach podłączyć wspólny magazyn odpadów SQLite.">
+  <meta name="description" content="Zobacz kolorowe mapy cięcia i przykładowy wydruk rozkroju profili w ProfileCUT. Sprawdź, jak wykorzystać resztki i skonfigurować wspólny magazyn SQLite.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="TECHNOLOG">
   <meta property="og:title" content="Optymalizacja rozkroju profili stalowych | ProfileCUT">
-  <meta property="og:description" content="Planuj rozkrój profili stalowych w ProfileCUT. Zobacz, jak wykorzystać resztki po cięciu i w kilku krokach podłączyć wspólny magazyn odpadów SQLite.">
+  <meta property="og:description" content="Zobacz kolorowe mapy cięcia i przykładowy wydruk rozkroju profili w ProfileCUT. Sprawdź, jak wykorzystać resztki i skonfigurować wspólny magazyn SQLite.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg">
   <meta property="og:image:width" content="1386">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Plan cięcia przykładowych profili RHS z podziałem detali na pręty i podsumowaniem rozkroju">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
-  <link rel="stylesheet" href="/Technolog/styles.css?v=3">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=6">
   <style>
     .app-figure img.config-preview {
       aspect-ratio: 1386 / 440;
@@ -34,7 +34,7 @@
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/",
         "name": "Optymalizacja rozkroju profili stalowych | ProfileCUT",
-        "description": "Planuj rozkrój profili stalowych w ProfileCUT. Zobacz, jak wykorzystać resztki po cięciu i w kilku krokach podłączyć wspólny magazyn odpadów SQLite.",
+        "description": "Zobacz kolorowe mapy cięcia i przykładowy wydruk rozkroju profili w ProfileCUT. Sprawdź, jak wykorzystać resztki i skonfigurować wspólny magazyn SQLite.",
         "inLanguage": "pl",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -92,16 +92,42 @@
           </a>
         </p>
         <nav class="actions" aria-label="Instrukcje ProfileCUT">
+          <a href="#plan-i-wydruk">Zobacz plan rozkroju i wydruk</a>
           <a href="/Technolog/import-list-ciec-bom/#pliki">Wzory list cięć do importu</a>
           <a href="/Technolog/rozkroj-profili-z-resztek/">Ćwiczenie z rozkroju i magazynu</a>
           <a href="#magazyn-odpadow">Jak działa magazyn odpadów</a>
           <a href="#baza-sqlite">Jak skonfigurować bazę SQLite</a>
         </nav>
       </header>
-      <figure class="app-figure">
-        <a href="/Technolog/assets/profilecut-plan-rozkroju.jpg" aria-label="Powiększ zrzut. Plan cięcia przykładowych profili RHS z podziałem detali na pręty i podsumowaniem rozkroju"><img src="/Technolog/assets/profilecut-plan-rozkroju.jpg" width="1386" height="863" alt="Plan cięcia przykładowych profili RHS z podziałem detali na pręty i podsumowaniem rozkroju" fetchpriority="high"></a>
-        <figcaption>Plan rozkroju przykładowej ramy z profili RHS 40 × 20 × 2 mm</figcaption>
-      </figure>
+      <section id="plan-i-wydruk" aria-labelledby="plan-i-wydruk-tytul">
+        <h2 id="plan-i-wydruk-tytul">Plan rozkroju w programie i wydruk dla operatora</h2>
+        <p class="prose">Po wybraniu „Oblicz rozkrój” otwiera się karta „Plan rozkroju”. Na mapach kolorowe odcinki pokazują kolejność detali na sztandze, ich oznaczenia, długości i skosy. Widać też stratę na brzeszczot oraz pozostały odcinek.</p>
+        <figure class="app-figure">
+          <a href="/Technolog/assets/profilecut-plan-rozkroju.jpg" aria-label="Powiększ zrzut karty Plan rozkroju w ProfileCUT">
+            <img src="/Technolog/assets/profilecut-plan-rozkroju.jpg" width="1386" height="863" alt="Karta Plan rozkroju w ProfileCUT z kolorowymi mapami cięcia, numerami detali, szkicem przekroju RHS i miejscem na podpis pracownika." fetchpriority="high">
+          </a>
+          <figcaption>Zrzut z ProfileCUT. Rozkrój 36 detali przykładowej ramy na 7 sztangach przy wykorzystaniu materiału 92%.</figcaption>
+        </figure>
+        <div class="profilecut-print-preview">
+          <div class="prose">
+            <h3>Jak wydrukować mapy cięcia</h3>
+            <ol>
+              <li>W karcie „Plan rozkroju” wybierz wszystkie profile lub jeden profil i ustaw kolejność planu.</li>
+              <li>Kliknij „Drukuj / PDF”. W oknie wydruku wybierz drukarkę albo zapis do PDF.</li>
+            </ol>
+            <p>Wydruk zawiera mapy cięcia, plan zbiorczy i kontrolę zapotrzebowania. Przy każdej sztandze jest miejsce na datę wykonania i podpis pracownika.</p>
+            <div class="actions">
+              <a class="button" href="/Technolog/assets/profilecut-plan-rozkroju-do-druku.pdf" download>Pobierz przykładowy wydruk (PDF)</a>
+            </div>
+          </div>
+          <figure class="app-figure">
+            <a href="/Technolog/assets/profilecut-plan-rozkroju-do-druku.pdf" aria-label="Otwórz pełny przykładowy wydruk rozkroju">
+              <img src="/Technolog/assets/profilecut-wydruk-planu-rozkroju.png" width="952" height="1348" alt="Pierwsza strona przykładowego wydruku ProfileCUT z mapą cięcia, podsumowaniem zużycia materiału i polami daty oraz podpisu." loading="lazy" decoding="async">
+            </a>
+            <figcaption>Pierwsza strona przykładowego wydruku. Pełny PDF zawiera pięć wzorców cięcia.</figcaption>
+          </figure>
+        </div>
+      </section>
       <div class="prose">
       <section>
         <h2>Od zestawienia detali do listy cięć</h2>
