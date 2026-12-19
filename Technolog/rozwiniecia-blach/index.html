@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rozwinięcia blach giętych i walcowanych | BendCALC</title>
-  <meta name="description" content="Oblicz rozwinięcie blachy w BendCALC. Sprawdź osie gięcia, oblicz rozwinięcie walca lub stożka ściętego i wyeksportuj DXF lub CSV.">
+  <title>Obliczenia gięcia i rozwinięcia blach | BendCALC</title>
+  <meta name="description" content="Oblicz rozwinięcie blachy do gięcia. Zobacz, jak użyć współczynnika K, naddatku BA i odliczenia BD na przykładzie dwóch gięć 90° z BendCALC.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Rozwinięcia blach giętych i walcowanych | BendCALC">
-  <meta property="og:description" content="Oblicz rozwinięcie blachy w BendCALC. Sprawdź osie gięcia, oblicz rozwinięcie walca lub stożka ściętego i wyeksportuj DXF lub CSV.">
+  <meta property="og:title" content="Obliczenia gięcia i rozwinięcia blach | BendCALC">
+  <meta property="og:description" content="Oblicz rozwinięcie blachy do gięcia. Zobacz, jak użyć współczynnika K, naddatku BA i odliczenia BD na przykładzie dwóch gięć 90° z BendCALC.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/bendcalc-giecie.jpg">
   <meta property="og:image:width" content="1212">
@@ -26,8 +26,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/",
-        "name": "Rozwinięcia blach giętych i walcowanych | BendCALC",
-        "description": "Oblicz rozwinięcie blachy w BendCALC. Sprawdź osie gięcia, oblicz rozwinięcie walca lub stożka ściętego i wyeksportuj DXF lub CSV.",
+        "name": "Obliczenia gięcia i rozwinięcia blach | BendCALC",
+        "description": "Oblicz rozwinięcie blachy do gięcia. Zobacz, jak użyć współczynnika K, naddatku BA i odliczenia BD na przykładzie dwóch gięć 90° z BendCALC.",
         "inLanguage": "pl",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -84,7 +84,10 @@
             <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
           </a>
         </p>
-        <p><a href="/Technolog/rozwiniecie-stozka-scietego/">Kalkulator rozwinięcia stożka ściętego i przykładowy DXF</a></p>
+        <nav class="actions" aria-label="Przykłady obliczeń BendCALC">
+          <a href="#obliczenia-giecia">Przykład obliczeń dla dwóch gięć 90°</a>
+          <a href="/Technolog/rozwiniecie-stozka-scietego/">Kalkulator rozwinięcia stożka ściętego i przykładowy DXF</a>
+        </nav>
       </header>
       <figure class="app-figure">
         <a href="/Technolog/assets/bendcalc-giecie.jpg" aria-label="Powiększ zrzut. BendCALC pokazuje dwa gięcia, rysunek płaskiego rozwinięcia, osie G1 i G2 oraz przekrój po gięciu">
@@ -103,7 +106,16 @@
           <li>Wprowadź długości ramion oraz dla każdego gięcia kąt obrotu, promień wewnętrzny i kierunek. Możesz także wpisać zmierzone odliczenie gięcia (BD) dla danej pozycji.</li>
           <li>Odczytaj długość rozwinięcia i położenie osi gięć. Sprawdź przekrój na rysunku i zapisz wynik w DXF lub CSV.</li>
         </ol>
-        <p>Przykład na zrzucie wykorzystuje blachę o grubości 2 mm, ramiona 50, 100 i 50 mm oraz dwa gięcia o 90°. Długość rozwinięcia wyświetlona dla tych danych to 192,796 mm.</p>
+      </section>
+      <section id="obliczenia-giecia">
+        <h2>Obliczenia gięcia blachy 2 mm krok po kroku</h2>
+        <p>Odtwórz przykład ze zrzutu w zakładce „Gięcie”. Ustaw blachę o grubości 2 mm i szerokości 250 mm, współczynnik K = 0,4 oraz pomiar do naroży zewnętrznych. Wprowadź ramiona 50, 100 i 50 mm. Dla obu gięć wpisz obrót 90°, promień wewnętrzny 2 mm i kierunek „Góra”. Pozostaw pola BD puste, aby program obliczył odliczenia ze współczynnika K.</p>
+        <ol>
+          <li><strong>Naddatek na gięcie (BA).</strong> To długość łuku w warstwie obojętnej. Pomnóż kąt obrotu w radianach przez promień wewnętrzny powiększony o iloczyn K i grubości. Dla jednego gięcia otrzymasz π/2 × (2 + 0,4 × 2) ≈ <strong>4,398 mm</strong>.</li>
+          <li><strong>Odliczenie gięcia (BD).</strong> Przy wymiarach do naroży zewnętrznych odejmij BA od dwukrotności odsunięcia naroża. Odsunięcie to (promień wewnętrzny + grubość) × tan(połowy kąta obrotu). Przy 90° wynosi 4 mm, więc BD ≈ 2 × 4 − 4,398 = <strong>3,602 mm</strong> na gięcie.</li>
+          <li><strong>Długość płaskiego rozwinięcia.</strong> Zsumuj ramiona i odejmij BD obu gięć. Otrzymasz około <strong>192,796 mm</strong>. BendCALC pokazuje formatkę 192,796 × 250 mm i osie gięcia w odległości 48,199 oraz 144,597 mm od początku.</li>
+        </ol>
+        <p>K = 0,4 należy do tego przykładu. Dla własnego materiału i oprzyrządowania oprzyj obliczenia na pomiarze próbnego gięcia. Jeśli masz zmierzone odliczenie, wpisz je w kolumnie BD dla odpowiedniego gięcia. Zobacz także <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">wzór naddatku na gięcie w dokumentacji Autodesk</a>.</p>
       </section>
       <section>
         <h2>Rozwinięcie walca, łuku i stożka ściętego</h2>

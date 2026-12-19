@@ -145,6 +145,11 @@ img { display: block; max-width: 100%; height: auto; }
 .calculator-result { max-width: 100%; color: var(--teal); font-weight: 750; overflow-wrap: anywhere; }
 .calculator-result[data-state="error"] { color: #9c292d; font-weight: 650; }
 .calculator-example { margin: 1rem 0 0; color: var(--muted); font-size: .92rem; }
+.profile-mass-table { width: 100%; max-width: 34rem; border-collapse: collapse; background: white; font-variant-numeric: tabular-nums; }
+.profile-mass-table caption { padding-bottom: .5rem; color: var(--muted); text-align: left; }
+.profile-mass-table :is(th, td) { padding: .5rem clamp(.35rem, 2vw, .9rem); border-bottom: 1px solid var(--line); text-align: right; }
+.profile-mass-table :is(thead, tbody th) { background: #e7f2f2; }
+.profile-mass-table tr > :first-child { text-align: left; }
 .site-footer { color: var(--muted); background: white; border-top: 1px solid var(--line); }
 
 @media (max-width: 49rem) {

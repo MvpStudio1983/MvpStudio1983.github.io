@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kalkulator ceny stali zł/m ↔ zł/kg | Steel Converter</title>
-  <meta name="description" content="Przelicz cenę stali za metr na zł/kg lub odwrotnie w kalkulatorze online. Podaj masę profilu w kg/m i zobacz, gdzie w TECHNOLOG szukać tablic profili.">
+  <title>Tablice profili stalowych IPE i kalkulator masy | Steel Converter</title>
+  <meta name="description" content="Sprawdź wymiary i masę profili IPE w kg/m. Oblicz masę odcinka lub całej partii i przelicz cenę stali z zł/m na zł/kg lub odwrotnie.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Kalkulator ceny stali zł/m ↔ zł/kg | Steel Converter">
-  <meta property="og:description" content="Sprawdź wymiary, pole przekroju i masę profili stalowych w kg/m. Przelicz cenę za metr na zł/kg lub odwrotnie w Steel Converter na Windows.">
+  <meta property="og:title" content="Tablice profili stalowych IPE i kalkulator masy | Steel Converter">
+  <meta property="og:description" content="Sprawdź wymiary i masę profili IPE w kg/m. Oblicz masę odcinka lub całej partii i przelicz cenę stali z zł/m na zł/kg lub odwrotnie.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/steel-converter-ipe100.jpg">
   <meta property="og:image:width" content="1392">
@@ -18,8 +18,8 @@
   <meta property="og:image:alt" content="Steel Converter z wymiarami IPE 100, masą 8,104 kg/m i przykładowym przeliczeniem 80 zł/m na 9,87 zł/kg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
-  <link rel="stylesheet" href="/Technolog/styles.css?v=3">
-  <script src="/Technolog/assets/kalkulator-ceny-stali.js" defer></script>
+  <link rel="stylesheet" href="/Technolog/styles.css?v=9">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=2" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,8 +27,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/",
-        "name": "Tablice profili stalowych i przelicznik cen | Steel Converter",
-        "description": "Sprawdź wymiary, pole przekroju i masę profili stalowych w kg/m. Przelicz cenę za metr na zł/kg lub odwrotnie w Steel Converter na Windows.",
+        "name": "Tablice profili stalowych IPE i kalkulator masy | Steel Converter",
+        "description": "Sprawdź wymiary i masę profili IPE w kg/m. Oblicz masę odcinka lub całej partii i przelicz cenę stali z zł/m na zł/kg lub odwrotnie.",
         "inLanguage": "pl",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -77,9 +77,48 @@
         <nav aria-label="Ścieżka nawigacji">
           <ol class="breadcrumb"><li><a href="/Technolog/">TECHNOLOG</a></li><li aria-current="page">Steel Converter</li></ol>
         </nav>
-        <h1>Kalkulator ceny stali i tablice profili</h1>
-        <p class="lead">Porównaj oferty podane w zł/m i zł/kg. Wpisz masę jednego metra profilu oraz cenę z oferty, a kalkulator przeliczy ją na wybraną jednostkę.</p>
+        <h1>Tablice profili stalowych i kalkulator masy</h1>
+        <p class="lead">Sprawdź masę profilu IPE w kg/m, policz, ile waży odcinek lub cała partia, i przelicz cenę stali za metr na cenę za kilogram.</p>
+        <nav class="actions" aria-label="Tablica i kalkulatory Steel Converter">
+          <a href="#tablica-mas">Tablica mas IPE</a>
+          <a href="#kalkulator-masy">Policz masę profilu</a>
+          <a href="#kalkulator">Przelicz cenę stali</a>
+        </nav>
       </header>
+      <div class="prose">
+        <section id="tablica-mas">
+          <h2>Masy i wymiary dwuteowników IPE</h2>
+          <table class="profile-mass-table">
+            <caption>Przykładowe profile gorącowalcowane IPE</caption>
+            <thead>
+              <tr><th scope="col">Profil</th><th scope="col">Wys. (mm)</th><th scope="col">Szer. (mm)</th><th scope="col">Masa (kg/m)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IPE 80</th><td>80</td><td>46</td><td>6,0</td></tr>
+              <tr><th scope="row">IPE 100</th><td>100</td><td>55</td><td>8,1</td></tr>
+              <tr><th scope="row">IPE 120</th><td>120</td><td>64</td><td>10,4</td></tr>
+              <tr><th scope="row">IPE 140</th><td>140</td><td>73</td><td>12,9</td></tr>
+              <tr><th scope="row">IPE 160</th><td>160</td><td>82</td><td>15,8</td></tr>
+            </tbody>
+          </table>
+          <p>Wartości nominalne pochodzą z <a href="https://sections.arcelormittal.com/repository2/Sections/Sections_MB_ArcelorMittal_FR_EN_DE.pdf#page=52">katalogu ArcelorMittal</a> i są zaokrąglone do 0,1 kg/m. Sprawdź pełne oznaczenie w ofercie. Na przykład IPE 100 ma w tej tabeli 8,1 kg/m, a lżejszy IPE A 100 ma 6,9 kg/m. Steel Converter pokazuje dla IPE 100 wartość 8,104 kg/m obliczoną z geometrii nominalnej.</p>
+        </section>
+      </div>
+      <section class="price-calculator" id="kalkulator-masy" aria-labelledby="kalkulator-masy-tytul">
+        <h2 id="kalkulator-masy-tytul">Kalkulator masy profilu</h2>
+        <form id="kalkulator-masy-formularz" hidden novalidate>
+          <div class="calculator-fields">
+            <label>Masa jednego metra (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+            <label>Długość odcinka (m)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
+            <label>Liczba jednakowych odcinków<input name="quantity" type="text" inputmode="numeric" value="1" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Oblicz masę</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Pomnóż masę liniową przez długość w metrach i liczbę odcinków. Jeden odcinek IPE 100 o długości 6 m waży około 48,624 kg przy masie liniowej 8,104 kg/m.</p>
+      </section>
       <section class="price-calculator" id="kalkulator" aria-labelledby="kalkulator-tytul">
         <h2 id="kalkulator-tytul">Przelicz cenę za metr lub kilogram</h2>
         <form id="kalkulator-ceny-formularz" hidden novalidate>

@@ -14,10 +14,10 @@ function readDecimal(input) {
   return /^(\d+(\.\d*)?|\.\d+)$/.test(value) ? Number(value) : NaN;
 }
 
-function showInputError(input, message) {
+function showInputError(output, input, message) {
   input.setAttribute("aria-invalid", "true");
-  result.textContent = message;
-  result.dataset.state = "error";
+  output.textContent = message;
+  output.dataset.state = "error";
   input.focus();
 }
 
@@ -34,18 +34,18 @@ calculator.addEventListener("submit", (event) => {
   const inputPrice = readDecimal(price);
   const massPerMetre = readDecimal(mass);
   if (!Number.isFinite(inputPrice)) {
-    showInputError(price, "Wpisz cenę jako liczbę nieujemną, np. 80 lub 80,50.");
+    showInputError(result, price, "Wpisz cenę jako liczbę nieujemną, np. 80 lub 80,50.");
     return;
   }
   if (!Number.isFinite(massPerMetre) || massPerMetre <= 0) {
-    showInputError(mass, "Wpisz masę jednego metra większą od zera, np. 8,104.");
+    showInputError(result, mass, "Wpisz masę jednego metra większą od zera, np. 8,104.");
     return;
   }
 
   const fromMetre = direction.value === "m-kg";
   const converted = fromMetre ? inputPrice / massPerMetre : inputPrice * massPerMetre;
   if (!Number.isFinite(converted)) {
-    showInputError(mass, "Podane wartości dają zbyt duży wynik. Sprawdź wpisane jednostki.");
+    showInputError(result, mass, "Podane wartości dają zbyt duży wynik. Sprawdź wpisane jednostki.");
     return;
   }
 
@@ -55,3 +55,49 @@ calculator.addEventListener("submit", (event) => {
 });
 
 calculator.hidden = false;
+
+const massCalculator = document.querySelector("#kalkulator-masy-formularz");
+const { mass: linearMass, partLength, quantity } = massCalculator.elements;
+const massResult = massCalculator.querySelector("output");
+const formatMass = new Intl.NumberFormat("pl-PL", { maximumFractionDigits: 3 });
+
+function describeMass(value) {
+  return value < 0.001 ? "poniżej 0,001 kg" : `${formatMass.format(value)} kg`;
+}
+
+massCalculator.addEventListener("input", () => {
+  for (const input of [linearMass, partLength, quantity]) input.removeAttribute("aria-invalid");
+  massResult.textContent = "";
+  delete massResult.dataset.state;
+});
+
+massCalculator.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const massPerMetre = readDecimal(linearMass);
+  const lengthInMetres = readDecimal(partLength);
+  const parts = /^\d+$/.test(quantity.value.trim()) ? Number(quantity.value) : NaN;
+  if (!Number.isFinite(massPerMetre) || massPerMetre <= 0) {
+    showInputError(massResult, linearMass, "Wpisz dodatnią masę jednego metra w kg/m.");
+    return;
+  }
+  if (!Number.isFinite(lengthInMetres) || lengthInMetres <= 0) {
+    showInputError(massResult, partLength, "Wpisz dodatnią długość odcinka w metrach.");
+    return;
+  }
+  if (!Number.isSafeInteger(parts) || parts <= 0) {
+    showInputError(massResult, quantity, "Wpisz dodatnią, całkowitą liczbę odcinków.");
+    return;
+  }
+
+  const pieceMass = massPerMetre * lengthInMetres;
+  const totalMass = pieceMass * parts;
+  if (!Number.isFinite(totalMass) || totalMass <= 0) {
+    showInputError(massResult, quantity, "Podane wartości wykraczają poza zakres obliczeń.");
+    return;
+  }
+
+  delete massResult.dataset.state;
+  massResult.textContent = `Jeden odcinek: ${describeMass(pieceMass)}. Łącznie: ${describeMass(totalMass)}.`;
+});
+
+massCalculator.hidden = false;
