@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="Okno TECHNOLOG z pięcioma modułami do przygotowania produkcji stalowej">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
-  <link rel="stylesheet" href="/Technolog/styles.css?v=7">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=8">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,6 +32,14 @@
     "operatingSystem": "Windows 10 (19045+) i Windows 11, x64",
     "inLanguage": "pl",
     "screenshot": "https://mvpstudio1983.github.io/Technolog/zrzut-technolog.png",
+    "installUrl": "https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&gl=PL",
+    "featureList": [
+      "Konwersja plików NC1 do DXF",
+      "Optymalizacja rozkroju profili",
+      "Rozwinięcia blach giętych i walcowanych",
+      "Wydruk wsadowy PDF, DWG i Excel",
+      "Tablice profili stalowych i przelicznik cen"
+    ],
     "publisher": {"@type": "Organization", "name": "MVPStudio1983"}
   }
   </script>
@@ -44,6 +52,7 @@
       <nav aria-label="Nawigacja główna">
         <a href="#przyklady">Przykłady</a>
         <a href="#moduly">Moduły</a>
+        <a href="/Technolog/przygotowanie-produkcji-stalowej/">Poradnik</a>
         <a href="#dostepnosc">Licencje</a>
         <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-home">Microsoft Store</a>
         <a href="/Technolog/regulamin.html#pomoc">Pomoc</a>
@@ -65,7 +74,10 @@
           </div>
         </div>
         <figure class="app-figure hero-figure">
-          <img src="/Technolog/zrzut-technolog.png" width="1366" height="768" alt="Główne okno TECHNOLOG z kafelkami NC Steel, ProfileCUT, BendCALC, PrintHUB i Steel Converter oraz panelem licencji" fetchpriority="high">
+          <picture>
+            <source type="image/webp" srcset="/Technolog/zrzut-technolog-1366.webp">
+            <img src="/Technolog/zrzut-technolog.png" width="1366" height="768" alt="Główne okno TECHNOLOG z kafelkami NC Steel, ProfileCUT, BendCALC, PrintHUB i Steel Converter oraz panelem licencji" fetchpriority="high">
+          </picture>
           <figcaption>Ekran główny aplikacji TECHNOLOG na Windows</figcaption>
         </figure>
       </div>
@@ -99,8 +111,16 @@
             <strong>Oblicz rozwinięcie stożka ściętego</strong>
             <span>Podaj dwie średnice i wysokość. Sprawdź promienie, kąt sektora i pobierz przykładowy DXF.</span>
           </a></li>
+          <li><a class="module-card" href="/Technolog/kalkulator-sztang/">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Policz potrzebną liczbę sztang</strong>
+            <span>Porównaj dwie długości handlowe i oblicz zużycie materiału z uwzględnieniem rzazu i przycięcia końców.</span>
+          </a></li>
         </ul>
-        <p class="actions"><a href="/Technolog/import-list-ciec-bom/">Przykładowe listy cięć do ProfileCUT w Excelu, CSV, PDF i innych formatach</a></p>
+        <p class="actions">
+          <a href="/Technolog/import-list-ciec-bom/">Przykładowe listy cięć do ProfileCUT</a>
+          <a href="/Technolog/przygotowanie-produkcji-stalowej/">Przygotowanie produkcji stalowej od rysunku do wydruku</a>
+        </p>
       </div>
     </section>
     <section class="shell section" id="moduly" aria-labelledby="moduly-tytul">

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ile sztang potrzeba? Kalkulator cięcia profili | ProfileCUT</title>
+  <meta name="description" content="Policz, ile jednakowych detali zmieści się na sztandze, uwzględnij rzaz i naddatki oraz porównaj zakup profili o dwóch długościach handlowych.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Ile sztang potrzeba do wycięcia jednakowych detali?">
+  <meta property="og:description" content="Porównaj dwie długości handlowe. Sprawdź liczbę sztang, zużycie materiału i pozostałość po cięciu.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg">
+  <meta property="og:image:width" content="1386">
+  <meta property="og:image:height" content="863">
+  <meta property="og:image:alt" content="ProfileCUT z kolorowymi mapami rozkroju i podsumowaniem wykorzystania materiału">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=8">
+  <script src="/Technolog/assets/kalkulator-sztang.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/#kalkulator",
+        "name": "Kalkulator liczby sztang",
+        "url": "https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/",
+        "description": "Porównuje liczbę sztang o dwóch długościach handlowych dla jednakowych odcinków, z uwzględnieniem rzazu i naddatków.",
+        "inLanguage": "pl",
+        "isAccessibleForFree": true,
+        "applicationCategory": "UtilitiesApplication",
+        "browserRequirements": "JavaScript",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PLN"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "TECHNOLOG", "item": "https://mvpstudio1983.github.io/Technolog/"},
+          {"@type": "ListItem", "position": 2, "name": "ProfileCUT", "item": "https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"},
+          {"@type": "ListItem", "position": 3, "name": "Kalkulator liczby sztang", "item": "https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Nawigacja główna">
+        <a href="/Technolog/#przyklady">Przykłady</a>
+        <a href="/Technolog/#moduly">Moduły</a>
+        <a href="/Technolog/#dostepnosc">Licencje</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-liczba-sztang">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell guide section" id="tresc">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Ścieżka nawigacji">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/rozkroj-profili-stalowych/">ProfileCUT</a></li>
+            <li aria-current="page">Kalkulator liczby sztang</li>
+          </ol>
+        </nav>
+        <h1>Ile sztang potrzeba do wycięcia detali?</h1>
+        <p class="lead">Porównaj dwie długości handlowe profilu dla serii jednakowych odcinków. Kalkulator uwzględnia szerokość rzazu i przycięcie końców oraz pokazuje, ile materiału pozostanie po rozkroju.</p>
+      </header>
+      <section class="price-calculator" id="kalkulator" aria-labelledby="kalkulator-tytul">
+        <h2 id="kalkulator-tytul">Porównaj dwie długości handlowe</h2>
+        <form id="kalkulator-sztang-formularz" hidden novalidate>
+          <div class="calculator-fields">
+            <label>Długość detalu (mm)<input name="partLength" type="text" inputmode="decimal" value="1250" required></label>
+            <label>Liczba detali (szt.)<input name="quantity" type="text" inputmode="numeric" value="18" required></label>
+            <label>Rzaz na detal (mm)<input name="kerf" type="text" inputmode="decimal" value="2" required></label>
+            <label>Sztanga A (mm)<input name="stockA" type="text" inputmode="decimal" value="6000" required></label>
+            <label>Sztanga B (mm)<input name="stockB" type="text" inputmode="decimal" value="12000" required></label>
+            <label>Łączne przycięcie końców sztangi (mm)<input name="trim" type="text" inputmode="decimal" value="10" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Porównaj sztangi</button>
+            <output class="calculator-result" id="status-sztang"></output>
+          </div>
+        </form>
+        <div class="plan-grid" id="wyniki-sztang">
+          <section class="plan" data-stock-variant="a">
+            <h3>Sztanga 6 000 mm</h3>
+            <p data-stock-unavailable hidden>Detal z rzazem i naddatkiem nie mieści się na tej sztandze.</p>
+            <dl class="stock-result-values">
+              <div><dt>Detale na pełnej sztandze</dt><dd><span data-stock-value="capacity">4</span> szt.</dd></div>
+              <div><dt>Sztangi do zakupu</dt><dd><span data-stock-value="bars">5</span> szt.</dd></div>
+              <div><dt>Długość zakupionego materiału</dt><dd><span data-stock-value="total">30 000</span> mm</dd></div>
+              <div><dt>Łączna pozostałość po cięciu</dt><dd><span data-stock-value="remaining">7 414</span> mm</dd></div>
+            </dl>
+          </section>
+          <section class="plan" data-stock-variant="b">
+            <h3>Sztanga 12 000 mm</h3>
+            <p data-stock-unavailable hidden>Detal z rzazem i naddatkiem nie mieści się na tej sztandze.</p>
+            <dl class="stock-result-values">
+              <div><dt>Detale na pełnej sztandze</dt><dd><span data-stock-value="capacity">9</span> szt.</dd></div>
+              <div><dt>Sztangi do zakupu</dt><dd><span data-stock-value="bars">2</span> szt.</dd></div>
+              <div><dt>Długość zakupionego materiału</dt><dd><span data-stock-value="total">24 000</span> mm</dd></div>
+              <div><dt>Łączna pozostałość po cięciu</dt><dd><span data-stock-value="remaining">1 444</span> mm</dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+      <div class="prose">
+        <section>
+          <h2>Jak obliczyć liczbę sztang z rzazem</h2>
+          <p>Od długości handlowej odejmij przycięcie obu końców. Pozostałą długość podziel przez długość detalu powiększoną o rzaz. Zaokrąglij wynik w dół, żeby otrzymać liczbę pełnych detali na sztandze. Następnie podziel liczbę zamawianych detali przez ten wynik i zaokrąglij w górę.</p>
+          <p>Dla 18 detali po 1250 mm, rzazu 2 mm i łącznego przycięcia końców 10 mm ze sztangi 6000 mm wychodzą cztery detale, a ze sztangi 12 000 mm dziewięć. Łączna pozostałość to długość zakupionego materiału po odjęciu detali, rzazu i przycięć na każdej sztandze.</p>
+        </section>
+        <section>
+          <h2>Jak przejść od kalkulacji do planu dla operatora</h2>
+          <p>Ten kalkulator porównuje osobno oba warianty dla jednej długości detalu. Jeśli zlecenie ma kilka długości albo obejmuje resztki magazynowe, wczytaj listę do ProfileCUT. Program rozłoży pozycje na dostępnych sztangach i pokaże rozkrój w formie kolorowych map.</p>
+          <p><a href="/Technolog/rozkroj-profili-stalowych/#plan-i-wydruk">Zobacz wygenerowane mapy i przykładowy wydruk rozkroju</a> lub <a href="/Technolog/import-list-ciec-bom/#pliki">pobierz gotową listę do importu</a>.</p>
+        </section>
+      </div>
+    </article>
+    <aside class="guide-cta">
+      <h2>Przelicz własną listę detali w ProfileCUT</h2>
+      <p>W TECHNOLOG możesz połączyć długości handlowe z resztkami z magazynu i wydrukować mapy cięcia dla operatora.</p>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-liczba-sztang" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+        <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+        <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
+      </a>
+    </aside>
+    <nav class="related" aria-labelledby="powiazane">
+      <h2 id="powiazane">Powiązane narzędzia</h2>
+      <ul>
+        <li><a href="/Technolog/rozkroj-profili-stalowych/">ProfileCUT, optymalizacja rozkroju profili</a></li>
+        <li><a href="/Technolog/rozkroj-profili-z-resztek/">Ćwiczenie z rozkroju profili z resztek magazynowych</a></li>
+        <li><a href="/Technolog/tablice-profili-stalowych/#kalkulator">Kalkulator ceny stali w zł/m i zł/kg</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav aria-label="Dokumenty i pomoc">
+        <a href="/Technolog/polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="/Technolog/regulamin.html">Regulamin</a>
+        <a href="/Technolog/regulamin.html#pomoc">Pomoc i odstąpienie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

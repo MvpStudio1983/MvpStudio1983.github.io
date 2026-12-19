@@ -87,7 +87,11 @@ img { display: block; max-width: 100%; height: auto; }
 .resources .module-grid > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .availability { background: #e7f2f2; border-block: 1px solid var(--line); }
 .availability p { max-width: 47rem; }
-.plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; max-width: 51rem; margin-block: 1.5rem; }
+.plan-grid:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; max-width: 51rem; margin-block: 1.5rem; }
+.stock-result-values { margin-block: .75rem 0; }
+.stock-result-values > div { display: flex; justify-content: space-between; gap: .75rem; padding-block: .5rem; }
+.stock-result-values > div + div { border-top: 1px solid var(--line); }
+.stock-result-values dd { margin: 0; font-weight: 750; text-align: end; }
 .plan { padding: 1rem 1.3rem; border: 1px solid var(--line); border-radius: .55rem; background: white; }
 .plan h3 { margin-top: 0; }
 .plan p:last-child { margin-bottom: 0; }

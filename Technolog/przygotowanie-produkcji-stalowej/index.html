@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Przygotowanie produkcji stalowej od DWG do dokumentacji | TECHNOLOG</title>
+  <meta name="description" content="Przećwicz przygotowanie produkcji stalowej. Wyodrębnij detal z DWG, przygotuj DXF, rozplanuj cięcie profili i rozdziel wydruki na drukarkę i ploter.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/przygotowanie-produkcji-stalowej/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Przygotowanie produkcji stalowej od DWG do dokumentacji">
+  <meta property="og:description" content="Praktyczny przebieg pracy z plikami do pobrania. Od detalu z DWG i jego skali po mapę cięcia oraz druk dokumentacji.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/przygotowanie-produkcji-stalowej/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-dwg-skala.jpg">
+  <meta property="og:image:width" content="1166">
+  <meta property="og:image:height" content="783">
+  <meta property="og:image:alt" content="Detal zaznaczony w NC Steel na rysunku zbiorczym DWG">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=8">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Przygotowanie produkcji stalowej od rysunku do wydruku",
+        "description": "Praktyczny przebieg pracy od detalu z DWG i kontroli skali po mapę cięcia oraz wydruk dokumentacji.",
+        "mainEntityOfPage": "https://mvpstudio1983.github.io/Technolog/przygotowanie-produkcji-stalowej/",
+        "image": [
+          "https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-dwg-skala.jpg",
+          "https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg"
+        ],
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "author": {"@type": "Organization", "name": "MVPStudio1983"},
+        "publisher": {"@type": "Organization", "name": "MVPStudio1983"},
+        "inLanguage": "pl"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "TECHNOLOG", "item": "https://mvpstudio1983.github.io/Technolog/"},
+          {"@type": "ListItem", "position": 2, "name": "Przygotowanie produkcji stalowej"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Nawigacja główna">
+        <a href="/Technolog/#przyklady">Przykłady</a>
+        <a href="/Technolog/#moduly">Moduły</a>
+        <a href="/Technolog/#dostepnosc">Licencje</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-dokumentacja-produkcyjna">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell guide section" id="tresc">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Ścieżka nawigacji">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/">TECHNOLOG</a></li>
+            <li aria-current="page">Przygotowanie produkcji stalowej</li>
+          </ol>
+        </nav>
+        <h1>Przygotowanie produkcji stalowej od rysunku do wydruku</h1>
+        <p class="lead">Przećwicz przygotowanie dokumentacji warsztatowej na plikach demonstracyjnych. Wyodrębnij detal z rysunku zbiorczego, rozplanuj cięcie profili i przypisz dokumenty do właściwych formatów papieru.</p>
+        <nav class="actions" aria-label="Etapy przygotowania produkcji">
+          <a href="#dxf">Pliki DXF</a>
+          <a href="#rozkroj">Mapy rozkroju</a>
+          <a href="#rozwiniecie">Rozwinięcia blach</a>
+          <a href="#wydruk">Wydruk kompletu</a>
+        </nav>
+      </header>
+      <div class="prose">
+        <section id="dxf">
+          <h2>1. Przygotuj DXF i sprawdź wymiar detalu</h2>
+          <p>W <a href="/Technolog/detale-z-dwg-do-dxf/">ćwiczeniu z rysunkiem DWG</a> zaznacz pozycję 101 w NC Steel. Po włączeniu opcji „Z wymiarowania” obrys, który na rysunku ma 120 × 70 mm, otrzymuje wymiary 240 × 140 mm. Po eksporcie sprawdź gabaryty, cztery otwory i dwie linie znaczników gięcia w gotowym DXF.</p>
+          <p>Jeśli dostajesz pliki NC lub NC1, otwórz je bezpośrednio w <a href="/Technolog/konwersja-nc1-do-dxf/">NC Steel</a>. W demonstracji NC1 blacha BL-101 również ma wymiary 240 × 140 mm i cztery otwory.</p>
+          <figure class="app-figure">
+            <a href="/Technolog/assets/nc-steel-detale-dwg-skala.jpg" aria-label="Powiększ zrzut wyboru detalu z DWG">
+              <img src="/Technolog/assets/nc-steel-detale-dwg-skala.jpg" width="1166" height="783" alt="NC Steel z zaznaczoną pozycją 101, przeliczeniem skali do 240 × 140 mm i potwierdzeniem zapisu dwóch znaczników gięcia." decoding="async">
+            </a>
+            <figcaption>Pozycja 101 wybrana ze zbiorczego rysunku DWG.</figcaption>
+          </figure>
+        </section>
+        <section id="rozkroj">
+          <h2>2. Z listy materiałowej przygotuj plan cięcia</h2>
+          <p>Wczytaj jeden z <a href="/Technolog/import-list-ciec-bom/#pliki">przykładowych plików z listą cięć</a>. Dane ramy RHS 40 × 20 × 2 mm zawierają cztery pozycje i 36 detali. W ProfileCUT sprawdź długości, ilości i dostępny materiał, a przed obliczeniem ustaw rzaz i naddatki zgodnie z procesem na warsztacie.</p>
+          <p>Otwórz zakładkę „Plan rozkroju”. Na mapach odczytasz, który detal wyciąć z której sztangi oraz ile materiału pozostanie. <a href="/Technolog/rozkroj-profili-stalowych/#plan-i-wydruk">Zobacz, jak przygotować mapy do wydruku</a>. Dla serii jednakowych odcinków <a href="/Technolog/kalkulator-sztang/">porównaj dwie długości handlowe w kalkulatorze liczby sztang</a>, a przy porównaniu ofert <a href="/Technolog/tablice-profili-stalowych/#kalkulator">sprowadź ceny za metr i kilogram do jednej jednostki</a>.</p>
+          <figure class="app-figure">
+            <a href="/Technolog/assets/profilecut-plan-rozkroju.jpg" aria-label="Powiększ zrzut map cięcia w ProfileCUT">
+              <picture>
+                <source type="image/webp" srcset="/Technolog/assets/profilecut-plan-rozkroju-768.webp 768w, /Technolog/assets/profilecut-plan-rozkroju-1386.webp 1386w" sizes="(max-width: 27rem) calc(100vw - 1.5rem), (max-width: 48rem) calc(100vw - 2rem), 46rem">
+                <img src="/Technolog/assets/profilecut-plan-rozkroju.jpg" width="1386" height="863" alt="Kolorowe mapy cięcia sztang na karcie Plan rozkroju w ProfileCUT, z numerami detali i wymiarami." loading="lazy" decoding="async">
+              </picture>
+            </a>
+            <figcaption>Mapa cięcia 36 detali dla przykładowej ramy.</figcaption>
+          </figure>
+        </section>
+        <section id="rozwiniecie">
+          <h2>3. Przygotuj rozwinięcie, jeśli detal ma być gięty</h2>
+          <p>Dla blachy, której rysunek przedstawia kształt po gięciu, w <a href="/Technolog/rozwiniecia-blach/">BendCALC</a> sprawdź płaski obrys i położenie osi gięcia. Zapisany DXF porównaj z dokumentacją detalu. Dla elementu walcowanego możesz osobno przećwiczyć <a href="/Technolog/rozwiniecie-stozka-scietego/">rozwinięcie stożka ściętego</a> i otworzyć przykładowy DXF z sektorem pierścienia.</p>
+        </section>
+        <section id="wydruk">
+          <h2>4. Rozdziel dokumenty między drukarkę a ploter</h2>
+          <p>Rozpakuj <a href="/Technolog/drukowanie-plikow-z-folderu/">folder z ćwiczeniem PrintHUB</a>. Ma ten sam rysunek zbiorczy DWG co ćwiczenie NC Steel, dwa PDF-y i arkusz Excel. Dodaj katalog do kolejki, zostaw PDF-y w koszyku A4, przenieś arkusz do koszyka A3, a rysunek DWG do koszyka plotera.</p>
+          <p>Przed użyciem „Drukuj wszystkie” przejdź po koszykach i sprawdź urządzenie, format, orientację oraz obszar zadruku w podglądzie. Jeśli przekazujesz pliki do dalszej obróbki, zachowaj zweryfikowane DXF-y razem z rysunkami źródłowymi i mapą cięcia.</p>
+        </section>
+      </div>
+    </article>
+    <aside class="guide-cta">
+      <h2>Przećwicz cały przebieg pracy w TECHNOLOG</h2>
+      <p>NC Steel, ProfileCUT, BendCALC, PrintHUB i Steel Converter są dostępne w jednej aplikacji na Windows.</p>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-dokumentacja-produkcyjna" aria-label="Pobierz ze sklepu Microsoft Store — TECHNOLOG">
+        <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+        <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
+      </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav aria-label="Dokumenty i pomoc">
+        <a href="/Technolog/polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="/Technolog/regulamin.html">Regulamin</a>
+        <a href="/Technolog/regulamin.html#pomoc">Pomoc i odstąpienie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
