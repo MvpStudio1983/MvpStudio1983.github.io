@@ -6,8 +6,16 @@ const coneFields = [largeDiameter, smallDiameter, height];
 const coneStatus = document.querySelector("#status-stozka");
 const coneResult = document.querySelector("#wynik-stozka");
 const coneResultTitle = document.querySelector("#tytul-wyniku-stozka");
-const millimetres = new Intl.NumberFormat("pl-PL", { maximumFractionDigits: 3 });
-const displayValue = (value) => value > 0 && value < 0.001 ? "< 0,001" : millimetres.format(value);
+const millimetres = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 3 });
+const displayValue = (value) => value > 0 && value < 0.001 ? `< ${millimetres.format(0.001)}` : millimetres.format(value);
+const {
+  resultLabel = "Wynik dla",
+  invalidDimension = "Wpisz wymiar w milimetrach jako liczbę większą od zera.",
+  equalDiameters = "Równe średnice tworzą walec. W BendCALC skorzystaj z trybu „Walec / łuk”.",
+  invalidDiameter = "W polu mniejszej średnicy wpisz wartość niższą od większej średnicy.",
+  outOfRange = "Wpisane wymiary wykraczają poza zakres obliczeń.",
+  resultMessage = "Obliczono rozwinięcie. Wynik znajduje się poniżej."
+} = coneForm.dataset;
 
 function readPositiveDecimal(input) {
   const value = input.value.trim().replace(",", ".");
@@ -48,31 +56,29 @@ coneForm.addEventListener("submit", (event) => {
   const dimensions = coneFields.map(readPositiveDecimal);
   const invalid = dimensions.findIndex((value) => !Number.isFinite(value) || value <= 0);
   if (invalid !== -1) {
-    showConeError(coneFields[invalid], "Wpisz wymiar w milimetrach jako liczbę większą od zera.");
+    showConeError(coneFields[invalid], invalidDimension);
     return;
   }
 
   const [big, small, axialHeight] = dimensions;
   if (big <= small) {
-    showConeError(smallDiameter, big === small
-      ? "Równe średnice tworzą walec. W BendCALC skorzystaj z trybu „Walec / łuk”."
-      : "W polu mniejszej średnicy wpisz wartość niższą od większej średnicy.");
+    showConeError(smallDiameter, big === small ? equalDiameters : invalidDiameter);
     return;
   }
 
   const values = Object.entries(calculateCone(big, small, axialHeight));
   if (values.some(([, value]) => !Number.isFinite(value) || value <= 0)) {
-    showConeError(largeDiameter, "Wpisane wymiary wykraczają poza zakres obliczeń.");
+    showConeError(largeDiameter, outOfRange);
     return;
   }
 
   for (const [id, value] of values) {
     document.getElementById(id).textContent = displayValue(value);
   }
-  coneResultTitle.textContent = `Wynik dla ${displayValue(big)} × ${displayValue(small)} × ${displayValue(axialHeight)} mm`;
+  coneResultTitle.textContent = `${resultLabel} ${displayValue(big)} × ${displayValue(small)} × ${displayValue(axialHeight)} mm`;
   coneResult.hidden = false;
   delete coneStatus.dataset.state;
-  coneStatus.textContent = "Obliczono rozwinięcie. Wynik znajduje się poniżej.";
+  coneStatus.textContent = resultMessage;
 });
 
 coneForm.hidden = false;

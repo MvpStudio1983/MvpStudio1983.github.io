@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock bar cutting calculator | ProfileCUT</title>
+  <meta name="description" content="Compare two stock lengths to find how many bars you need for identical parts. Allow for saw kerf and end trimming and see how much material is left.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Stock bar cutting calculator">
+  <meta property="og:description" content="Compare two stock lengths to find how many bars you need for identical parts. Allow for saw kerf and end trimming and see how much material is left.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-en.webp">
+  <meta property="og:image:width" content="1400">
+  <meta property="og:image:height" content="880">
+  <meta property="og:image:alt" content="ProfileCUT cutting map showing individual pieces, bar layouts and an RHS section sketch">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/price-window.js" defer></script>
+  <script src="/Technolog/assets/kalkulator-sztang.js?v=2" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/#kalkulator",
+        "name": "Stock bar cutting calculator",
+        "url": "https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/",
+        "description": "Compare two stock lengths to find how many bars you need for identical parts. Allow for saw kerf and end trimming and see how much material is left.",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "applicationCategory": "UtilitiesApplication",
+        "browserRequirements": "JavaScript"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TECHNOLOG",
+            "item": "https://mvpstudio1983.github.io/Technolog/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ProfileCUT",
+            "item": "https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Stock bar cutting calculator",
+            "item": "https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/en/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Main navigation">
+        <a href="/Technolog/en/#modules">Modules</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-stock-calculator">Microsoft Store</a>
+        <details class="language-switch" aria-label="Choose language">
+          <summary>English</summary>
+          <ul>
+            <li><a href="/Technolog/kalkulator-sztang/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><span lang="en" aria-current="page">English</span></li>
+            <li><a href="/Technolog/de/stangenbedarfsrechner/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="/Technolog/fr/calculateur-nombre-de-barres/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/Technolog/es/calculadora-numero-de-barras/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/Technolog/bg/kalkulator-broy-profili/" hreflang="bg" lang="bg">Български</a></li>
+            <li><a href="/Technolog/ru/kalkulyator-kolichestva-shtang/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="/Technolog/tr/profil-boy-adedi-hesaplama/" hreflang="tr" lang="tr">Türkçe</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <aside class="price-window" aria-label="TECHNOLOG licence prices" data-store-market="US" data-store-locale="en-US" data-store-price-unavailable="Check the price in the app" data-price-until="2027-03-01T00:00:00+01:00">
+    <div class="shell price-window-inner">
+      <p class="price-window-deadline" data-price-heading hidden>TECHNOLOG licence prices</p>
+      <p class="price-window-deadline" data-price-deadline>Current prices for new purchases through <time datetime="2027-02-28">28 February 2027</time></p>
+      <dl class="price-window-plans">
+        <div data-store-plan="annual" data-store-price-note="per year · United States"><dt>Annual subscription</dt><dd><strong class="price-window-amount" data-store-amount>199 PLN</strong> <span data-store-note>per year · Poland</span></dd></div>
+        <div data-store-plan="lifetime" data-store-price-note="one-time · United States"><dt>Perpetual licence</dt><dd><strong class="price-window-amount" data-store-amount>149.99 USD</strong> <span data-store-note>one-time · United States</span></dd></div>
+      </dl>
+      <div class="price-window-action">
+        <a class="button" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-stock-calculator-price">Check Microsoft Store</a>
+        <p>Open Plans and license in the app to see pricing for your market.</p>
+      </div>
+    </div>
+  </aside>
+  <main class="shell guide section" id="content">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/en/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/en/steel-profile-cutting-optimization/">ProfileCUT</a></li>
+            <li aria-current="page">Stock bar cutting calculator</li>
+          </ol>
+        </nav>
+        <h1>Stock bar cutting calculator</h1>
+        <p class="lead">Compare two stock lengths to find how many bars you need for identical parts. Allow for saw kerf and end trimming and see how much material is left.</p>
+      </header>
+      <section class="price-calculator" id="kalkulator" aria-labelledby="calculator-title">
+        <h2 id="calculator-title">Compare two stock lengths</h2>
+        <form id="kalkulator-sztang-formularz" hidden novalidate
+          data-bar-label="Stock bar"
+          data-invalid-length="Enter a positive length in millimetres with up to two decimal places."
+          data-invalid-allowance="Enter the kerf and end trim in millimetres. Use zero or a value with up to two decimal places."
+          data-invalid-quantity="Enter a positive whole number of parts."
+          data-out-of-range="The values are outside the calculation range."
+          data-result-message="The comparison results are below.">
+          <div class="calculator-fields">
+            <label>Part length (mm)<input name="partLength" type="text" inputmode="decimal" value="1250" required></label>
+            <label>Number of parts<input name="quantity" type="text" inputmode="numeric" value="18" required></label>
+            <label>Saw kerf per part (mm)<input name="kerf" type="text" inputmode="decimal" value="2" required></label>
+            <label>Stock bar A (mm)<input name="stockA" type="text" inputmode="decimal" value="6000" required></label>
+            <label>Stock bar B (mm)<input name="stockB" type="text" inputmode="decimal" value="12000" required></label>
+            <label>Total end trim per bar (mm)<input name="trim" type="text" inputmode="decimal" value="10" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Compare stock bars</button>
+            <output class="calculator-result" id="status-sztang"></output>
+          </div>
+        </form>
+        <div class="plan-grid" id="wyniki-sztang">
+          <section class="plan" data-stock-variant="a">
+            <h3>Stock bar 6,000 mm</h3>
+            <p data-stock-unavailable hidden>The part, saw kerf and end trim do not fit on this bar.</p>
+            <dl class="stock-result-values">
+              <div><dt>Parts per full bar</dt><dd><span data-stock-value="capacity">4</span></dd></div>
+              <div><dt>Bars to buy</dt><dd><span data-stock-value="bars">5</span></dd></div>
+              <div><dt>Total stock length</dt><dd><span data-stock-value="total">30,000</span> mm</dd></div>
+              <div><dt>Total material left after cutting</dt><dd><span data-stock-value="remaining">7,414</span> mm</dd></div>
+            </dl>
+          </section>
+          <section class="plan" data-stock-variant="b">
+            <h3>Stock bar 12,000 mm</h3>
+            <p data-stock-unavailable hidden>The part, saw kerf and end trim do not fit on this bar.</p>
+            <dl class="stock-result-values">
+              <div><dt>Parts per full bar</dt><dd><span data-stock-value="capacity">9</span></dd></div>
+              <div><dt>Bars to buy</dt><dd><span data-stock-value="bars">2</span></dd></div>
+              <div><dt>Total stock length</dt><dd><span data-stock-value="total">24,000</span> mm</dd></div>
+              <div><dt>Total material left after cutting</dt><dd><span data-stock-value="remaining">1,444</span> mm</dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+      <div class="prose">
+        <section aria-labelledby="formula-title">
+          <h2 id="formula-title">How the stock bar count is calculated</h2>
+          <p>Subtract end trim from the stock length. Divide the usable length by the part length plus saw kerf and round down. Divide the required quantity by the parts per bar and round up. The comparison treats each stock length separately for one part length.</p>
+        </section>
+      </div>
+    </article>
+    <aside class="guide-cta">
+      <h2><a href="/Technolog/en/steel-profile-cutting-optimization/">Steel profile cutting optimization</a></h2>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-stock-calculator">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Get it from</small>Microsoft Store</span>
+          </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav>
+        <a href="/Technolog/polityka-prywatnosci.html" hreflang="pl">Privacy policy (Polish)</a>
+        <a href="/Technolog/regulamin.html" hreflang="pl">Sales and licence terms (Polish)</a>
+        <a href="/Technolog/regulamin.html#pomoc" hreflang="pl">Support (Polish)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

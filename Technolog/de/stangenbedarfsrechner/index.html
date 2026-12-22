@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechner für den Stangenbedarf | ProfileCUT</title>
+  <meta name="description" content="Vergleichen Sie zwei Handelslängen für gleich lange Zuschnitte. Der Rechner berücksichtigt Schnittfuge und Endbeschnitt und zeigt den Stangenbedarf sowie die Restlänge.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Rechner für den Stangenbedarf">
+  <meta property="og:description" content="Vergleichen Sie zwei Handelslängen für gleich lange Zuschnitte. Der Rechner berücksichtigt Schnittfuge und Endbeschnitt und zeigt den Stangenbedarf sowie die Restlänge.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-de.webp">
+  <meta property="og:image:width" content="1400">
+  <meta property="og:image:height" content="880">
+  <meta property="og:image:alt" content="ProfileCUT-Zuschnittplan mit farbigen Schnittbildern und Skizze des Hohlprofils">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/price-window.js" defer></script>
+  <script src="/Technolog/assets/kalkulator-sztang.js?v=2" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/#kalkulator",
+        "name": "Rechner für den Stangenbedarf",
+        "url": "https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/",
+        "description": "Vergleichen Sie zwei Handelslängen für gleich lange Zuschnitte. Der Rechner berücksichtigt Schnittfuge und Endbeschnitt und zeigt den Stangenbedarf sowie die Restlänge.",
+        "inLanguage": "de",
+        "isAccessibleForFree": true,
+        "applicationCategory": "UtilitiesApplication",
+        "browserRequirements": "JavaScript"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TECHNOLOG",
+            "item": "https://mvpstudio1983.github.io/Technolog/de/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ProfileCUT",
+            "item": "https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Rechner für den Stangenbedarf",
+            "item": "https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/de/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="/Technolog/de/#modules">Module</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-stock-calculator">Microsoft Store</a>
+        <details class="language-switch" aria-label="Sprache wählen">
+          <summary>Deutsch</summary>
+          <ul>
+            <li><a href="/Technolog/kalkulator-sztang/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="/Technolog/en/stock-bar-calculator/" hreflang="en" lang="en">English</a></li>
+            <li><span lang="de" aria-current="page">Deutsch</span></li>
+            <li><a href="/Technolog/fr/calculateur-nombre-de-barres/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/Technolog/es/calculadora-numero-de-barras/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/Technolog/bg/kalkulator-broy-profili/" hreflang="bg" lang="bg">Български</a></li>
+            <li><a href="/Technolog/ru/kalkulyator-kolichestva-shtang/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="/Technolog/tr/profil-boy-adedi-hesaplama/" hreflang="tr" lang="tr">Türkçe</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <aside class="price-window" aria-label="TECHNOLOG-Lizenzpreise" data-store-market="DE" data-store-locale="de-DE" data-store-price-unavailable="Preis in der App prüfen" data-price-until="2027-03-01T00:00:00+01:00">
+    <div class="shell price-window-inner">
+      <p class="price-window-deadline" data-price-heading hidden>TECHNOLOG-Lizenzpreise</p>
+      <p class="price-window-deadline" data-price-deadline>Aktuelle Preise für Neukäufe bis einschließlich <time datetime="2027-02-28">28. Februar 2027</time></p>
+      <dl class="price-window-plans">
+        <div data-store-plan="annual" data-store-price-note="pro Jahr · Deutschland"><dt>Jahresabonnement</dt><dd><strong class="price-window-amount" data-store-amount>199 PLN</strong> <span data-store-note>pro Jahr · Polen</span></dd></div>
+        <div data-store-plan="lifetime" data-store-price-note="einmalig · Deutschland"><dt>Dauerlizenz</dt><dd><strong class="price-window-amount" data-store-amount>156,99 €</strong> <span data-store-note>einmalig · Deutschland</span></dd></div>
+      </dl>
+      <div class="price-window-action">
+        <a class="button" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-stock-calculator-price">Im Microsoft Store ansehen</a>
+        <p>Die Preise für Ihren Markt finden Sie in der App unter „Tarife und Lizenz“.</p>
+      </div>
+    </div>
+  </aside>
+  <main class="shell guide section" id="content">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Brotkrumennavigation">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/de/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/de/profilzuschnitt-optimieren/">ProfileCUT</a></li>
+            <li aria-current="page">Rechner für den Stangenbedarf</li>
+          </ol>
+        </nav>
+        <h1>Rechner für den Stangenbedarf</h1>
+        <p class="lead">Vergleichen Sie zwei Handelslängen für gleich lange Zuschnitte. Der Rechner berücksichtigt Schnittfuge und Endbeschnitt und zeigt den Stangenbedarf sowie die Restlänge.</p>
+      </header>
+      <section class="price-calculator" id="kalkulator" aria-labelledby="calculator-title">
+        <h2 id="calculator-title">Zwei Handelslängen vergleichen</h2>
+        <form id="kalkulator-sztang-formularz" hidden novalidate
+          data-bar-label="Stange"
+          data-invalid-length="Geben Sie eine positive Länge in Millimetern mit höchstens zwei Nachkommastellen ein."
+          data-invalid-allowance="Geben Sie Schnittfuge und Endbeschnitt in Millimetern ein. Null und bis zu zwei Nachkommastellen sind zulässig."
+          data-invalid-quantity="Geben Sie eine positive ganze Stückzahl ein."
+          data-out-of-range="Die Werte liegen außerhalb des Berechnungsbereichs."
+          data-result-message="Die Vergleichsergebnisse stehen unten.">
+          <div class="calculator-fields">
+            <label>Teilelänge (mm)<input name="partLength" type="text" inputmode="decimal" value="1250" required></label>
+            <label>Stückzahl<input name="quantity" type="text" inputmode="numeric" value="18" required></label>
+            <label>Schnittfuge je Teil (mm)<input name="kerf" type="text" inputmode="decimal" value="2" required></label>
+            <label>Stange A (mm)<input name="stockA" type="text" inputmode="decimal" value="6000" required></label>
+            <label>Stange B (mm)<input name="stockB" type="text" inputmode="decimal" value="12000" required></label>
+            <label>Gesamter Endbeschnitt je Stange (mm)<input name="trim" type="text" inputmode="decimal" value="10" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Stangen vergleichen</button>
+            <output class="calculator-result" id="status-sztang"></output>
+          </div>
+        </form>
+        <div class="plan-grid" id="wyniki-sztang">
+          <section class="plan" data-stock-variant="a">
+            <h3>Stange 6.000 mm</h3>
+            <p data-stock-unavailable hidden>Teil, Schnittfuge und Endbeschnitt passen zusammen nicht auf diese Stange.</p>
+            <dl class="stock-result-values">
+              <div><dt>Teile je voller Stange</dt><dd><span data-stock-value="capacity">4</span></dd></div>
+              <div><dt>Benötigte Stangen</dt><dd><span data-stock-value="bars">5</span></dd></div>
+              <div><dt>Gesamte Einkaufslänge</dt><dd><span data-stock-value="total">30.000</span> mm</dd></div>
+              <div><dt>Gesamte Restlänge nach dem Zuschnitt</dt><dd><span data-stock-value="remaining">7.414</span> mm</dd></div>
+            </dl>
+          </section>
+          <section class="plan" data-stock-variant="b">
+            <h3>Stange 12.000 mm</h3>
+            <p data-stock-unavailable hidden>Teil, Schnittfuge und Endbeschnitt passen zusammen nicht auf diese Stange.</p>
+            <dl class="stock-result-values">
+              <div><dt>Teile je voller Stange</dt><dd><span data-stock-value="capacity">9</span></dd></div>
+              <div><dt>Benötigte Stangen</dt><dd><span data-stock-value="bars">2</span></dd></div>
+              <div><dt>Gesamte Einkaufslänge</dt><dd><span data-stock-value="total">24.000</span> mm</dd></div>
+              <div><dt>Gesamte Restlänge nach dem Zuschnitt</dt><dd><span data-stock-value="remaining">1.444</span> mm</dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+      <div class="prose">
+        <section aria-labelledby="formula-title">
+          <h2 id="formula-title">Berechnung der benötigten Stangen</h2>
+          <p>Ziehen Sie den Endbeschnitt von der Handelslänge ab. Teilen Sie die nutzbare Länge durch Teilelänge plus Schnittfuge und runden Sie ab. Teilen Sie die Stückzahl durch die Teile je Stange und runden Sie auf. Der Rechner vergleicht beide Handelslängen für eine einheitliche Teilelänge.</p>
+        </section>
+      </div>
+    </article>
+    <aside class="guide-cta">
+      <h2><a href="/Technolog/de/profilzuschnitt-optimieren/">Profilzuschnitt optimieren und Reststücke verwenden</a></h2>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-stock-calculator">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Herunterladen im</small>Microsoft Store</span>
+          </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav>
+        <a href="/Technolog/polityka-prywatnosci.html" hreflang="pl">Datenschutzerklärung (Polnisch)</a>
+        <a href="/Technolog/regulamin.html" hreflang="pl">Verkaufs- und Lizenzbedingungen (Polnisch)</a>
+        <a href="/Technolog/regulamin.html#pomoc" hreflang="pl">Support (Polnisch)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

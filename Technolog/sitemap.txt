@@ -53,3 +53,17 @@ https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/
 https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/
 https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/
 https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/
+https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/
+https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/
+https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/
+https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/
+https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/
+https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/
+https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/
+https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/
+https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/
+https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/
+https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/
+https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/
+https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/
+https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/

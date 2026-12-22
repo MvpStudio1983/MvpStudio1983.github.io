@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Truncated cone flat pattern calculator | BendCALC</title>
+  <meta name="description" content="Calculate the flat pattern of a right truncated cone from two diameters and the axial height. Get the radii, sector angle and arc lengths.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Truncated cone flat pattern calculator">
+  <meta property="og:description" content="Calculate the flat pattern of a right truncated cone from two diameters and the axial height. Get the radii, sector angle and arc lengths.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-en.webp">
+  <meta property="og:image:width" content="1456">
+  <meta property="og:image:height" content="939">
+  <meta property="og:image:alt" content="BendCALC showing a two-bend flat pattern, two bend lines and the bent side profile">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/price-window.js" defer></script>
+  <script src="/Technolog/assets/kalkulator-stozka.js?v=2" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/#kalkulator",
+        "name": "Truncated cone flat pattern calculator",
+        "url": "https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/",
+        "description": "Calculate the flat pattern of a right truncated cone from two diameters and the axial height. Get the radii, sector angle and arc lengths.",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "applicationCategory": "UtilitiesApplication",
+        "browserRequirements": "JavaScript"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TECHNOLOG",
+            "item": "https://mvpstudio1983.github.io/Technolog/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "BendCALC",
+            "item": "https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Truncated cone flat pattern calculator",
+            "item": "https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/en/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Main navigation">
+        <a href="/Technolog/en/#modules">Modules</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-cone-calculator">Microsoft Store</a>
+        <details class="language-switch" aria-label="Choose language">
+          <summary>English</summary>
+          <ul>
+            <li><a href="/Technolog/rozwiniecie-stozka-scietego/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><span lang="en" aria-current="page">English</span></li>
+            <li><a href="/Technolog/de/kegelstumpf-abwicklung-rechner/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="/Technolog/fr/calculateur-tronc-de-cone/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/Technolog/es/calculadora-tronco-de-cono/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/Technolog/bg/kalkulator-presechen-konus/" hreflang="bg" lang="bg">Български</a></li>
+            <li><a href="/Technolog/ru/kalkulyator-usechennogo-konusa/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="/Technolog/tr/kesik-koni-acilimi-hesaplama/" hreflang="tr" lang="tr">Türkçe</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <aside class="price-window" aria-label="TECHNOLOG licence prices" data-store-market="US" data-store-locale="en-US" data-store-price-unavailable="Check the price in the app" data-price-until="2027-03-01T00:00:00+01:00">
+    <div class="shell price-window-inner">
+      <p class="price-window-deadline" data-price-heading hidden>TECHNOLOG licence prices</p>
+      <p class="price-window-deadline" data-price-deadline>Current prices for new purchases through <time datetime="2027-02-28">28 February 2027</time></p>
+      <dl class="price-window-plans">
+        <div data-store-plan="annual" data-store-price-note="per year · United States"><dt>Annual subscription</dt><dd><strong class="price-window-amount" data-store-amount>199 PLN</strong> <span data-store-note>per year · Poland</span></dd></div>
+        <div data-store-plan="lifetime" data-store-price-note="one-time · United States"><dt>Perpetual licence</dt><dd><strong class="price-window-amount" data-store-amount>149.99 USD</strong> <span data-store-note>one-time · United States</span></dd></div>
+      </dl>
+      <div class="price-window-action">
+        <a class="button" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-cone-calculator-price">Check Microsoft Store</a>
+        <p>Open Plans and license in the app to see pricing for your market.</p>
+      </div>
+    </div>
+  </aside>
+  <main class="shell guide section" id="content">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/en/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/en/sheet-metal-flat-pattern/">BendCALC</a></li>
+            <li aria-current="page">Truncated cone flat pattern calculator</li>
+          </ol>
+        </nav>
+        <h1>Truncated cone flat pattern calculator</h1>
+        <p class="lead">Calculate the flat pattern of a right truncated cone from two diameters and the axial height. Get the radii, sector angle and arc lengths.</p>
+      </header>
+      <section class="price-calculator" id="kalkulator" aria-labelledby="calculator-title">
+        <h2 id="calculator-title">Calculate the sector dimensions</h2>
+        <p id="calculator-help">Measure both diameters on the same surface. Use the height along the axis between the two ends. The result covers the full circumference without a seam allowance.</p>
+        <form id="kalkulator-stozka-formularz" aria-describedby="calculator-help" hidden novalidate
+          data-result-label="Result for"
+          data-invalid-dimension="Enter a dimension greater than zero in millimetres."
+          data-equal-diameters="Equal diameters form a cylinder. Use the cylinder or arc mode in BendCALC."
+          data-invalid-diameter="Enter a smaller diameter below the larger one."
+          data-out-of-range="The dimensions are outside the calculation range."
+          data-result-message="The flat pattern results are below.">
+          <div class="calculator-fields">
+            <label>Larger diameter (mm)<input name="largeDiameter" type="text" inputmode="decimal" value="400" required></label>
+            <label>Smaller diameter (mm)<input name="smallDiameter" type="text" inputmode="decimal" value="240" required></label>
+            <label>Axial height (mm)<input name="height" type="text" inputmode="decimal" value="300" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Calculate flat pattern</button>
+            <output class="calculator-result" id="status-stozka"></output>
+          </div>
+        </form>
+        <div id="wynik-stozka">
+          <h3 id="tytul-wyniku-stozka">Result for 400 × 240 × 300 mm</h3>
+          <dl class="demo-result">
+            <div><dt>Outer radius</dt><dd><span id="promien-zewnetrzny-stozka">776.209</span> mm</dd></div>
+            <div><dt>Inner radius</dt><dd><span id="promien-wewnetrzny-stozka">465.725</span> mm</dd></div>
+            <div><dt>Sector angle</dt><dd><span id="kat-sektora-stozka">92.759</span>°</dd></div>
+            <div><dt>Longer arc length</dt><dd><span id="luk-zewnetrzny-stozka">1,256.637</span> mm</dd></div>
+            <div><dt>Shorter arc length</dt><dd><span id="luk-wewnetrzny-stozka">753.982</span> mm</dd></div>
+            <div><dt>Slant height</dt><dd><span id="tworzaca-stozka">310.483</span> mm</dd></div>
+            <div><dt>Flat pattern area</dt><dd><span id="pole-sektora-stozka">312,132.052</span> mm²</dd></div>
+          </dl>
+        </div>
+      </section>
+      <div class="prose">
+        <section id="example" aria-labelledby="example-title">
+          <h2 id="example-title">Sample truncated cone DXF</h2>
+          <p>This sample shows the flat pattern for diameters of 400 and 240 mm and an axial height of 300 mm. Its outer arc is the circumference of the larger base.</p>
+          <p><a class="button" href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Download the sample DXF (mm)</a></p>
+        </section>
+        <section aria-labelledby="formula-title">
+          <h2 id="formula-title">How the sector is calculated</h2>
+          <p>Half the diameter difference and the axial height form the legs of a right triangle. The hypotenuse gives the slant height. Multiply the slant height by a base radius and divide by the difference in base radii to get the corresponding sector radius. The sector angle is 360° times the radius difference divided by the slant height.</p>
+        </section>
+      </div>
+    </article>
+    <aside class="guide-cta">
+      <h2><a href="/Technolog/en/sheet-metal-flat-pattern/">Sheet metal flat patterns and bend calculations</a></h2>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-cone-calculator">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Get it from</small>Microsoft Store</span>
+          </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav>
+        <a href="/Technolog/polityka-prywatnosci.html" hreflang="pl">Privacy policy (Polish)</a>
+        <a href="/Technolog/regulamin.html" hreflang="pl">Sales and licence terms (Polish)</a>
+        <a href="/Technolog/regulamin.html#pomoc" hreflang="pl">Support (Polish)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

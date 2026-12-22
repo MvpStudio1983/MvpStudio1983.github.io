@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор развёртки усечённого конуса | BendCALC</title>
+  <meta name="description" content="Рассчитайте развёртку прямого усечённого конуса по двум диаметрам и осевой высоте. Получите радиусы, угол сектора и длины дуг.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Калькулятор развёртки усечённого конуса">
+  <meta property="og:description" content="Рассчитайте развёртку прямого усечённого конуса по двум диаметрам и осевой высоте. Получите радиусы, угол сектора и длины дуг.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-ru.webp">
+  <meta property="og:image:width" content="1456">
+  <meta property="og:image:height" content="939">
+  <meta property="og:image:alt" content="BendCALC показывает развёртку с двумя осями гиба и вид детали после гибки">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/price-window.js" defer></script>
+  <script src="/Technolog/assets/kalkulator-stozka.js?v=2" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/#kalkulator",
+        "name": "Калькулятор развёртки усечённого конуса",
+        "url": "https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/",
+        "description": "Рассчитайте развёртку прямого усечённого конуса по двум диаметрам и осевой высоте. Получите радиусы, угол сектора и длины дуг.",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true,
+        "applicationCategory": "UtilitiesApplication",
+        "browserRequirements": "JavaScript"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TECHNOLOG",
+            "item": "https://mvpstudio1983.github.io/Technolog/ru/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "BendCALC",
+            "item": "https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Калькулятор развёртки усечённого конуса",
+            "item": "https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/ru/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Основная навигация">
+        <a href="/Technolog/ru/#modules">Модули</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-cone-calculator">Microsoft Store</a>
+        <details class="language-switch" aria-label="Выбрать язык">
+          <summary>Русский</summary>
+          <ul>
+            <li><a href="/Technolog/rozwiniecie-stozka-scietego/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="/Technolog/en/truncated-cone-calculator/" hreflang="en" lang="en">English</a></li>
+            <li><a href="/Technolog/de/kegelstumpf-abwicklung-rechner/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="/Technolog/fr/calculateur-tronc-de-cone/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/Technolog/es/calculadora-tronco-de-cono/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/Technolog/bg/kalkulator-presechen-konus/" hreflang="bg" lang="bg">Български</a></li>
+            <li><span lang="ru" aria-current="page">Русский</span></li>
+            <li><a href="/Technolog/tr/kesik-koni-acilimi-hesaplama/" hreflang="tr" lang="tr">Türkçe</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <aside class="price-window" aria-label="Цены на лицензии TECHNOLOG" data-store-market="PL" data-store-locale="ru-RU" data-store-price-unavailable="Проверьте цену в приложении" data-price-until="2027-03-01T00:00:00+01:00">
+    <div class="shell price-window-inner">
+      <p class="price-window-deadline" data-price-heading hidden>Цены на лицензии TECHNOLOG</p>
+      <p class="price-window-deadline" data-price-deadline>Текущие цены для новых покупок до <time datetime="2027-02-28">28 февраля 2027 г. включительно</time></p>
+      <dl class="price-window-plans">
+        <div data-store-plan="annual" data-store-price-note="в год · Польша"><dt>Годовая подписка</dt><dd><strong class="price-window-amount" data-store-amount>199 PLN</strong> <span data-store-note>в год · Польша</span></dd></div>
+        <div data-store-plan="lifetime" data-store-price-note="единовременно · Польша"><dt>Бессрочная лицензия</dt><dd><strong class="price-window-amount" data-store-amount>599 PLN</strong> <span data-store-note>единовременно · Польша</span></dd></div>
+      </dl>
+      <div class="price-window-action">
+        <a class="button" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-cone-calculator-price">Открыть в Microsoft Store</a>
+        <p>Проверьте цены для своего региона в разделе тарифов и лицензий в приложении.</p>
+      </div>
+    </div>
+  </aside>
+  <main class="shell guide section" id="content">
+    <article>
+      <header class="guide-heading">
+        <nav aria-label="Навигационная цепочка">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/ru/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/ru/razvertka-listovogo-metalla/">BendCALC</a></li>
+            <li aria-current="page">Калькулятор развёртки усечённого конуса</li>
+          </ol>
+        </nav>
+        <h1>Калькулятор развёртки усечённого конуса</h1>
+        <p class="lead">Рассчитайте развёртку прямого усечённого конуса по двум диаметрам и осевой высоте. Получите радиусы, угол сектора и длины дуг.</p>
+      </header>
+      <section class="price-calculator" id="kalkulator" aria-labelledby="calculator-title">
+        <h2 id="calculator-title">Рассчитать размеры сектора</h2>
+        <p id="calculator-help">Измерьте оба диаметра по одной поверхности. Укажите высоту вдоль оси между торцами. Результат охватывает полную окружность без припуска на шов.</p>
+        <form id="kalkulator-stozka-formularz" aria-describedby="calculator-help" hidden novalidate
+          data-result-label="Результат для"
+          data-invalid-dimension="Введите положительный размер в миллиметрах."
+          data-equal-diameters="При равных диаметрах получается цилиндр. В BendCALC используйте режим цилиндра или дуги."
+          data-invalid-diameter="Меньший диаметр должен быть меньше большего."
+          data-out-of-range="Размеры выходят за пределы допустимого диапазона."
+          data-result-message="Результаты расчёта развёртки приведены ниже.">
+          <div class="calculator-fields">
+            <label>Больший диаметр (мм)<input name="largeDiameter" type="text" inputmode="decimal" value="400" required></label>
+            <label>Меньший диаметр (мм)<input name="smallDiameter" type="text" inputmode="decimal" value="240" required></label>
+            <label>Осевая высота (мм)<input name="height" type="text" inputmode="decimal" value="300" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Рассчитать развёртку</button>
+            <output class="calculator-result" id="status-stozka"></output>
+          </div>
+        </form>
+        <div id="wynik-stozka">
+          <h3 id="tytul-wyniku-stozka">Результат для 400 × 240 × 300 mm</h3>
+          <dl class="demo-result">
+            <div><dt>Наружный радиус</dt><dd><span id="promien-zewnetrzny-stozka">776,209</span> mm</dd></div>
+            <div><dt>Внутренний радиус</dt><dd><span id="promien-wewnetrzny-stozka">465,725</span> mm</dd></div>
+            <div><dt>Угол сектора</dt><dd><span id="kat-sektora-stozka">92,759</span>°</dd></div>
+            <div><dt>Длина наружной дуги</dt><dd><span id="luk-zewnetrzny-stozka">1 256,637</span> mm</dd></div>
+            <div><dt>Длина внутренней дуги</dt><dd><span id="luk-wewnetrzny-stozka">753,982</span> mm</dd></div>
+            <div><dt>Образующая</dt><dd><span id="tworzaca-stozka">310,483</span> mm</dd></div>
+            <div><dt>Площадь развёртки</dt><dd><span id="pole-sektora-stozka">312 132,052</span> mm²</dd></div>
+          </dl>
+        </div>
+      </section>
+      <div class="prose">
+        <section id="example" aria-labelledby="example-title">
+          <h2 id="example-title">Пример DXF усечённого конуса</h2>
+          <p>Пример показывает развёртку для диаметров 400 и 240 мм и высоты по оси 300 мм. Наружная дуга равна длине окружности большего основания.</p>
+          <p><a class="button" href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Скачать пример DXF (мм)</a></p>
+        </section>
+        <section aria-labelledby="formula-title">
+          <h2 id="formula-title">Как рассчитывается кольцевой сектор</h2>
+          <p>Половина разности диаметров и осевая высота образуют катеты прямоугольного треугольника. Гипотенуза равна образующей. Умножьте образующую на радиус соответствующего основания и разделите на разность радиусов. Угол сектора равен 360°, умноженным на отношение разности радиусов к образующей.</p>
+        </section>
+      </div>
+    </article>
+    <aside class="guide-cta">
+      <h2><a href="/Technolog/ru/razvertka-listovogo-metalla/">Расчёт развёртки листового металла</a></h2>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-cone-calculator">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Скачать из</small>Microsoft Store</span>
+          </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav>
+        <a href="/Technolog/polityka-prywatnosci.html" hreflang="pl">Политика конфиденциальности (на польском)</a>
+        <a href="/Technolog/regulamin.html" hreflang="pl">Условия продажи и лицензии (на польском)</a>
+        <a href="/Technolog/regulamin.html#pomoc" hreflang="pl">Поддержка (на польском)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
