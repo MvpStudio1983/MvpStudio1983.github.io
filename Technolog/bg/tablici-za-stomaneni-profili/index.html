@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Таблици за стоманени профили и преобразуване на цени | Steel Converter</title>
-  <meta name="description" content="Проверете размерите, характеристиките на сечението и масата на метър за стоманени профили. Със Steel Converter сравнявате оферти с цени на метър и на килограм.">
+  <title>Таблици и калкулатор за маса на стоманени профили | Steel Converter</title>
+  <meta name="description" content="Проверете размерите и масата на метър за греди IPE, изчислете масата на партида и преобразувайте цени на метър и на килограм.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="bg_BG">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Таблици за стоманени профили и преобразуване на цени | Steel Converter">
-  <meta property="og:description" content="Проверете размерите, характеристиките на сечението и масата на метър за стоманени профили. Със Steel Converter сравнявате оферти с цени на метър и на килограм.">
+  <meta property="og:title" content="Таблици и калкулатор за маса на стоманени профили | Steel Converter">
+  <meta property="og:description" content="Проверете размерите и масата на метър за греди IPE, изчислете масата на партида и преобразувайте цени на метър и на килограм.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-bg.webp">
   <meta property="og:image:width" content="1456">
@@ -19,6 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -27,8 +28,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/",
-        "name": "Таблици за стоманени профили и преобразуване на цени",
-        "description": "Проверете размерите, характеристиките на сечението и масата на метър за стоманени профили. Със Steel Converter сравнявате оферти с цени на метър и на килограм.",
+        "name": "Таблици и калкулатор за маса на стоманени профили",
+        "description": "Проверете размерите и масата на метър за греди IPE, изчислете масата на партида и преобразувайте цени на метър и на килограм.",
         "inLanguage": "bg",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -106,16 +107,70 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Таблици за стоманени профили и преобразуване на цени</h1>
-        <p class="lead">Проверете размерите, характеристиките на сечението и масата на метър за стоманени профили. Със Steel Converter сравнявате оферти с цени на метър и на килограм.</p>
+        <h1>Таблици и калкулатор за маса на стоманени профили</h1>
+        <p class="lead">Проверете размерите и масата на метър за греди IPE, изчислете масата на партида и преобразувайте цени на метър и на килограм.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=bg-BG&amp;cid=technolog-web-bg-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Изтеглете от</small>Microsoft Store</span>
           </a>
-          <a class="button button-outline" href="#example">Изпробвайте с пример</a>
+          <a class="button button-outline" href="#weight-calculator">Изчислете масата</a>
         </div>
       </header>
+      <div class="prose">
+        <section id="ipe-table">
+          <h2>Размери и маса на метър за греди IPE</h2>
+          <table class="profile-mass-table">
+            <caption>Примери за горещовалцувани профили IPE</caption>
+            <thead>
+              <tr><th scope="col">Профил</th><th scope="col">Вис. (мм)</th><th scope="col">Шир. (мм)</th><th scope="col">Маса (kg/m)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IPE 80</th><td>80</td><td>46</td><td>6,0</td></tr>
+              <tr><th scope="row">IPE 100</th><td>100</td><td>55</td><td>8,1</td></tr>
+              <tr><th scope="row">IPE 120</th><td>120</td><td>64</td><td>10,4</td></tr>
+              <tr><th scope="row">IPE 140</th><td>140</td><td>73</td><td>12,9</td></tr>
+              <tr><th scope="row">IPE 160</th><td>160</td><td>82</td><td>15,8</td></tr>
+            </tbody>
+          </table>
+          <p>Номинални стойности от каталога, закръглени до 0,1 kg/m. IPE 100 има маса 8,1 kg/m, а IPE A 100 има маса 6,9 kg/m. <a href="https://sections.arcelormittal.com/repository2/Sections/Sections_MB_ArcelorMittal_FR_EN_DE.pdf#page=52">Каталог на профилите ArcelorMittal</a></p>
+        </section>
+      </div>
+      <section class="price-calculator" id="weight-calculator" aria-labelledby="weight-calculator-title">
+        <h2 id="weight-calculator-title">Калкулатор за маса на стоманени профили</h2>
+        <form data-steel-mass-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Маса на метър (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+            <label>Дължина на детайла (m)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
+            <label>Брой детайли<input name="quantity" type="text" inputmode="numeric" value="1" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Изчислете масата</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Умножете масата на метър по дължината и броя детайли. Профил IPE 100 с дължина 6 m има маса около 48,624 kg при 8,104 kg/m.</p>
+      </section>
+      <section class="price-calculator" id="price-calculator" aria-labelledby="price-calculator-title">
+        <h2 id="price-calculator-title">Преобразуване на цени на метър и на килограм</h2>
+        <form data-steel-price-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Посока на преобразуване
+              <select name="direction">
+                <option value="m-kg">На метър → на килограм</option>
+                <option value="kg-m">На килограм → на метър</option>
+              </select>
+            </label>
+            <label>Цена (<span data-steel-price-unit>на метър</span>)<input name="price" type="text" inputmode="decimal" value="80" required></label>
+            <label>Маса на метър (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Преобразувайте цената</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">При 8,104 kg/m цена 80 на метър съответства на около 9,87 на килограм в същата валута.</p>
+      </section>
       <figure class="app-figure">
         <a href="/Technolog/assets/screenshots/steel-converter-bg.webp">
           <img src="/Technolog/assets/screenshots/steel-converter-bg.webp" width="1456" height="939" alt="Steel Converter показва сечението на IPE 100 и преобразуване на цената на килограм" fetchpriority="high">

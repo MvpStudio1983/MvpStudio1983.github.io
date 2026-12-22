@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Steel section tables and price conversion | Steel Converter</title>
-  <meta name="description" content="Look up steel section dimensions and mass per metre. Steel Converter helps compare quotes charged by length or weight and provides cross-section properties for the selected section.">
+  <title>Steel Section Tables and Weight Calculator | Steel Converter</title>
+  <meta name="description" content="Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Steel section tables and price conversion | Steel Converter">
-  <meta property="og:description" content="Look up steel section dimensions and mass per metre. Steel Converter helps compare quotes charged by length or weight and provides cross-section properties for the selected section.">
+  <meta property="og:title" content="Steel Section Tables and Weight Calculator | Steel Converter">
+  <meta property="og:description" content="Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-en.webp">
   <meta property="og:image:width" content="1456">
@@ -19,6 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -27,8 +28,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/",
-        "name": "Steel section tables and price conversion",
-        "description": "Look up steel section dimensions and mass per metre. Steel Converter helps compare quotes charged by length or weight and provides cross-section properties for the selected section.",
+        "name": "Steel section tables and weight calculator",
+        "description": "Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.",
         "inLanguage": "en",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -106,16 +107,70 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Steel section tables and price conversion</h1>
-        <p class="lead">Look up steel section dimensions and mass per metre. Steel Converter helps compare quotes charged by length or weight and provides cross-section properties for the selected section.</p>
+        <h1>Steel section tables and weight calculator</h1>
+        <p class="lead">Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Get it from</small>Microsoft Store</span>
           </a>
-          <a class="button button-outline" href="#example">Try the example</a>
+          <a class="button button-outline" href="#weight-calculator">Calculate section weight</a>
         </div>
       </header>
+      <div class="prose">
+        <section id="ipe-table">
+          <h2>IPE beam dimensions and weight per metre</h2>
+          <table class="profile-mass-table">
+            <caption>Selected hot-rolled IPE sections</caption>
+            <thead>
+              <tr><th scope="col">Section</th><th scope="col">Depth (mm)</th><th scope="col">Flange width (mm)</th><th scope="col">Weight (kg/m)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IPE 80</th><td>80</td><td>46</td><td>6.0</td></tr>
+              <tr><th scope="row">IPE 100</th><td>100</td><td>55</td><td>8.1</td></tr>
+              <tr><th scope="row">IPE 120</th><td>120</td><td>64</td><td>10.4</td></tr>
+              <tr><th scope="row">IPE 140</th><td>140</td><td>73</td><td>12.9</td></tr>
+              <tr><th scope="row">IPE 160</th><td>160</td><td>82</td><td>15.8</td></tr>
+            </tbody>
+          </table>
+          <p>The table rounds nominal values to 0.1 kg/m. The catalogue lists IPE 100 at 8.1 kg/m and the lighter IPE A 100 at 6.9 kg/m. <a href="https://sections.arcelormittal.com/repository2/Sections/Sections_MB_ArcelorMittal_FR_EN_DE.pdf#page=52">ArcelorMittal section catalogue</a></p>
+        </section>
+      </div>
+      <section class="price-calculator" id="weight-calculator" aria-labelledby="weight-calculator-title">
+        <h2 id="weight-calculator-title">Steel section weight calculator</h2>
+        <form data-steel-mass-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Weight per metre (kg/m)<input name="mass" type="text" inputmode="decimal" value="8.104" required></label>
+            <label>Length of each piece (m)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
+            <label>Number of pieces<input name="quantity" type="text" inputmode="numeric" value="1" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Calculate weight</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Multiply kg/m by the length in metres and the number of pieces. At 8.104 kg/m, a 6 m IPE 100 section weighs about 48.624 kg.</p>
+      </section>
+      <section class="price-calculator" id="price-calculator" aria-labelledby="price-calculator-title">
+        <h2 id="price-calculator-title">Convert price per metre to price per kilogram</h2>
+        <form data-steel-price-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Conversion direction
+              <select name="direction">
+                <option value="m-kg">Per metre → per kilogram</option>
+                <option value="kg-m">Per kilogram → per metre</option>
+              </select>
+            </label>
+            <label>Price (<span data-steel-price-unit>per metre</span>)<input name="price" type="text" inputmode="decimal" value="80" required></label>
+            <label>Weight per metre (kg/m)<input name="mass" type="text" inputmode="decimal" value="8.104" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Convert price</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">At 8.104 kg/m, a quote of 80 per metre is equivalent to about 9.87 per kilogram in the same currency.</p>
+      </section>
       <figure class="app-figure">
         <a href="/Technolog/assets/screenshots/steel-converter-en.webp">
           <img src="/Technolog/assets/screenshots/steel-converter-en.webp" width="1456" height="939" alt="Steel Converter illustrating an IPE 100 section and a price conversion" fetchpriority="high">
@@ -132,8 +187,8 @@
           </ol>
         </section>
         <section id="example">
-          <h2>Try the example</h2>
-          <p>For IPE 100, Steel Converter shows 8.104 kg/m from nominal geometry. A 6 m section weighs approximately 48.624 kg. A quote of 80 per metre therefore corresponds to about 9.87 per kilogram in the same currency.</p>
+          <h2>Check an IPE 100 quote</h2>
+          <p>Steel Converter calculates 8.104 kg/m from nominal IPE 100 geometry. You can compare that value with the supplier’s figure, then use the <a href="#weight-calculator">weight calculator</a> and <a href="#price-calculator">price converter</a> to quote a batch of cut lengths.</p>
         </section>
       </div>
     </article>

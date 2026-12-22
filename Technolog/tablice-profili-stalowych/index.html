@@ -20,7 +20,7 @@
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
   <script src="/Technolog/assets/price-window.js" defer></script>
-  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=2" defer></script>
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -134,7 +134,7 @@
       </div>
       <section class="price-calculator" id="kalkulator-masy" aria-labelledby="kalkulator-masy-tytul">
         <h2 id="kalkulator-masy-tytul">Kalkulator masy profilu</h2>
-        <form id="kalkulator-masy-formularz" hidden novalidate>
+        <form id="kalkulator-masy-formularz" data-steel-mass-calculator hidden novalidate>
           <div class="calculator-fields">
             <label>Masa jednego metra (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
             <label>Długość odcinka (m)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
@@ -149,7 +149,7 @@
       </section>
       <section class="price-calculator" id="kalkulator" aria-labelledby="kalkulator-tytul">
         <h2 id="kalkulator-tytul">Przelicz cenę za metr lub kilogram</h2>
-        <form id="kalkulator-ceny-formularz" hidden novalidate>
+        <form id="kalkulator-ceny-formularz" data-steel-price-calculator hidden novalidate>
           <div class="calculator-fields">
             <label>
               Kierunek przeliczenia
@@ -159,7 +159,7 @@
               </select>
             </label>
             <label>
-              Cena (<span id="jednostka-ceny">zł/m</span>)
+              Cena (<span id="jednostka-ceny" data-steel-price-unit>zł/m</span>)
               <input name="price" type="text" inputmode="decimal" value="80" required>
             </label>
             <label>

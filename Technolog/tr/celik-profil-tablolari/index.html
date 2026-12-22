@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Çelik profil tabloları ve fiyat dönüşümü | Steel Converter</title>
-  <meta name="description" content="Çelik profillerin ölçülerini, kesit özelliklerini ve metre başına kütlesini inceleyin. Steel Converter ile metre ve kilogram üzerinden hazırlanmış teklifleri karşılaştırın.">
+  <title>Çelik profil tabloları ve ağırlık hesaplayıcı | Steel Converter</title>
+  <meta name="description" content="IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Çelik profil tabloları ve fiyat dönüşümü | Steel Converter">
-  <meta property="og:description" content="Çelik profillerin ölçülerini, kesit özelliklerini ve metre başına kütlesini inceleyin. Steel Converter ile metre ve kilogram üzerinden hazırlanmış teklifleri karşılaştırın.">
+  <meta property="og:title" content="Çelik profil tabloları ve ağırlık hesaplayıcı | Steel Converter">
+  <meta property="og:description" content="IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-tr.webp">
   <meta property="og:image:width" content="1456">
@@ -19,6 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -27,8 +28,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/",
-        "name": "Çelik profil tabloları ve fiyat dönüşümü",
-        "description": "Çelik profillerin ölçülerini, kesit özelliklerini ve metre başına kütlesini inceleyin. Steel Converter ile metre ve kilogram üzerinden hazırlanmış teklifleri karşılaştırın.",
+        "name": "Çelik profil tabloları ve ağırlık hesaplayıcı",
+        "description": "IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.",
         "inLanguage": "tr",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -106,16 +107,70 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Çelik profil tabloları ve fiyat dönüşümü</h1>
-        <p class="lead">Çelik profillerin ölçülerini, kesit özelliklerini ve metre başına kütlesini inceleyin. Steel Converter ile metre ve kilogram üzerinden hazırlanmış teklifleri karşılaştırın.</p>
+        <h1>Çelik profil tabloları ve ağırlık hesaplayıcı</h1>
+        <p class="lead">IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=tr-TR&amp;cid=technolog-web-tr-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Buradan indirin</small>Microsoft Store</span>
           </a>
-          <a class="button button-outline" href="#example">Örnekle deneyin</a>
+          <a class="button button-outline" href="#weight-calculator">Ağırlığı hesapla</a>
         </div>
       </header>
+      <div class="prose">
+        <section id="ipe-table">
+          <h2>IPE profillerinin ölçüleri ve metre ağırlıkları</h2>
+          <table class="profile-mass-table">
+            <caption>Sıcak haddelenmiş IPE profil örnekleri</caption>
+            <thead>
+              <tr><th scope="col">Profil</th><th scope="col">Yük. (mm)</th><th scope="col">Geniş. (mm)</th><th scope="col">Ağırlık (kg/m)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IPE 80</th><td>80</td><td>46</td><td>6,0</td></tr>
+              <tr><th scope="row">IPE 100</th><td>100</td><td>55</td><td>8,1</td></tr>
+              <tr><th scope="row">IPE 120</th><td>120</td><td>64</td><td>10,4</td></tr>
+              <tr><th scope="row">IPE 140</th><td>140</td><td>73</td><td>12,9</td></tr>
+              <tr><th scope="row">IPE 160</th><td>160</td><td>82</td><td>15,8</td></tr>
+            </tbody>
+          </table>
+          <p>Katalogdaki nominal değerler 0,1 kg/m hassasiyetine yuvarlanmıştır. IPE 100 için 8,1 kg/m, IPE A 100 için 6,9 kg/m verilir. <a href="https://sections.arcelormittal.com/repository2/Sections/Sections_MB_ArcelorMittal_FR_EN_DE.pdf#page=52">ArcelorMittal profil kataloğu</a></p>
+        </section>
+      </div>
+      <section class="price-calculator" id="weight-calculator" aria-labelledby="weight-calculator-title">
+        <h2 id="weight-calculator-title">Çelik profil ağırlık hesaplayıcı</h2>
+        <form data-steel-mass-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Metre başına ağırlık (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+            <label>Parça uzunluğu (m)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
+            <label>Parça sayısı<input name="quantity" type="text" inputmode="numeric" value="1" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Ağırlığı hesapla</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Metre başına ağırlığı uzunluk ve parça sayısıyla çarpın. 8,104 kg/m değerinde 6 m uzunluğundaki bir IPE 100 yaklaşık 48,624 kg gelir.</p>
+      </section>
+      <section class="price-calculator" id="price-calculator" aria-labelledby="price-calculator-title">
+        <h2 id="price-calculator-title">Metre ve kilogram fiyatı dönüşümü</h2>
+        <form data-steel-price-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Dönüşüm yönü
+              <select name="direction">
+                <option value="m-kg">Metre başına → kilogram başına</option>
+                <option value="kg-m">Kilogram başına → metre başına</option>
+              </select>
+            </label>
+            <label>Fiyat (<span data-steel-price-unit>metre başına</span>)<input name="price" type="text" inputmode="decimal" value="80" required></label>
+            <label>Metre başına ağırlık (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Fiyatı dönüştür</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">8,104 kg/m değerinde metre başına 80, aynı para biriminde kilogram başına yaklaşık 9,87 eder.</p>
+      </section>
       <figure class="app-figure">
         <a href="/Technolog/assets/screenshots/steel-converter-tr.webp">
           <img src="/Technolog/assets/screenshots/steel-converter-tr.webp" width="1456" height="939" alt="Steel Converter’da IPE 100 kesiti ve metre fiyatından kilogram fiyatına dönüşüm" fetchpriority="high">

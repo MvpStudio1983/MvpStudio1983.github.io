@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Сортамент стальных профилей и пересчёт цен | Steel Converter</title>
-  <meta name="description" content="Узнайте размеры сечений и массу погонного метра. Steel Converter помогает сравнить предложения поставщиков, выставленные за метр или за килограмм.">
+  <title>Сортамент и калькулятор массы стальных профилей | Steel Converter</title>
+  <meta name="description" content="Узнайте размеры и массу погонного метра балок IPE, рассчитайте массу партии и пересчитайте цену за метр в цену за килограмм.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Сортамент стальных профилей и пересчёт цен | Steel Converter">
-  <meta property="og:description" content="Узнайте размеры сечений и массу погонного метра. Steel Converter помогает сравнить предложения поставщиков, выставленные за метр или за килограмм.">
+  <meta property="og:title" content="Сортамент и калькулятор массы стальных профилей | Steel Converter">
+  <meta property="og:description" content="Узнайте размеры и массу погонного метра балок IPE, рассчитайте массу партии и пересчитайте цену за метр в цену за килограмм.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-ru.webp">
   <meta property="og:image:width" content="1456">
@@ -19,6 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -27,8 +28,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/",
-        "name": "Сортамент стальных профилей и пересчёт цен",
-        "description": "Узнайте размеры сечений и массу погонного метра. Steel Converter помогает сравнить предложения поставщиков, выставленные за метр или за килограмм.",
+        "name": "Сортамент и калькулятор массы стальных профилей",
+        "description": "Узнайте размеры и массу погонного метра балок IPE, рассчитайте массу партии и пересчитайте цену за метр в цену за килограмм.",
         "inLanguage": "ru",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -106,16 +107,70 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Сортамент стальных профилей и пересчёт цен</h1>
-        <p class="lead">Узнайте размеры сечений и массу погонного метра. Steel Converter помогает сравнить предложения поставщиков, выставленные за метр или за килограмм.</p>
+        <h1>Сортамент и калькулятор массы стальных профилей</h1>
+        <p class="lead">Узнайте размеры и массу погонного метра балок IPE, рассчитайте массу партии и пересчитайте цену за метр в цену за килограмм.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Скачать из</small>Microsoft Store</span>
           </a>
-          <a class="button button-outline" href="#example">Попробуйте на примере</a>
+          <a class="button button-outline" href="#weight-calculator">Рассчитать массу</a>
         </div>
       </header>
+      <div class="prose">
+        <section id="ipe-table">
+          <h2>Размеры и масса погонного метра двутавров IPE</h2>
+          <table class="profile-mass-table">
+            <caption>Примеры горячекатаных двутавров IPE</caption>
+            <thead>
+              <tr><th scope="col">Профиль</th><th scope="col">Выс. (мм)</th><th scope="col">Шир. (мм)</th><th scope="col">Масса (кг/м)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IPE 80</th><td>80</td><td>46</td><td>6,0</td></tr>
+              <tr><th scope="row">IPE 100</th><td>100</td><td>55</td><td>8,1</td></tr>
+              <tr><th scope="row">IPE 120</th><td>120</td><td>64</td><td>10,4</td></tr>
+              <tr><th scope="row">IPE 140</th><td>140</td><td>73</td><td>12,9</td></tr>
+              <tr><th scope="row">IPE 160</th><td>160</td><td>82</td><td>15,8</td></tr>
+            </tbody>
+          </table>
+          <p>Номинальные данные из каталога округлены до 0,1 кг/м. Масса метра IPE 100 составляет 8,1 кг, а IPE A 100 — 6,9 кг. <a href="https://sections.arcelormittal.com/repository2/Sections/Sections_MB_ArcelorMittal_FR_EN_DE.pdf#page=52">Каталог стальных профилей ArcelorMittal</a></p>
+        </section>
+      </div>
+      <section class="price-calculator" id="weight-calculator" aria-labelledby="weight-calculator-title">
+        <h2 id="weight-calculator-title">Калькулятор массы стальных профилей</h2>
+        <form data-steel-mass-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Масса погонного метра (кг/м)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+            <label>Длина отрезка (м)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
+            <label>Число отрезков<input name="quantity" type="text" inputmode="numeric" value="1" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Рассчитать массу</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Умножьте массу погонного метра на длину и количество отрезков. При массе 8,104 кг/м отрезок IPE 100 длиной 6 м весит около 48,624 кг.</p>
+      </section>
+      <section class="price-calculator" id="price-calculator" aria-labelledby="price-calculator-title">
+        <h2 id="price-calculator-title">Пересчёт цены за метр и за килограмм</h2>
+        <form data-steel-price-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Направление пересчёта
+              <select name="direction">
+                <option value="m-kg">За метр → за килограмм</option>
+                <option value="kg-m">За килограмм → за метр</option>
+              </select>
+            </label>
+            <label>Цена (<span data-steel-price-unit>за метр</span>)<input name="price" type="text" inputmode="decimal" value="80" required></label>
+            <label>Масса погонного метра (кг/м)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Пересчитать цену</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">При 8,104 кг/м цена 80 за метр соответствует примерно 9,87 за килограмм в той же валюте.</p>
+      </section>
       <figure class="app-figure">
         <a href="/Technolog/assets/screenshots/steel-converter-ru.webp">
           <img src="/Technolog/assets/screenshots/steel-converter-ru.webp" width="1456" height="939" alt="Steel Converter показывает сечение IPE 100 и пересчёт цены в стоимость килограмма" fetchpriority="high">

@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tables de profilés acier et conversion de prix | Steel Converter</title>
-  <meta name="description" content="Consultez les dimensions, les propriétés de section et la masse linéique des profilés acier. Steel Converter permet de comparer des devis chiffrés au mètre ou au kilogramme.">
+  <title>Tables et calculateur de masse des profilés acier | Steel Converter</title>
+  <meta name="description" content="Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Tables de profilés acier et conversion de prix | Steel Converter">
-  <meta property="og:description" content="Consultez les dimensions, les propriétés de section et la masse linéique des profilés acier. Steel Converter permet de comparer des devis chiffrés au mètre ou au kilogramme.">
+  <meta property="og:title" content="Tables et calculateur de masse des profilés acier | Steel Converter">
+  <meta property="og:description" content="Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-fr.webp">
   <meta property="og:image:width" content="1456">
@@ -19,6 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -27,8 +28,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/",
-        "name": "Tables de profilés acier et conversion de prix",
-        "description": "Consultez les dimensions, les propriétés de section et la masse linéique des profilés acier. Steel Converter permet de comparer des devis chiffrés au mètre ou au kilogramme.",
+        "name": "Tables et calculateur de masse des profilés acier",
+        "description": "Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.",
         "inLanguage": "fr",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -106,16 +107,70 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Tables de profilés acier et conversion de prix</h1>
-        <p class="lead">Consultez les dimensions, les propriétés de section et la masse linéique des profilés acier. Steel Converter permet de comparer des devis chiffrés au mètre ou au kilogramme.</p>
+        <h1>Tables et calculateur de masse des profilés acier</h1>
+        <p class="lead">Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=fr-FR&amp;cid=technolog-web-fr-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Télécharger dans le</small>Microsoft Store</span>
           </a>
-          <a class="button button-outline" href="#example">Essayer avec un exemple</a>
+          <a class="button button-outline" href="#weight-calculator">Calculer la masse</a>
         </div>
       </header>
+      <div class="prose">
+        <section id="ipe-table">
+          <h2>Dimensions et masse linéique des poutrelles IPE</h2>
+          <table class="profile-mass-table">
+            <caption>Exemples de profilés IPE laminés à chaud</caption>
+            <thead>
+              <tr><th scope="col">Profilé</th><th scope="col">Hauteur (mm)</th><th scope="col">Largeur (mm)</th><th scope="col">Masse (kg/m)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">IPE 80</th><td>80</td><td>46</td><td>6,0</td></tr>
+              <tr><th scope="row">IPE 100</th><td>100</td><td>55</td><td>8,1</td></tr>
+              <tr><th scope="row">IPE 120</th><td>120</td><td>64</td><td>10,4</td></tr>
+              <tr><th scope="row">IPE 140</th><td>140</td><td>73</td><td>12,9</td></tr>
+              <tr><th scope="row">IPE 160</th><td>160</td><td>82</td><td>15,8</td></tr>
+            </tbody>
+          </table>
+          <p>Valeurs nominales du catalogue, arrondies à 0,1 kg/m. Un IPE 100 affiche 8,1 kg/m et un IPE A 100 affiche 6,9 kg/m. <a href="https://sections.arcelormittal.com/repository2/Sections/Sections_MB_ArcelorMittal_FR_EN_DE.pdf#page=52">Catalogue de profilés ArcelorMittal</a></p>
+        </section>
+      </div>
+      <section class="price-calculator" id="weight-calculator" aria-labelledby="weight-calculator-title">
+        <h2 id="weight-calculator-title">Calculateur de masse des profilés acier</h2>
+        <form data-steel-mass-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Masse linéique (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+            <label>Longueur par pièce (m)<input name="partLength" type="text" inputmode="decimal" value="6" required></label>
+            <label>Nombre de pièces<input name="quantity" type="text" inputmode="numeric" value="1" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Calculer la masse</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">Multipliez la masse linéique par la longueur et le nombre de pièces. Une poutrelle IPE 100 de 6 m pèse environ 48,624 kg à 8,104 kg/m.</p>
+      </section>
+      <section class="price-calculator" id="price-calculator" aria-labelledby="price-calculator-title">
+        <h2 id="price-calculator-title">Conversion du prix au mètre et au kilogramme</h2>
+        <form data-steel-price-calculator hidden novalidate>
+          <div class="calculator-fields">
+            <label>Sens de conversion
+              <select name="direction">
+                <option value="m-kg">Au mètre → au kilogramme</option>
+                <option value="kg-m">Au kilogramme → au mètre</option>
+              </select>
+            </label>
+            <label>Prix (<span data-steel-price-unit>au mètre</span>)<input name="price" type="text" inputmode="decimal" value="80" required></label>
+            <label>Masse linéique (kg/m)<input name="mass" type="text" inputmode="decimal" value="8,104" required></label>
+          </div>
+          <div class="calculator-actions">
+            <button type="submit" class="button">Convertir le prix</button>
+            <output class="calculator-result"></output>
+          </div>
+        </form>
+        <p class="calculator-example">À 8,104 kg/m, un prix de 80 au mètre correspond à environ 9,87 au kilogramme dans la même devise.</p>
+      </section>
       <figure class="app-figure">
         <a href="/Technolog/assets/screenshots/steel-converter-fr.webp">
           <img src="/Technolog/assets/screenshots/steel-converter-fr.webp" width="1456" height="939" alt="Steel Converter affiche la section IPE 100 et la conversion d’un prix au kilogramme" fetchpriority="high">
