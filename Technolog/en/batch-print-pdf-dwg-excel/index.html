@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Batch printing for PDF, DWG and Excel | PrintHUB</title>
-  <meta name="description" content="Load a whole folder into PrintHUB, then sort PDFs, DWG drawings and Excel files into queues for different paper sizes, printers and plotters. Preview the jobs before sending the batch.">
+  <title>Batch Print PDF, DWG and Excel on Windows | PrintHUB</title>
+  <meta name="description" content="Batch print PDF documents, DWG drawings and Excel files from a project folder. Use separate Windows printer or plotter queues for different paper sizes.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Batch printing for PDF, DWG and Excel | PrintHUB">
-  <meta property="og:description" content="Load a whole folder into PrintHUB, then sort PDFs, DWG drawings and Excel files into queues for different paper sizes, printers and plotters. Preview the jobs before sending the batch.">
+  <meta property="og:title" content="Batch Print PDF, DWG and Excel on Windows | PrintHUB">
+  <meta property="og:description" content="Batch print PDF documents, DWG drawings and Excel files from a project folder. Use separate Windows printer or plotter queues for different paper sizes.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-en.webp">
   <meta property="og:image:width" content="1456">
@@ -27,8 +27,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/",
-        "name": "Batch printing for PDF, DWG and Excel",
-        "description": "Load a whole folder into PrintHUB, then sort PDFs, DWG drawings and Excel files into queues for different paper sizes, printers and plotters. Preview the jobs before sending the batch.",
+        "name": "Batch Print PDF, DWG and Excel on Windows | PrintHUB",
+        "description": "Batch print PDF documents, DWG drawings and Excel files from a project folder. Use separate Windows printer or plotter queues for different paper sizes.",
         "inLanguage": "en",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -106,14 +106,15 @@
             <li aria-current="page">PrintHUB</li>
           </ol>
         </nav>
-        <h1>Batch printing for PDF, DWG and Excel</h1>
-        <p class="lead">Load a whole folder into PrintHUB, then sort PDFs, DWG drawings and Excel files into queues for different paper sizes, printers and plotters. Preview the jobs before sending the batch.</p>
+        <h1>Batch printing for PDF, DWG and Excel files</h1>
+        <p class="lead">Print a complete set of technical documents with PrintHUB for Windows. Select multiple files from a project folder, sort them into printer and plotter queues, then preview and send the batch.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-printhub">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
             <span><small>Get it from</small>Microsoft Store</span>
           </a>
           <a class="button button-outline" href="#example">Try the example</a>
+          <a href="#print-workflows">PDF, DWG and Excel workflows</a>
         </div>
       </header>
       <figure class="app-figure">
@@ -126,7 +127,7 @@
         <section>
           <h2>Print a project folder on several devices</h2>
           <ol>
-            <li>Add the project folder instead of opening the documents one by one. Review the list and the order in which the files should print.</li>
+            <li>Open the project folder in the file picker and select multiple documents at once. Use Ctrl+A if every listed file belongs in the batch. Repeat for other folders when needed.</li>
             <li>Create queues for the devices and paper sizes you use. Drag several files between queues in one move. PrintHUB preserves file order, the selected drawing layout and page range.</li>
             <li>Check orientation, scale and page ranges in the preview. Print a single queue or send all queues to the configured Windows print devices.</li>
           </ol>
@@ -138,6 +139,22 @@
           <ul>
             <li><a href="/Technolog/assets/printhub-demo.zip" download>Download the sample folder (ZIP)</a></li>
           </ul>
+        </section>
+        <section id="print-workflows" aria-labelledby="print-workflows-title">
+          <h2 id="print-workflows-title">Batch printing technical documentation</h2>
+          <h3>Print multiple PDF files at once</h3>
+          <p>Put work instructions, part sheets and assembly documents in a single PDF print queue. Print each file in full or select the pages the workshop needs, such as pages 1–3 of a longer instruction.</p>
+          <h3>Batch plot DWG drawings to a large-format printer</h3>
+          <p>For CAD drawings, choose Model space or a named layout in the DWG file. Preview the sheet at the target paper size to check the drawing border and title block before sending it to the plotter.</p>
+          <h3>Print Excel material lists and workshop schedules</h3>
+          <p>Add bills of materials, part lists and production schedules in XLSX, XLS or XLSM. The preview uses the saved print areas of visible worksheets, so you can check where wide tables break across printed pages.</p>
+        </section>
+        <section id="print-faq" aria-labelledby="print-faq-title">
+          <h2 id="print-faq-title">Questions about printing files from a folder</h2>
+          <h3>How do I batch print documents from several subfolders?</h3>
+          <p>Select the files in the first folder, then repeat for each additional subfolder. The files can share one queue initially. Move larger drawings and wide spreadsheets to the queues that match their paper sizes.</p>
+          <h3>Can one printer handle both A4 and A3 jobs in the same batch?</h3>
+          <p>Yes, if its Windows driver exposes both sizes. Set up a separate queue for each paper size. You can also add a plotter queue for oversized engineering drawings and send it with the other queues.</p>
         </section>
       </div>
     </article>
