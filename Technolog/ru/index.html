@@ -19,6 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <link rel="stylesheet" href="/Technolog/assets/home.css">
+  <script src="/Technolog/assets/home-motion.js" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -47,13 +49,14 @@
   }
   </script>
 </head>
-<body>
+<body class="technolog-home">
   <a class="skip" href="#content">Перейти к содержанию</a>
   <header class="site-header">
     <div class="shell header-layout">
       <a class="brand" href="/Technolog/ru/" aria-current="page"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
       <nav aria-label="Основная навигация">
         <a href="#modules">Модули</a>
+        <a href="#examples">Примеры</a>
         <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-home">Microsoft Store</a>
         <details class="language-switch" aria-label="Выбрать язык">
           <summary>Русский</summary>
@@ -99,40 +102,108 @@
             <a class="button button-outline" href="#modules">Модули</a>
           </div>
         </div>
-        <figure class="app-figure hero-figure">
-          <img src="/Technolog/assets/screenshots/technolog-ru.webp" width="1366" height="768" alt="Главное окно TECHNOLOG на русском языке с пятью модулями" fetchpriority="high">
+        <figure class="workstation">
+          <div class="workstation-scene">
+            <img class="workstation-photo" src="/Technolog/assets/technolog-workbench-1536.webp" srcset="/Technolog/assets/technolog-workbench-768.webp 768w, /Technolog/assets/technolog-workbench-1536.webp 1536w" sizes="(max-width: 46rem) calc(100vw - 1.5rem), (max-width: 58rem) 44rem, 55vw" width="1536" height="1024" alt="Рабочее место технолога с двумя мониторами в цехе металлообработки" fetchpriority="high">
+            <div class="workstation-monitor workstation-left" aria-hidden="true">
+              <div class="workstation-sheet"><span>RHS 40×20×2 &nbsp;·&nbsp; P-01 &nbsp;·&nbsp; 1250 mm</span></div>
+              <img class="workstation-launcher" src="/Technolog/assets/screenshots/technolog-ru.webp" width="1366" height="768" alt="" decoding="sync">
+            </div>
+            <div class="workstation-monitor workstation-right" id="workstation-plan-demo" aria-hidden="true">
+              <img class="workstation-plan" src="/Technolog/assets/screenshots/profilecut-ru.webp" width="1400" height="880" alt="" decoding="sync">
+            </div>
+          </div>
+          <figcaption>
+            <span>TECHNOLOG на рабочем месте. На втором мониторе прокручивается карта раскроя в ProfileCUT.</span>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Запустить просмотр</span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Приостановить просмотр</span>
+            </button>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="shell section" id="modules" aria-labelledby="modules-title">
-      <h2 id="modules-title">Модули</h2>
+    <section class="shell section module-showcase" id="modules" aria-labelledby="modules-title">
+      <h2 id="modules-title">Пять модулей для подготовки производства</h2>
       <ul class="module-grid">
         <li><a class="module-card" href="/Technolog/ru/konvertaciya-nc1-v-dxf/">
-          <span class="module-name">NC Steel</span>
-          <strong>Конвертация NC и NC1 в DXF</strong>
-          <span>Преобразуйте детали DSTV в двухмерный DXF. NC Steel также выделяет детали из сборного DWG-чертежа, восстанавливает масштаб по размерам и сохраняет имеющиеся метки гиба.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/nc-steel-ru.webp" width="1440" height="687" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">NC Steel</span>
+            <strong>Конвертация NC и NC1 в DXF</strong>
+            <span>Преобразуйте детали DSTV в двухмерный DXF. NC Steel также выделяет детали из сборного DWG-чертежа, восстанавливает масштаб по размерам и сохраняет имеющиеся метки гиба.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/ru/raskroy-stalnyh-profiley/">
-          <span class="module-name">ProfileCUT</span>
-          <strong>Оптимизация раскроя стальных профилей</strong>
-          <span>ProfileCUT рассчитывает раскрой профилей, труб и прутков. Используйте стандартные длины и складские остатки, чтобы получить печатную карту раскроя для оператора.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/profilecut-ru.webp" width="1400" height="880" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Оптимизация раскроя стальных профилей</strong>
+            <span>ProfileCUT рассчитывает раскрой профилей, труб и прутков. Используйте стандартные длины и складские остатки, чтобы получить печатную карту раскроя для оператора.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/ru/razvertka-listovogo-metalla/">
-          <span class="module-name">BendCALC</span>
-          <strong>Расчёт развёртки листового металла</strong>
-          <span>BendCALC рассчитывает развёртки гнутых деталей, цилиндров и усечённых конусов. Проверьте форму заготовки и оси гиба, затем экспортируйте результат в DXF или CSV.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/bendcalc-ru.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">BendCALC</span>
+            <strong>Расчёт развёртки листового металла</strong>
+            <span>BendCALC рассчитывает развёртки гнутых деталей, цилиндров и усечённых конусов. Проверьте форму заготовки и оси гиба, затем экспортируйте результат в DXF или CSV.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/">
-          <span class="module-name">PrintHUB</span>
-          <strong>Пакетная печать PDF, DWG и Excel</strong>
-          <span>Загрузите в PrintHUB папку проекта целиком. Разложите PDF, чертежи DWG и таблицы Excel по очередям с разными форматами бумаги, принтерами и плоттерами.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/printhub-ru.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">PrintHUB</span>
+            <strong>Пакетная печать PDF, DWG и Excel</strong>
+            <span>Загрузите в PrintHUB папку проекта целиком. Разложите PDF, чертежи DWG и таблицы Excel по очередям с разными форматами бумаги, принтерами и плоттерами.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/ru/tablicy-stalnyh-profiley/">
-          <span class="module-name">Steel Converter</span>
-          <strong>Сортамент стальных профилей и пересчёт цен</strong>
-          <span>Узнайте размеры сечений и массу погонного метра. Steel Converter помогает сравнить предложения поставщиков, выставленные за метр или за килограмм.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/steel-converter-ru.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">Steel Converter</span>
+            <strong>Сортамент стальных профилей и пересчёт цен</strong>
+            <span>Узнайте размеры сечений и массу погонного метра. Steel Converter помогает сравнить предложения поставщиков, выставленные за метр или за килограмм.</span>
+          </span>
         </a></li>
       </ul>
+    </section>
+    <section class="resources homepage-resources" id="examples" aria-labelledby="examples-title">
+      <div class="shell section">
+        <h2 id="examples-title">Примеры файлов и калькуляторы</h2>
+        <ul class="module-grid">
+          <li><a class="module-card" href="/Technolog/ru/konvertaciya-nc1-v-dxf/#example">
+            <span class="module-name">NC Steel</span>
+            <strong>Примеры файлов NC1 и DWG</strong>
+            <span>Откройте чертёж и сравните его с экспортированным DXF.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/ru/raskroy-stalnyh-profiley/#example">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Список деталей и карта раскроя для печати</strong>
+            <span>Импортируйте CSV и посмотрите, как детали размещены на заготовках.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/#example">
+            <span class="module-name">PrintHUB</span>
+            <strong>Папка-пример для пакетной печати</strong>
+            <span>Распределите PDF, DWG и Excel по очередям печати.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/kalkulator-sztang/#kalkulator" hreflang="pl">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Калькулятор количества прутков <small>(Интерфейс на польском)</small></strong>
+            <span>Сравните две стандартные длины и оцените требуемое количество заготовок.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/rozwiniecie-stozka-scietego/#kalkulator" hreflang="pl">
+            <span class="module-name">BendCALC</span>
+            <strong>Калькулятор развёртки усечённого конуса <small>(Интерфейс на польском)</small></strong>
+            <span>Вычислите развёртку и скачайте пример DXF.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/tablice-profili-stalowych/#kalkulator-masy" hreflang="pl">
+            <span class="module-name">Steel Converter</span>
+            <strong>Калькулятор массы стального профиля <small>(Интерфейс на польском)</small></strong>
+            <span>Оцените массу одного отрезка или целой партии.</span>
+          </a></li>
+        </ul>
+      </div>
     </section>
     <section class="resources">
       <div class="shell section">

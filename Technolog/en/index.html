@@ -19,6 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <link rel="stylesheet" href="/Technolog/assets/home.css">
+  <script src="/Technolog/assets/home-motion.js" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -47,13 +49,14 @@
   }
   </script>
 </head>
-<body>
+<body class="technolog-home">
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="shell header-layout">
       <a class="brand" href="/Technolog/en/" aria-current="page"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
       <nav aria-label="Main navigation">
         <a href="#modules">Modules</a>
+        <a href="#examples">Examples</a>
         <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-home">Microsoft Store</a>
         <details class="language-switch" aria-label="Choose language">
           <summary>English</summary>
@@ -99,40 +102,108 @@
             <a class="button button-outline" href="#modules">Modules</a>
           </div>
         </div>
-        <figure class="app-figure hero-figure">
-          <img src="/Technolog/assets/screenshots/technolog-en.webp" width="1366" height="768" alt="TECHNOLOG home screen with the five modules and the English language selected" fetchpriority="high">
+        <figure class="workstation">
+          <div class="workstation-scene">
+            <img class="workstation-photo" src="/Technolog/assets/technolog-workbench-1536.webp" srcset="/Technolog/assets/technolog-workbench-768.webp 768w, /Technolog/assets/technolog-workbench-1536.webp 1536w" sizes="(max-width: 46rem) calc(100vw - 1.5rem), (max-width: 58rem) 44rem, 55vw" width="1536" height="1024" alt="A dual-monitor workstation in a steel fabrication workshop" fetchpriority="high">
+            <div class="workstation-monitor workstation-left" aria-hidden="true">
+              <div class="workstation-sheet"><span>RHS 40×20×2 &nbsp;·&nbsp; P-01 &nbsp;·&nbsp; 1250 mm</span></div>
+              <img class="workstation-launcher" src="/Technolog/assets/screenshots/technolog-en.webp" width="1366" height="768" alt="" decoding="sync">
+            </div>
+            <div class="workstation-monitor workstation-right" id="workstation-plan-demo" aria-hidden="true">
+              <img class="workstation-plan" src="/Technolog/assets/screenshots/profilecut-en.webp" width="1400" height="880" alt="" decoding="sync">
+            </div>
+          </div>
+          <figcaption>
+            <span>TECHNOLOG and a scrolling ProfileCUT cutting plan on a technologist’s desk.</span>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Play preview</span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Pause preview</span>
+            </button>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="shell section" id="modules" aria-labelledby="modules-title">
-      <h2 id="modules-title">Modules</h2>
+    <section class="shell section module-showcase" id="modules" aria-labelledby="modules-title">
+      <h2 id="modules-title">Five modules for production planning</h2>
       <ul class="module-grid">
         <li><a class="module-card" href="/Technolog/en/nc1-to-dxf/">
-          <span class="module-name">NC Steel</span>
-          <strong>Convert NC and NC1 to DXF</strong>
-          <span>Open DSTV NC or NC1 parts and export 2D DXF files. NC Steel can also extract individual part outlines from a combined DWG drawing, scale them from dimensions and preserve bend markers where present.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/nc-steel-en.webp" width="1440" height="687" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">NC Steel</span>
+            <strong>Convert NC and NC1 to DXF</strong>
+            <span>Open DSTV NC or NC1 parts and export 2D DXF files. NC Steel can also extract individual part outlines from a combined DWG drawing, scale them from dimensions and preserve bend markers where present.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/en/steel-profile-cutting-optimization/">
-          <span class="module-name">ProfileCUT</span>
-          <strong>Steel profile cutting optimization</strong>
-          <span>Build cutting plans for steel profiles, tubes and bars from a BOM. ProfileCUT compares usable stock lengths, includes reusable offcuts and produces a cutting map that operators can print.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/profilecut-en.webp" width="1400" height="880" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Steel profile cutting optimization</strong>
+            <span>Build cutting plans for steel profiles, tubes and bars from a BOM. ProfileCUT compares usable stock lengths, includes reusable offcuts and produces a cutting map that operators can print.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/en/sheet-metal-flat-pattern/">
-          <span class="module-name">BendCALC</span>
-          <strong>Sheet metal flat patterns and bend calculations</strong>
-          <span>Calculate flat patterns for bent sheet metal, rolled cylinders and truncated cones. BendCALC shows the blank shape and bend-line positions and exports results to DXF or CSV.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/bendcalc-en.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">BendCALC</span>
+            <strong>Sheet metal flat patterns and bend calculations</strong>
+            <span>Calculate flat patterns for bent sheet metal, rolled cylinders and truncated cones. BendCALC shows the blank shape and bend-line positions and exports results to DXF or CSV.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/en/batch-print-pdf-dwg-excel/">
-          <span class="module-name">PrintHUB</span>
-          <strong>Batch printing for PDF, DWG and Excel</strong>
-          <span>Load a whole folder into PrintHUB, then sort PDFs, DWG drawings and Excel files into queues for different paper sizes, printers and plotters. Preview the jobs before sending the batch.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/printhub-en.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">PrintHUB</span>
+            <strong>Batch printing for PDF, DWG and Excel</strong>
+            <span>Load a whole folder into PrintHUB, then sort PDFs, DWG drawings and Excel files into queues for different paper sizes, printers and plotters. Preview the jobs before sending the batch.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/en/steel-section-tables/">
-          <span class="module-name">Steel Converter</span>
-          <strong>Steel section tables and price conversion</strong>
-          <span>Look up steel section dimensions and mass per metre. Steel Converter helps compare quotes charged by length or weight and provides cross-section properties for the selected section.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/steel-converter-en.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">Steel Converter</span>
+            <strong>Steel section tables and price conversion</strong>
+            <span>Look up steel section dimensions and mass per metre. Steel Converter helps compare quotes charged by length or weight and provides cross-section properties for the selected section.</span>
+          </span>
         </a></li>
       </ul>
+    </section>
+    <section class="resources homepage-resources" id="examples" aria-labelledby="examples-title">
+      <div class="shell section">
+        <h2 id="examples-title">Sample files and calculators</h2>
+        <ul class="module-grid">
+          <li><a class="module-card" href="/Technolog/en/nc1-to-dxf/#example">
+            <span class="module-name">NC Steel</span>
+            <strong>NC1 and DWG sample files</strong>
+            <span>Open the example drawing and compare it with the exported DXF.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/en/steel-profile-cutting-optimization/#example">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Cut list and printable cutting plan</strong>
+            <span>Try importing a CSV and see how the printed cutting map is arranged.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/en/batch-print-pdf-dwg-excel/#example">
+            <span class="module-name">PrintHUB</span>
+            <strong>Sample folder for batch printing</strong>
+            <span>Practise assigning PDFs, a DWG and an Excel sheet to print queues.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/kalkulator-sztang/#kalkulator" hreflang="pl">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Stock bar calculator <small>(Polish interface)</small></strong>
+            <span>Compare two stock lengths and estimate the number of bars to buy.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/rozwiniecie-stozka-scietego/#kalkulator" hreflang="pl">
+            <span class="module-name">BendCALC</span>
+            <strong>Truncated cone calculator <small>(Polish interface)</small></strong>
+            <span>Calculate the flat pattern and download a sample DXF.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/tablice-profili-stalowych/#kalkulator-masy" hreflang="pl">
+            <span class="module-name">Steel Converter</span>
+            <strong>Steel section weight calculator <small>(Polish interface)</small></strong>
+            <span>Estimate the weight of an individual length or a whole batch.</span>
+          </a></li>
+        </ul>
+      </div>
     </section>
     <section class="resources">
       <div class="shell section">

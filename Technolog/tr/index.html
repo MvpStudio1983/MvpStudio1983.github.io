@@ -19,6 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <link rel="stylesheet" href="/Technolog/assets/home.css">
+  <script src="/Technolog/assets/home-motion.js" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -47,13 +49,14 @@
   }
   </script>
 </head>
-<body>
+<body class="technolog-home">
   <a class="skip" href="#content">İçeriğe geç</a>
   <header class="site-header">
     <div class="shell header-layout">
       <a class="brand" href="/Technolog/tr/" aria-current="page"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
       <nav aria-label="Ana gezinme">
         <a href="#modules">Modüller</a>
+        <a href="#examples">Örnekler</a>
         <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=tr-TR&amp;cid=technolog-web-tr-home">Microsoft Store</a>
         <details class="language-switch" aria-label="Dil seç">
           <summary>Türkçe</summary>
@@ -99,40 +102,108 @@
             <a class="button button-outline" href="#modules">Modüller</a>
           </div>
         </div>
-        <figure class="app-figure hero-figure">
-          <img src="/Technolog/assets/screenshots/technolog-tr.webp" width="1366" height="768" alt="TECHNOLOG ana ekranında Türkçe dil seçimi ve beş modül" fetchpriority="high">
+        <figure class="workstation">
+          <div class="workstation-scene">
+            <img class="workstation-photo" src="/Technolog/assets/technolog-workbench-1536.webp" srcset="/Technolog/assets/technolog-workbench-768.webp 768w, /Technolog/assets/technolog-workbench-1536.webp 1536w" sizes="(max-width: 46rem) calc(100vw - 1.5rem), (max-width: 58rem) 44rem, 55vw" width="1536" height="1024" alt="Çelik imalat atölyesinde iki monitörlü çalışma istasyonu" fetchpriority="high">
+            <div class="workstation-monitor workstation-left" aria-hidden="true">
+              <div class="workstation-sheet"><span>RHS 40×20×2 &nbsp;·&nbsp; P-01 &nbsp;·&nbsp; 1250 mm</span></div>
+              <img class="workstation-launcher" src="/Technolog/assets/screenshots/technolog-tr.webp" width="1366" height="768" alt="" decoding="sync">
+            </div>
+            <div class="workstation-monitor workstation-right" id="workstation-plan-demo" aria-hidden="true">
+              <img class="workstation-plan" src="/Technolog/assets/screenshots/profilecut-tr.webp" width="1400" height="880" alt="" decoding="sync">
+            </div>
+          </div>
+          <figcaption>
+            <span>Çalışma istasyonunda TECHNOLOG ve ikinci monitörde kaydırılan ProfileCUT kesim planı.</span>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Önizlemeyi oynat</span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Önizlemeyi duraklat</span>
+            </button>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="shell section" id="modules" aria-labelledby="modules-title">
-      <h2 id="modules-title">Modüller</h2>
+    <section class="shell section module-showcase" id="modules" aria-labelledby="modules-title">
+      <h2 id="modules-title">Üretim hazırlığı için beş modül</h2>
       <ul class="module-grid">
         <li><a class="module-card" href="/Technolog/tr/nc1-dxf-donusturme/">
-          <span class="module-name">NC Steel</span>
-          <strong>NC ve NC1 dosyalarını DXF’ye dönüştürme</strong>
-          <span>DSTV parçalarını 2B DXF olarak dışa aktarın. NC Steel, çok parçalı DWG çiziminden tek bir parçayı ayırabilir, ölçülere göre ölçekleyebilir ve varsa büküm işaretlerini koruyabilir.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/nc-steel-tr.webp" width="1440" height="687" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">NC Steel</span>
+            <strong>NC ve NC1 dosyalarını DXF’ye dönüştürme</strong>
+            <span>DSTV parçalarını 2B DXF olarak dışa aktarın. NC Steel, çok parçalı DWG çiziminden tek bir parçayı ayırabilir, ölçülere göre ölçekleyebilir ve varsa büküm işaretlerini koruyabilir.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/tr/profil-kesim-optimizasyonu/">
-          <span class="module-name">ProfileCUT</span>
-          <strong>Çelik profil kesim optimizasyonu</strong>
-          <span>ProfileCUT, profil, boru ve çubuklar için kesim planı oluşturur. Standart boyları ve stoktaki kullanılabilir artıkları birlikte değerlendirip atölye için baskıya hazır bir plan hazırlayın.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/profilecut-tr.webp" width="1400" height="880" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Çelik profil kesim optimizasyonu</strong>
+            <span>ProfileCUT, profil, boru ve çubuklar için kesim planı oluşturur. Standart boyları ve stoktaki kullanılabilir artıkları birlikte değerlendirip atölye için baskıya hazır bir plan hazırlayın.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/tr/sac-acilimi-hesaplama/">
-          <span class="module-name">BendCALC</span>
-          <strong>Sac açılımı ve büküm hesabı</strong>
-          <span>BendCALC ile bükülen sac parçaları, silindirler ve kesik koniler için düz açılım hazırlayın. Açılımı ve büküm eksenlerini inceleyin, sonucu DXF veya CSV olarak kaydedin.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/bendcalc-tr.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">BendCALC</span>
+            <strong>Sac açılımı ve büküm hesabı</strong>
+            <span>BendCALC ile bükülen sac parçaları, silindirler ve kesik koniler için düz açılım hazırlayın. Açılımı ve büküm eksenlerini inceleyin, sonucu DXF veya CSV olarak kaydedin.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/">
-          <span class="module-name">PrintHUB</span>
-          <strong>PDF, DWG ve Excel dosyalarını toplu yazdırma</strong>
-          <span>Bir proje klasörünü PrintHUB’a ekleyin. PDF, DWG ve Excel dosyalarını farklı kâğıt boyutları, yazıcılar ve çiziciler için ayrı kuyruklara dağıtın.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/printhub-tr.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">PrintHUB</span>
+            <strong>PDF, DWG ve Excel dosyalarını toplu yazdırma</strong>
+            <span>Bir proje klasörünü PrintHUB’a ekleyin. PDF, DWG ve Excel dosyalarını farklı kâğıt boyutları, yazıcılar ve çiziciler için ayrı kuyruklara dağıtın.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/tr/celik-profil-tablolari/">
-          <span class="module-name">Steel Converter</span>
-          <strong>Çelik profil tabloları ve fiyat dönüşümü</strong>
-          <span>Çelik profillerin ölçülerini, kesit özelliklerini ve metre başına kütlesini inceleyin. Steel Converter ile metre ve kilogram üzerinden hazırlanmış teklifleri karşılaştırın.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/steel-converter-tr.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">Steel Converter</span>
+            <strong>Çelik profil tabloları ve fiyat dönüşümü</strong>
+            <span>Çelik profillerin ölçülerini, kesit özelliklerini ve metre başına kütlesini inceleyin. Steel Converter ile metre ve kilogram üzerinden hazırlanmış teklifleri karşılaştırın.</span>
+          </span>
         </a></li>
       </ul>
+    </section>
+    <section class="resources homepage-resources" id="examples" aria-labelledby="examples-title">
+      <div class="shell section">
+        <h2 id="examples-title">Örnek dosyalar ve hesaplayıcılar</h2>
+        <ul class="module-grid">
+          <li><a class="module-card" href="/Technolog/tr/nc1-dxf-donusturme/#example">
+            <span class="module-name">NC Steel</span>
+            <strong>NC1 ve DWG örnek dosyaları</strong>
+            <span>Örnek çizimi açıp dışa aktarılan DXF ile karşılaştırın.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/tr/profil-kesim-optimizasyonu/#example">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Parça listesi ve yazdırılabilir kesim planı</strong>
+            <span>Bir CSV dosyası aktarın ve parçaların plana nasıl yerleştirildiğini inceleyin.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/#example">
+            <span class="module-name">PrintHUB</span>
+            <strong>Toplu yazdırma için örnek klasör</strong>
+            <span>PDF, DWG ve Excel dosyalarını farklı yazdırma kuyruklarına dağıtın.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/kalkulator-sztang/#kalkulator" hreflang="pl">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Çubuk adedi hesaplayıcısı <small>(Lehçe arayüz)</small></strong>
+            <span>İki standart boyu karşılaştırın ve gerekli çubuk adedini hesaplayın.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/rozwiniecie-stozka-scietego/#kalkulator" hreflang="pl">
+            <span class="module-name">BendCALC</span>
+            <strong>Kesik koni açılımı hesaplayıcısı <small>(Lehçe arayüz)</small></strong>
+            <span>Açılımı hesaplayın ve bir DXF örneği indirin.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/tablice-profili-stalowych/#kalkulator-masy" hreflang="pl">
+            <span class="module-name">Steel Converter</span>
+            <strong>Çelik profil kütlesi hesaplayıcısı <small>(Lehçe arayüz)</small></strong>
+            <span>Tek bir parçanın veya bütün partinin kütlesini hesaplayın.</span>
+          </a></li>
+        </ul>
+      </div>
     </section>
     <section class="resources">
       <div class="shell section">

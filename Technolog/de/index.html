@@ -19,6 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <link rel="stylesheet" href="/Technolog/assets/home.css">
+  <script src="/Technolog/assets/home-motion.js" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -47,13 +49,14 @@
   }
   </script>
 </head>
-<body>
+<body class="technolog-home">
   <a class="skip" href="#content">Zum Inhalt</a>
   <header class="site-header">
     <div class="shell header-layout">
       <a class="brand" href="/Technolog/de/" aria-current="page"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
       <nav aria-label="Hauptnavigation">
         <a href="#modules">Module</a>
+        <a href="#examples">Beispiele</a>
         <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-home">Microsoft Store</a>
         <details class="language-switch" aria-label="Sprache wählen">
           <summary>Deutsch</summary>
@@ -99,40 +102,108 @@
             <a class="button button-outline" href="#modules">Module</a>
           </div>
         </div>
-        <figure class="app-figure hero-figure">
-          <img src="/Technolog/assets/screenshots/technolog-de.webp" width="1366" height="768" alt="TECHNOLOG-Hauptfenster mit fünf Modulen und gewählter deutscher Sprache" fetchpriority="high">
+        <figure class="workstation">
+          <div class="workstation-scene">
+            <img class="workstation-photo" src="/Technolog/assets/technolog-workbench-1536.webp" srcset="/Technolog/assets/technolog-workbench-768.webp 768w, /Technolog/assets/technolog-workbench-1536.webp 1536w" sizes="(max-width: 46rem) calc(100vw - 1.5rem), (max-width: 58rem) 44rem, 55vw" width="1536" height="1024" alt="Arbeitsplatz mit zwei Monitoren in einer Stahlbauwerkstatt" fetchpriority="high">
+            <div class="workstation-monitor workstation-left" aria-hidden="true">
+              <div class="workstation-sheet"><span>RHS 40×20×2 &nbsp;·&nbsp; P-01 &nbsp;·&nbsp; 1250 mm</span></div>
+              <img class="workstation-launcher" src="/Technolog/assets/screenshots/technolog-de.webp" width="1366" height="768" alt="" decoding="sync">
+            </div>
+            <div class="workstation-monitor workstation-right" id="workstation-plan-demo" aria-hidden="true">
+              <img class="workstation-plan" src="/Technolog/assets/screenshots/profilecut-de.webp" width="1400" height="880" alt="" decoding="sync">
+            </div>
+          </div>
+          <figcaption>
+            <span>TECHNOLOG am Arbeitsplatz. Auf dem zweiten Monitor läuft der Zuschnittplan in ProfileCUT.</span>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Vorschau starten</span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Vorschau anhalten</span>
+            </button>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="shell section" id="modules" aria-labelledby="modules-title">
-      <h2 id="modules-title">Module</h2>
+    <section class="shell section module-showcase" id="modules" aria-labelledby="modules-title">
+      <h2 id="modules-title">Fünf Module für die Arbeitsvorbereitung</h2>
       <ul class="module-grid">
         <li><a class="module-card" href="/Technolog/de/nc1-in-dxf/">
-          <span class="module-name">NC Steel</span>
-          <strong>NC- und NC1-Dateien in DXF konvertieren</strong>
-          <span>Konvertieren Sie DSTV-Dateien für den Stahlbau in 2D-DXF. NC Steel kann außerdem Einzelteile aus einer DWG-Sammelzeichnung herauslösen, auf Basis der Bemaßung skalieren und vorhandene Biegemarkierungen übernehmen.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/nc-steel-de.webp" width="1440" height="687" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">NC Steel</span>
+            <strong>NC- und NC1-Dateien in DXF konvertieren</strong>
+            <span>Konvertieren Sie DSTV-Dateien für den Stahlbau in 2D-DXF. NC Steel kann außerdem Einzelteile aus einer DWG-Sammelzeichnung herauslösen, auf Basis der Bemaßung skalieren und vorhandene Biegemarkierungen übernehmen.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/de/profilzuschnitt-optimieren/">
-          <span class="module-name">ProfileCUT</span>
-          <strong>Profilzuschnitt optimieren und Reststücke verwenden</strong>
-          <span>ProfileCUT erstellt Zuschnittpläne für Stahlprofile, Rohre und Stäbe. Nutzen Sie Handelslängen und Reststücke aus dem Lager, um einen druckbaren Plan für die Werkstatt zu erstellen.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/profilecut-de.webp" width="1400" height="880" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Profilzuschnitt optimieren und Reststücke verwenden</strong>
+            <span>ProfileCUT erstellt Zuschnittpläne für Stahlprofile, Rohre und Stäbe. Nutzen Sie Handelslängen und Reststücke aus dem Lager, um einen druckbaren Plan für die Werkstatt zu erstellen.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/de/blechabwicklung-berechnen/">
-          <span class="module-name">BendCALC</span>
-          <strong>Blechabwicklung berechnen</strong>
-          <span>Berechnen Sie Zuschnitte für gekantete Bleche, Zylinder und Kegelstümpfe. BendCALC zeigt Abwicklung und Biegelinien und exportiert das Ergebnis als DXF oder CSV.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/bendcalc-de.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">BendCALC</span>
+            <strong>Blechabwicklung berechnen</strong>
+            <span>Berechnen Sie Zuschnitte für gekantete Bleche, Zylinder und Kegelstümpfe. BendCALC zeigt Abwicklung und Biegelinien und exportiert das Ergebnis als DXF oder CSV.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/de/stapeldruck-pdf-dwg-excel/">
-          <span class="module-name">PrintHUB</span>
-          <strong>PDF, DWG und Excel im Stapel drucken</strong>
-          <span>PrintHUB lädt ganze Auftragsordner und verteilt PDF-Dateien, DWG-Zeichnungen und Excel-Tabellen auf mehrere Warteschlangen mit eigenen Papierformaten, Druckern oder Plottern.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/printhub-de.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">PrintHUB</span>
+            <strong>PDF, DWG und Excel im Stapel drucken</strong>
+            <span>PrintHUB lädt ganze Auftragsordner und verteilt PDF-Dateien, DWG-Zeichnungen und Excel-Tabellen auf mehrere Warteschlangen mit eigenen Papierformaten, Druckern oder Plottern.</span>
+          </span>
         </a></li>
         <li><a class="module-card" href="/Technolog/de/stahlprofil-tabellen/">
-          <span class="module-name">Steel Converter</span>
-          <strong>Stahlprofil-Tabellen und Preisumrechnung</strong>
-          <span>Suchen Sie Stahlprofile nach Bezeichnung und prüfen Sie Maße, Querschnittsdaten und Metergewicht. Mit Steel Converter vergleichen Sie Preise pro Meter und pro Kilogramm.</span>
+          <span class="module-preview"><img src="/Technolog/assets/screenshots/steel-converter-de.webp" width="1456" height="939" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">Steel Converter</span>
+            <strong>Stahlprofil-Tabellen und Preisumrechnung</strong>
+            <span>Suchen Sie Stahlprofile nach Bezeichnung und prüfen Sie Maße, Querschnittsdaten und Metergewicht. Mit Steel Converter vergleichen Sie Preise pro Meter und pro Kilogramm.</span>
+          </span>
         </a></li>
       </ul>
+    </section>
+    <section class="resources homepage-resources" id="examples" aria-labelledby="examples-title">
+      <div class="shell section">
+        <h2 id="examples-title">Beispieldateien und Rechner</h2>
+        <ul class="module-grid">
+          <li><a class="module-card" href="/Technolog/de/nc1-in-dxf/#example">
+            <span class="module-name">NC Steel</span>
+            <strong>NC1- und DWG-Beispieldateien</strong>
+            <span>Öffnen Sie die Zeichnung und vergleichen Sie sie mit dem exportierten DXF.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/de/profilzuschnitt-optimieren/#example">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Stückliste und druckbarer Zuschnittplan</strong>
+            <span>Importieren Sie eine CSV-Datei und prüfen Sie die Anordnung der Teile im Ausdruck.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/de/stapeldruck-pdf-dwg-excel/#example">
+            <span class="module-name">PrintHUB</span>
+            <strong>Beispielordner für den Stapeldruck</strong>
+            <span>Verteilen Sie PDF, DWG und Excel-Dateien auf verschiedene Warteschlangen.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/kalkulator-sztang/#kalkulator" hreflang="pl">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Stabzuschnitt-Rechner <small>(Oberfläche auf Polnisch)</small></strong>
+            <span>Vergleichen Sie zwei Handelslängen und ermitteln Sie die benötigte Stabzahl.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/rozwiniecie-stozka-scietego/#kalkulator" hreflang="pl">
+            <span class="module-name">BendCALC</span>
+            <strong>Rechner für Kegelstümpfe <small>(Oberfläche auf Polnisch)</small></strong>
+            <span>Berechnen Sie die Abwicklung und laden Sie ein DXF-Beispiel herunter.</span>
+          </a></li>
+          <li><a class="module-card" href="/Technolog/tablice-profili-stalowych/#kalkulator-masy" hreflang="pl">
+            <span class="module-name">Steel Converter</span>
+            <strong>Gewichtsrechner für Stahlprofile <small>(Oberfläche auf Polnisch)</small></strong>
+            <span>Berechnen Sie das Gewicht eines einzelnen Abschnitts oder einer ganzen Charge.</span>
+          </a></li>
+        </ul>
+      </div>
     </section>
     <section class="resources">
       <div class="shell section">

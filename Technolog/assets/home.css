@@ -1,0 +1,194 @@
+.technolog-home .hero {
+  background: radial-gradient(ellipse at 86% 16%, #244654 0%, transparent 62%), #132735;
+}
+.technolog-home .hero-layout {
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.16fr);
+  gap: clamp(2rem, 4vw, 3.75rem);
+}
+.technolog-home .hero h1 {
+  font-size: clamp(2.35rem, 4.65vw, 4.2rem);
+}
+
+.workstation { min-width: 0; margin: 0; }
+.workstation-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  border: 1px solid #82a2ae66;
+  border-radius: .85rem;
+  background: #192b36;
+  box-shadow: 0 1.35rem 3.3rem #08191ea6;
+}
+.workstation-photo { width: 100%; height: 100%; object-fit: cover; }
+.workstation-monitor {
+  position: absolute;
+  top: 17.45%;
+  width: 45.9%;
+  height: 37.85%;
+  overflow: hidden;
+  background: #ecf1f3;
+}
+.workstation-left { left: 3.17%; }
+.workstation-right { left: 50.88%; }
+.workstation-sheet {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(#1b6d57 0 9%, transparent 9%),
+    repeating-linear-gradient(0deg, #c4d2d7 0 1px, transparent 1px 9%),
+    repeating-linear-gradient(90deg, #c4d2d7 0 1px, #f8fafb 1px 18%);
+}
+.workstation-sheet span {
+  position: absolute;
+  inset: auto 4% 1.5%;
+  color: #355b52;
+  font: 650 clamp(.25rem, .7vw, .58rem)/1.4 system-ui, sans-serif;
+  letter-spacing: .12em;
+  white-space: nowrap;
+}
+.workstation-launcher {
+  position: absolute;
+  inset: 12% auto auto 7%;
+  width: 83%;
+  height: auto;
+  border: 1px solid #1b3544;
+  border-radius: 2px;
+  box-shadow: 0 .25rem .4rem #13273560;
+}
+.workstation-plan {
+  position: absolute;
+  inset: 0 auto auto -1.5%;
+  width: 121%;
+  max-width: none;
+  animation: workstation-browse 12s ease-in-out infinite;
+  animation-play-state: paused;
+}
+.workstation.is-running .workstation-plan { animation-play-state: running; }
+@keyframes workstation-browse {
+  0%, 15%, 100% { transform: translateY(0); }
+  48%, 68% { transform: translateY(-25%); }
+}
+.workstation figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem .9rem;
+  margin-top: .9rem;
+  color: #d3e2e8;
+  font-size: .88rem;
+}
+.workstation figcaption > span { flex: 1 1 12rem; }
+.workstation-motion {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.45rem;
+  padding: .3rem .6rem;
+  border: 1px solid #77919d;
+  border-radius: .4rem;
+  background: #193444;
+  color: #f4fbfc;
+  cursor: pointer;
+  font: inherit;
+}
+.workstation-motion:hover { background: #265060; }
+.workstation-motion:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+.workstation-motion > span { display: inline-flex; align-items: center; gap: .45rem; }
+.workstation-motion[hidden], .workstation-motion [hidden] { display: none; }
+.motion-icon { display: inline-block; flex: none; width: .62rem; height: .66rem; }
+.motion-icon-play { clip-path: polygon(0 0, 100% 50%, 0 100%); background: var(--mint); }
+.motion-icon-pause { border-inline: .14rem solid var(--mint); }
+
+.module-showcase .module-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.15rem; }
+.module-showcase .module-grid > li { grid-column: span 2; min-width: 0; }
+.module-showcase .module-grid > li:nth-child(n + 4) { grid-column: span 3; }
+.module-showcase .module-card {
+  overflow: hidden;
+  gap: 0;
+  padding: 0;
+  border-radius: .72rem;
+  box-shadow: 0 .45rem 1.4rem #152b3912;
+  transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+}
+.module-showcase .module-card:is(:hover, :focus-visible) {
+  transform: translateY(-.22rem);
+  box-shadow: 0 .85rem 1.8rem #16374425;
+}
+.module-preview {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  height: clamp(8.7rem, 15vw, 13rem);
+  padding: .8rem .8rem 0;
+  background: linear-gradient(140deg, #e0edf1, #d0e7e1 60%, #c3dce2);
+}
+.module-preview img {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #506e8054;
+  border-bottom: 0;
+  border-radius: .42rem .42rem 0 0;
+  background: white;
+  object-fit: cover;
+  object-position: center top;
+  box-shadow: 0 .35rem 1.1rem #193b4a2d;
+  transform-origin: 50% 70%;
+  transition: transform .4s ease;
+}
+.module-card:is(:hover, :focus-visible) .module-preview img {
+  transform: scale(1.045) rotate(-.75deg);
+}
+.module-copy { display: grid; align-content: start; gap: .45rem; padding: 1.1rem 1.2rem 1.25rem; }
+.module-copy strong { font-size: 1.18rem; overflow-wrap: anywhere; }
+.homepage-resources { border-top: 1px solid var(--line); }
+.homepage-resources .module-card { border-radius: .65rem; }
+.homepage-resources .module-card small { color: var(--muted); font-weight: 500; }
+
+.technolog-home .price-window { position: relative; isolation: isolate; overflow: hidden; }
+.technolog-home .price-window-inner { position: relative; z-index: 1; }
+.technolog-home .price-window::after {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(107deg, transparent 28%, #ffffffa6 48%, transparent 68%);
+  transform: translateX(100%);
+}
+.technolog-home .price-window:has([data-price-deadline]:not([hidden]))::after {
+  animation: offer-highlight 1.65s ease-out .25s both;
+}
+@keyframes offer-highlight {
+  from { transform: translateX(-105%); }
+  to { transform: translateX(105%); }
+}
+.module-showcase .module-card.is-revealed {
+  animation: module-reveal .52s ease-out both;
+}
+@keyframes module-reveal {
+  from { opacity: .48; translate: 0 .85rem; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (max-width: 58rem) {
+  .technolog-home .hero-layout { grid-template-columns: minmax(0, 1fr); }
+  .workstation { width: min(100%, 44rem); }
+  .module-showcase .module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .module-showcase .module-grid > li,
+  .module-showcase .module-grid > li:nth-child(n + 4) { grid-column: auto; }
+  .module-showcase .module-grid > li:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 36rem) {
+  .module-showcase .module-grid { grid-template-columns: minmax(0, 1fr); }
+  .module-preview { height: clamp(8.9rem, 43vw, 13rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .technolog-home .price-window:has([data-price-deadline]:not([hidden]))::after,
+  .module-showcase .module-card.is-revealed { animation: none; }
+  .module-showcase .module-card,
+  .module-preview img { transition: none; }
+  .module-showcase .module-card:is(:hover, :focus-visible),
+  .module-card:is(:hover, :focus-visible) .module-preview img { transform: none; }
+}

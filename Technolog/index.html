@@ -20,6 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <link rel="stylesheet" href="/Technolog/assets/home.css">
+  <script src="/Technolog/assets/home-motion.js" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -45,14 +47,14 @@
   }
   </script>
 </head>
-<body>
+<body class="technolog-home">
   <a class="skip" href="#tresc">Przejdź do treści</a>
   <header class="site-header">
     <div class="shell header-layout">
       <a class="brand" href="/Technolog/" aria-current="page"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
       <nav aria-label="Nawigacja główna">
-        <a href="#przyklady">Przykłady</a>
         <a href="#moduly">Moduły</a>
+        <a href="#przyklady">Przykłady</a>
         <a href="/Technolog/przygotowanie-produkcji-stalowej/">Poradnik</a>
         <a href="#dostepnosc">Licencje</a>
         <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=pl-PL&amp;gl=PL&amp;cid=technolog-web-home">Microsoft Store</a>
@@ -101,13 +103,73 @@
             <a class="button button-outline" href="/Technolog/detale-z-dwg-do-dxf/">Zobacz przykład DWG → DXF</a>
           </div>
         </div>
-        <figure class="app-figure hero-figure">
-          <img src="/Technolog/assets/screenshots/technolog-pl.webp" width="1366" height="768" alt="Główne okno TECHNOLOG z wyborem języka polskiego oraz kafelkami pięciu modułów" fetchpriority="high">
-          <figcaption>Ekran główny aplikacji TECHNOLOG na Windows</figcaption>
+        <figure class="workstation">
+          <div class="workstation-scene">
+            <img class="workstation-photo" src="/Technolog/assets/technolog-workbench-1536.webp" srcset="/Technolog/assets/technolog-workbench-768.webp 768w, /Technolog/assets/technolog-workbench-1536.webp 1536w" sizes="(max-width: 46rem) calc(100vw - 1.5rem), (max-width: 58rem) 44rem, 55vw" width="1536" height="1024" alt="Stanowisko technologa z dwoma monitorami w pracowni obróbki stali" fetchpriority="high">
+            <div class="workstation-monitor workstation-left" aria-hidden="true">
+              <div class="workstation-sheet"><span>RHS 40×20×2 &nbsp;·&nbsp; P-01 &nbsp;·&nbsp; 1250 mm</span></div>
+              <img class="workstation-launcher" src="/Technolog/assets/screenshots/technolog-pl.webp" width="1366" height="768" alt="" decoding="sync">
+            </div>
+            <div class="workstation-monitor workstation-right" id="workstation-plan-demo" aria-hidden="true">
+              <img class="workstation-plan" src="/Technolog/assets/profilecut-plan-rozkroju-1386.webp" width="1386" height="863" alt="" decoding="sync">
+            </div>
+          </div>
+          <figcaption>
+            <span>TECHNOLOG na stanowisku technologa. Na drugim monitorze przewija się mapa rozkroju w ProfileCUT.</span>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Odtwórz podgląd</span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Wstrzymaj podgląd</span>
+            </button>
+          </figcaption>
         </figure>
       </div>
     </section>
-    <section class="resources" id="przyklady" aria-labelledby="przyklady-tytul">
+    <section class="shell section module-showcase" id="moduly" aria-labelledby="moduly-tytul">
+      <h2 id="moduly-tytul">Pięć modułów do przygotowania produkcji</h2>
+      <ul class="module-grid">
+        <li><a class="module-card" href="/Technolog/konwersja-nc1-do-dxf/">
+          <span class="module-preview"><img src="/Technolog/assets/nc-steel-detale-nc1-768.webp" width="1386" height="863" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">NC Steel</span>
+            <strong>Konwersja plików NC1 do DXF</strong>
+            <span>Przygotuj pliki DXF na podstawie danych detalu.</span>
+          </span>
+        </a></li>
+        <li><a class="module-card" href="/Technolog/rozkroj-profili-stalowych/">
+          <span class="module-preview"><img src="/Technolog/assets/profilecut-plan-rozkroju-768.webp" width="1386" height="863" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">ProfileCUT</span>
+            <strong>Optymalizacja rozkroju profili</strong>
+            <span>Wczytaj listę detali, policz zużycie materiału i wykorzystaj odcinki z magazynu.</span>
+          </span>
+        </a></li>
+        <li><a class="module-card" href="/Technolog/rozwiniecia-blach/">
+          <span class="module-preview"><img src="/Technolog/assets/bendcalc-giecie-768.webp" width="1212" height="842" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">BendCALC</span>
+            <strong>Rozwinięcia blach giętych i walcowanych</strong>
+            <span>Oblicz rozwinięcie, sprawdź osie gięcia i wyeksportuj DXF lub CSV.</span>
+          </span>
+        </a></li>
+        <li><a class="module-card" href="/Technolog/druk-wsadowy-pdf-dwg-excel/">
+          <span class="module-preview"><img src="/Technolog/assets/printhub-podglad-wydruku-768.webp" width="1286" height="853" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">PrintHUB</span>
+            <strong>Wydruk wsadowy PDF, DWG i Excel</strong>
+            <span>Ustaw osobne kolejki dla drukarki i plotera oraz przejrzyj arkusze przed drukiem.</span>
+          </span>
+        </a></li>
+        <li><a class="module-card" href="/Technolog/tablice-profili-stalowych/">
+          <span class="module-preview"><img src="/Technolog/assets/steel-converter-ipe100.jpg" width="1392" height="852" alt="" loading="lazy" decoding="async"></span>
+          <span class="module-copy">
+            <span class="module-name">Steel Converter</span>
+            <strong>Tablice profili stalowych i przelicznik cen</strong>
+            <span>Sprawdź wymiary i masę liniową przekroju. Przelicz cenę za metr na cenę za kilogram.</span>
+          </span>
+        </a></li>
+      </ul>
+    </section>
+    <section class="resources homepage-resources" id="przyklady" aria-labelledby="przyklady-tytul">
       <div class="shell section">
         <h2 id="przyklady-tytul">Pliki demonstracyjne i kalkulatory</h2>
         <ul class="module-grid">
@@ -147,36 +209,6 @@
           <a href="/Technolog/przygotowanie-produkcji-stalowej/">Przygotowanie produkcji stalowej od rysunku do wydruku</a>
         </p>
       </div>
-    </section>
-    <section class="shell section" id="moduly" aria-labelledby="moduly-tytul">
-      <h2 id="moduly-tytul">Pięć modułów do przygotowania produkcji</h2>
-      <ul class="module-grid">
-        <li><a class="module-card" href="/Technolog/konwersja-nc1-do-dxf/">
-          <span class="module-name">NC Steel</span>
-          <strong>Konwersja plików NC1 do DXF</strong>
-          <span>Przygotuj pliki DXF na podstawie danych detalu.</span>
-        </a></li>
-        <li><a class="module-card" href="/Technolog/rozkroj-profili-stalowych/">
-          <span class="module-name">ProfileCUT</span>
-          <strong>Optymalizacja rozkroju profili</strong>
-          <span>Wczytaj listę detali, policz zużycie materiału i wykorzystaj odcinki z magazynu.</span>
-        </a></li>
-        <li><a class="module-card" href="/Technolog/rozwiniecia-blach/">
-          <span class="module-name">BendCALC</span>
-          <strong>Rozwinięcia blach giętych i walcowanych</strong>
-          <span>Oblicz rozwinięcie, sprawdź osie gięcia i wyeksportuj DXF lub CSV.</span>
-        </a></li>
-        <li><a class="module-card" href="/Technolog/druk-wsadowy-pdf-dwg-excel/">
-          <span class="module-name">PrintHUB</span>
-          <strong>Wydruk wsadowy PDF, DWG i Excel</strong>
-          <span>Ustaw osobne kolejki dla drukarki i plotera oraz przejrzyj arkusze przed drukiem.</span>
-        </a></li>
-        <li><a class="module-card" href="/Technolog/tablice-profili-stalowych/">
-          <span class="module-name">Steel Converter</span>
-          <strong>Tablice profili stalowych i przelicznik cen</strong>
-          <span>Sprawdź wymiary i masę liniową przekroju. Przelicz cenę za metr na cenę za kilogram.</span>
-        </a></li>
-      </ul>
     </section>
     <section class="availability" id="dostepnosc" aria-labelledby="dostepnosc-tytul">
       <div class="shell section">
