@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tekla-DSTV-Dateien von NC1 nach DXF konvertieren | NC Steel</title>
+  <meta name="description" content="Exportieren Sie Blechdaten aus Tekla Structures im DSTV-Format, wandeln Sie NC1 in DXF um und prüfen Sie Kontur und Bohrungen im CAD.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Tekla-DSTV-Dateien von NC1 nach DXF konvertieren">
+  <meta property="og:description" content="Exportieren Sie Blechdaten aus Tekla Structures im DSTV-Format, wandeln Sie NC1 in DXF um und prüfen Sie Kontur und Bohrungen im CAD.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-de.webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="687">
+  <meta property="og:image:alt" content="NC Steel mit drei NC1-Teilen und einem 240 × 140 mm großen Blech mit vier Bohrungen">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/price-window.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/#article",
+        "headline": "Tekla-DSTV-Dateien von NC1 nach DXF konvertieren",
+        "description": "Exportieren Sie Blechdaten aus Tekla Structures im DSTV-Format, wandeln Sie NC1 in DXF um und prüfen Sie Kontur und Bohrungen im CAD.",
+        "mainEntityOfPage": "https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/",
+        "image": [
+          "https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-de.webp"
+        ],
+        "inLanguage": "de",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "author": {
+          "@type": "Organization",
+          "name": "MVPStudio1983",
+          "url": "https://mvpstudio1983.github.io/Technolog/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TECHNOLOG",
+            "item": "https://mvpstudio1983.github.io/Technolog/de/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "NC Steel",
+            "item": "https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Tekla-DSTV-Dateien von NC1 nach DXF konvertieren",
+            "item": "https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/de/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="/Technolog/de/#modules">Module</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-nc-guide">Microsoft Store</a>
+        <details class="language-switch" aria-label="Sprache wählen">
+          <summary>Deutsch</summary>
+          <ul>
+            <li><a href="/Technolog/tekla-nc1-do-dxf/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="/Technolog/en/tekla-nc1-to-dxf/" hreflang="en" lang="en">English</a></li>
+            <li><span lang="de" aria-current="page">Deutsch</span></li>
+            <li><a href="/Technolog/fr/tekla-nc1-vers-dxf/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/Technolog/es/tekla-nc1-a-dxf/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/Technolog/bg/tekla-nc1-kam-dxf/" hreflang="bg" lang="bg">Български</a></li>
+            <li><a href="/Technolog/ru/tekla-nc1-v-dxf/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="/Technolog/tr/tekla-nc1-dxf-aktarimi/" hreflang="tr" lang="tr">Türkçe</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <aside class="price-window" aria-label="TECHNOLOG-Lizenzpreise" data-store-market="DE" data-store-locale="de-DE" data-store-price-unavailable="Preis in der App prüfen" data-price-until="2027-03-01T00:00:00+01:00">
+    <div class="shell price-window-inner">
+      <p class="price-window-deadline" data-price-heading hidden>TECHNOLOG-Lizenzpreise</p>
+      <p class="price-window-deadline" data-price-deadline>Aktuelle Preise für Neukäufe bis einschließlich <time datetime="2027-02-28">28. Februar 2027</time></p>
+      <dl class="price-window-plans">
+        <div data-store-plan="annual" data-store-price-note="pro Jahr · Deutschland"><dt>Jahresabonnement</dt><dd><strong class="price-window-amount" data-store-amount>199 PLN</strong> <span data-store-note>pro Jahr · Polen</span></dd></div>
+        <div data-store-plan="lifetime" data-store-price-note="einmalig · Deutschland"><dt>Dauerlizenz</dt><dd><strong class="price-window-amount" data-store-amount>156,99 €</strong> <span data-store-note>einmalig · Deutschland</span></dd></div>
+      </dl>
+      <div class="price-window-action">
+        <a class="button" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-nc-guide">Im Microsoft Store ansehen</a>
+        <p>Die Preise für Ihren Markt finden Sie in der App unter „Tarife und Lizenz“.</p>
+      </div>
+    </div>
+  </aside>
+  <main class="shell guide section" id="content">
+    <article id="article">
+      <header class="guide-heading">
+        <nav aria-label="Brotkrumennavigation">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/de/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/de/nc1-in-dxf/">NC Steel</a></li>
+            <li aria-current="page">Tekla-DSTV-Dateien von NC1 nach DXF konvertieren</li>
+          </ol>
+        </nav>
+        <h1>Tekla-DSTV-Dateien von NC1 nach DXF konvertieren</h1>
+        <p class="lead">Exportieren Sie Blechdaten aus Tekla Structures im DSTV-Format, wandeln Sie NC1 in DXF um und prüfen Sie Kontur und Bohrungen im CAD.</p>
+        <div class="actions"><a class="button" href="/Technolog/assets/nc-steel-demo.zip" download>NC1-Übungsdateien herunterladen (ZIP)</a></div>
+      </header>
+      <div class="prose">
+        <section aria-labelledby="steps-title">
+          <h2 id="steps-title">Von Tekla Structures zur geprüften DXF-Datei</h2>
+          <ol>
+            <li>Öffnen Sie in Tekla Structures den NC-Dateiexport. Wählen Sie die DSTV-Einstellungen für Bleche und die zu exportierenden Teile. Fehlt ein Teil, prüfen Sie die Exportgrenzen und das Protokoll.</li>
+            <li>Öffnen Sie die NC1-Datei in NC Steel. Vergleichen Sie Außenkontur, Innenausschnitte und Bohrungen in der Vorschau mit der Teilezeichnung. Exportieren Sie das ausgewählte Teil als eigene DXF-Datei.</li>
+            <li>Öffnen Sie die DXF-Datei im CAD. Prüfen Sie Millimeter als Einheit, messen Sie zwei Kanten und vergleichen Sie Position und Durchmesser der Bohrungen mit der Zeichnung. Lesen Sie Meldungen für zur Prüfung markierte Teile.</li>
+          </ol>
+        </section>
+        <section aria-labelledby="check-title">
+          <h2 id="check-title">Übung mit dem Beispielteil BL-101</h2>
+          <p>Im ZIP-Archiv liegt BL-101.nc1. Prüfen Sie nach der Konvertierung die rechteckige Kontur von 240 × 140 mm und die vier Bohrungen. Verwenden Sie beim Ändern der Exporteinstellungen dieselbe Quelldatei zum Vergleich.</p>
+          <p><a href="https://help.trimble.com/doc/tekla-structures/2025/int_create_nc_files">Dokumentation zum NC-Export in Tekla Structures</a></p>
+        </section>
+      </div>
+      <figure class="app-figure">
+        <a href="/Technolog/assets/screenshots/nc-steel-de.webp">
+          <img src="/Technolog/assets/screenshots/nc-steel-de.webp" width="1440" height="687" alt="NC Steel mit drei NC1-Teilen und einem 240 × 140 mm großen Blech mit vier Bohrungen" fetchpriority="high">
+        </a>
+        <figcaption>NC1-Blechvorschau in NC Steel</figcaption>
+      </figure>
+    </article>
+    <aside class="guide-cta">
+      <h2><a href="/Technolog/de/nc1-in-dxf/">NC- und NC1-Dateien in DXF konvertieren</a></h2>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-nc-guide">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Herunterladen im</small>Microsoft Store</span>
+          </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav>
+        <a href="/Technolog/polityka-prywatnosci.html" hreflang="pl">Datenschutzerklärung (Polnisch)</a>
+        <a href="/Technolog/regulamin.html" hreflang="pl">Verkaufs- und Lizenzbedingungen (Polnisch)</a>
+        <a href="/Technolog/regulamin.html#pomoc" hreflang="pl">Support (Polnisch)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

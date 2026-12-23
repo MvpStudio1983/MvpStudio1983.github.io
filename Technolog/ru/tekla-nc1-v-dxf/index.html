@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Как преобразовать файл Tekla DSTV NC1 в DXF | NC Steel</title>
+  <meta name="description" content="Экспортируйте листовую деталь из Tekla Structures в DSTV, преобразуйте NC1 в DXF и проверьте контур и отверстия в САПР.">
+  <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="TECHNOLOG">
+  <meta property="og:title" content="Как преобразовать файл Tekla DSTV NC1 в DXF">
+  <meta property="og:description" content="Экспортируйте листовую деталь из Tekla Structures в DSTV, преобразуйте NC1 в DXF и проверьте контур и отверстия в САПР.">
+  <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/">
+  <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-ru.webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="687">
+  <meta property="og:image:alt" content="В NC Steel открыты три детали NC1 и лист 240 × 140 мм с четырьмя отверстиями">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
+  <link rel="stylesheet" href="/Technolog/styles.css?v=11">
+  <script src="/Technolog/assets/price-window.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/#article",
+        "headline": "Как преобразовать файл Tekla DSTV NC1 в DXF",
+        "description": "Экспортируйте листовую деталь из Tekla Structures в DSTV, преобразуйте NC1 в DXF и проверьте контур и отверстия в САПР.",
+        "mainEntityOfPage": "https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/",
+        "image": [
+          "https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-ru.webp"
+        ],
+        "inLanguage": "ru",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "author": {
+          "@type": "Organization",
+          "name": "MVPStudio1983",
+          "url": "https://mvpstudio1983.github.io/Technolog/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "TECHNOLOG",
+            "item": "https://mvpstudio1983.github.io/Technolog/ru/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "NC Steel",
+            "item": "https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Как преобразовать файл Tekla DSTV NC1 в DXF",
+            "item": "https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/Technolog/ru/"><img src="/Technolog/assets/technolog.png" width="36" height="36" alt="">TECHNOLOG</a>
+      <nav aria-label="Основная навигация">
+        <a href="/Technolog/ru/#modules">Модули</a>
+        <a href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-nc-guide">Microsoft Store</a>
+        <details class="language-switch" aria-label="Выбрать язык">
+          <summary>Русский</summary>
+          <ul>
+            <li><a href="/Technolog/tekla-nc1-do-dxf/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="/Technolog/en/tekla-nc1-to-dxf/" hreflang="en" lang="en">English</a></li>
+            <li><a href="/Technolog/de/tekla-nc1-als-dxf/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="/Technolog/fr/tekla-nc1-vers-dxf/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/Technolog/es/tekla-nc1-a-dxf/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/Technolog/bg/tekla-nc1-kam-dxf/" hreflang="bg" lang="bg">Български</a></li>
+            <li><span lang="ru" aria-current="page">Русский</span></li>
+            <li><a href="/Technolog/tr/tekla-nc1-dxf-aktarimi/" hreflang="tr" lang="tr">Türkçe</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <aside class="price-window" aria-label="Цены на лицензии TECHNOLOG" data-store-market="PL" data-store-locale="ru-RU" data-store-price-unavailable="Проверьте цену в приложении" data-price-until="2027-03-01T00:00:00+01:00">
+    <div class="shell price-window-inner">
+      <p class="price-window-deadline" data-price-heading hidden>Цены на лицензии TECHNOLOG</p>
+      <p class="price-window-deadline" data-price-deadline>Текущие цены для новых покупок до <time datetime="2027-02-28">28 февраля 2027 г. включительно</time></p>
+      <dl class="price-window-plans">
+        <div data-store-plan="annual" data-store-price-note="в год · Польша"><dt>Годовая подписка</dt><dd><strong class="price-window-amount" data-store-amount>199 PLN</strong> <span data-store-note>в год · Польша</span></dd></div>
+        <div data-store-plan="lifetime" data-store-price-note="единовременно · Польша"><dt>Бессрочная лицензия</dt><dd><strong class="price-window-amount" data-store-amount>599 PLN</strong> <span data-store-note>единовременно · Польша</span></dd></div>
+      </dl>
+      <div class="price-window-action">
+        <a class="button" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-nc-guide">Открыть в Microsoft Store</a>
+        <p>Проверьте цены для своего региона в разделе тарифов и лицензий в приложении.</p>
+      </div>
+    </div>
+  </aside>
+  <main class="shell guide section" id="content">
+    <article id="article">
+      <header class="guide-heading">
+        <nav aria-label="Навигационная цепочка">
+          <ol class="breadcrumb">
+            <li><a href="/Technolog/ru/">TECHNOLOG</a></li>
+            <li><a href="/Technolog/ru/konvertaciya-nc1-v-dxf/">NC Steel</a></li>
+            <li aria-current="page">Как преобразовать файл Tekla DSTV NC1 в DXF</li>
+          </ol>
+        </nav>
+        <h1>Как преобразовать файл Tekla DSTV NC1 в DXF</h1>
+        <p class="lead">Экспортируйте листовую деталь из Tekla Structures в DSTV, преобразуйте NC1 в DXF и проверьте контур и отверстия в САПР.</p>
+        <div class="actions"><a class="button" href="/Technolog/assets/nc-steel-demo.zip" download>Скачать файлы NC1 для упражнения (ZIP)</a></div>
+      </header>
+      <div class="prose">
+        <section aria-labelledby="steps-title">
+          <h2 id="steps-title">От Tekla Structures до проверенного DXF</h2>
+          <ol>
+            <li>Откройте экспорт файлов NC в Tekla Structures. Выберите настройки DSTV для листовых деталей и отметьте нужные позиции. Если детали нет в выгрузке, проверьте ограничения и журнал экспорта.</li>
+            <li>Откройте NC1 в NC Steel. Сравните наружный контур, внутренние вырезы и отверстия на предпросмотре с чертежом детали. Экспортируйте выбранную деталь в отдельный DXF.</li>
+            <li>Откройте DXF в САПР. Убедитесь, что единицы измерения заданы в миллиметрах, измерьте две стороны и сверьте расположение и диаметры отверстий. Проверьте сообщения для отмеченных деталей.</li>
+          </ol>
+        </section>
+        <section aria-labelledby="check-title">
+          <h2 id="check-title">Упражнение на детали BL-101</h2>
+          <p>В архиве есть BL-101.nc1. После преобразования проверьте прямоугольный контур 240 × 140 мм и четыре отверстия. Используйте тот же исходный файл после изменения настроек, чтобы сравнить результаты.</p>
+          <p><a href="https://help.trimble.com/doc/tekla-structures/2025/int_create_nc_files">Документация Tekla Structures по экспорту NC</a></p>
+        </section>
+      </div>
+      <figure class="app-figure">
+        <a href="/Technolog/assets/screenshots/nc-steel-ru.webp">
+          <img src="/Technolog/assets/screenshots/nc-steel-ru.webp" width="1440" height="687" alt="В NC Steel открыты три детали NC1 и лист 240 × 140 мм с четырьмя отверстиями" fetchpriority="high">
+        </a>
+        <figcaption>Предпросмотр листовой детали NC1 в NC Steel</figcaption>
+      </figure>
+    </article>
+    <aside class="guide-cta">
+      <h2><a href="/Technolog/ru/konvertaciya-nc1-v-dxf/">Конвертация NC и NC1 в DXF</a></h2>
+      <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=ru-RU&amp;cid=technolog-web-ru-nc-guide">
+            <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
+            <span><small>Скачать из</small>Microsoft Store</span>
+          </a>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>TECHNOLOG · MVPStudio1983</span>
+      <nav>
+        <a href="/Technolog/polityka-prywatnosci.html" hreflang="pl">Политика конфиденциальности (на польском)</a>
+        <a href="/Technolog/regulamin.html" hreflang="pl">Условия продажи и лицензии (на польском)</a>
+        <a href="/Technolog/regulamin.html#pomoc" hreflang="pl">Поддержка (на польском)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
