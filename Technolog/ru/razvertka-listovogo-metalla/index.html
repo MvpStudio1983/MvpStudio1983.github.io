@@ -6,6 +6,15 @@
   <title>Расчёт развёртки листового металла | BendCALC</title>
   <meta name="description" content="BendCALC рассчитывает развёртки гнутых деталей, цилиндров и усечённых конусов. Проверьте форму заготовки и оси гиба, затем экспортируйте результат в DXF или CSV.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
+  <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/">
+  <link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="TECHNOLOG">
@@ -136,6 +145,14 @@
           <h2>Проверка развёртки листовой детали с двумя гибами</h2>
           <p>В примере два гиба по 90°, толщина листа 2 мм, внутренний радиус 2 мм и K = 0,4. Размер развёртки составляет 192,796 × 250 мм. Отдельный DXF показывает развёртку усечённого конуса.</p>
           <p>Задайте длины полок по тому же правилу, по которому проставлены размеры на чертеже. Перед экспортом DXF сопоставьте обе линии гиба на развёртке с видом согнутой детали.</p>
+          <h3>Как рассчитать припуск и вычет на гибку?</h3>
+          <p>В BendCALC задайте размеры полок до теоретических точек пересечения наружных граней. Введите 50, 100 и 50 мм и оставьте оба поля BD пустыми.</p>
+          <ol>
+            <li>Длина дуги нейтрального слоя (BA) = π/2 × (2 + 0,4 × 2) ≈ 4,398 мм</li>
+            <li>Вычет на гибку (BD) ≈ 2 × (2 + 2) − 4,398 = 3,602 мм</li>
+            <li>Длина развёртки ≈ 50 + 100 + 50 − 2 × 3,602 = 192,796 мм</li>
+          </ol>
+          <p>Оси гибов находятся на расстоянии 48,199 и 144,597 мм от одного края. Проверьте коэффициент K пробным гибом на своём материале с выбранной оснасткой. <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">Формула расчёта гиба в документации Autodesk</a>.</p>
           <ul>
             <li><a href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Скачать пример развёртки конуса (DXF)</a></li>
           </ul>

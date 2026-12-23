@@ -6,6 +6,15 @@
   <title>Calculer le développé d’une tôle pliée | BendCALC</title>
   <meta name="description" content="BendCALC calcule les développés de pièces pliées, de cylindres roulés et de troncs de cône. Visualisez le flan et les axes de pliage, puis exportez le résultat en DXF ou CSV.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
+  <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/">
+  <link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="TECHNOLOG">
@@ -136,6 +145,14 @@
           <h2>Vérifier le développé d’une pièce à deux plis</h2>
           <p>Dans l’exemple à deux plis de 90°, une tôle de 2 mm, un rayon intérieur de 2 mm et K = 0,4 donnent un flan de 192,796 × 250 mm. Le DXF à télécharger représente séparément un développé de tronc de cône.</p>
           <p>Pour saisir les longueurs des ailes, reprenez la convention de cotation du plan. Comparez les positions des deux lignes de pliage sur le développé et dans l’aperçu de la pièce pliée avant d’exporter le DXF.</p>
+          <h3>Comment calculer la longueur du pli et la déduction de pliage ?</h3>
+          <p>Dans BendCALC, cotez les trois ailes jusqu’aux intersections théoriques des faces extérieures. Saisissez 50, 100 et 50 mm et laissez les deux champs BD vides.</p>
+          <ol>
+            <li>Longueur du pli sur la fibre neutre (BA) = π/2 × (2 + 0,4 × 2) ≈ 4,398 mm</li>
+            <li>Déduction de pliage (BD) ≈ 2 × (2 + 2) − 4,398 = 3,602 mm</li>
+            <li>Longueur développée ≈ 50 + 100 + 50 − 2 × 3,602 = 192,796 mm</li>
+          </ol>
+          <p>Les axes de pliage sont à 48,199 et 144,597 mm du même bord. Vérifiez le facteur K par un essai de pliage avec votre matière et votre outillage. <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">Formule de calcul du pli chez Autodesk</a>.</p>
           <ul>
             <li><a href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Télécharger un développé de tronc de cône (DXF)</a></li>
           </ul>

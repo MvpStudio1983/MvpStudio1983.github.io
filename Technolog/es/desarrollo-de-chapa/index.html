@@ -6,6 +6,15 @@
   <title>Calcular el desarrollo de chapa | BendCALC</title>
   <meta name="description" content="Calcula el desarrollo de piezas plegadas, cilindros y troncos de cono. BendCALC muestra la chapa en plano y la posición de las líneas de plegado y exporta a DXF o CSV.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
+  <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/">
+  <link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="TECHNOLOG">
@@ -136,6 +145,14 @@
           <h2>Comprobar el desarrollo de una chapa con dos pliegues</h2>
           <p>El ejemplo con dos pliegues de 90°, chapa de 2 mm, radio interior de 2 mm y K = 0,4 produce un desarrollo de 192,796 × 250 mm. El DXF descargable muestra por separado un desarrollo de tronco de cono.</p>
           <p>Introduce las longitudes de las alas con el mismo criterio de acotación del plano. Antes de exportar el DXF, compara la posición de ambas líneas de plegado en el desarrollo con la vista de la pieza plegada.</p>
+          <h3>¿Cómo se calculan la tolerancia y la deducción de plegado?</h3>
+          <p>En BendCALC, mide los tramos hasta las intersecciones teóricas de las caras exteriores. Introduce 50, 100 y 50 mm y deja vacíos los dos campos BD.</p>
+          <ol>
+            <li>Longitud del arco neutro (BA) = π/2 × (2 + 0,4 × 2) ≈ 4,398 mm</li>
+            <li>Deducción de plegado (BD) ≈ 2 × (2 + 2) − 4,398 = 3,602 mm</li>
+            <li>Longitud desarrollada ≈ 50 + 100 + 50 − 2 × 3,602 = 192,796 mm</li>
+          </ol>
+          <p>Los ejes de plegado quedan a 48,199 y 144,597 mm del mismo borde. Comprueba el factor K mediante un pliegue de prueba con tu material y tus herramientas. <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">Fórmula de plegado de Autodesk</a>.</p>
           <ul>
             <li><a href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Descargar el ejemplo de tronco de cono (DXF)</a></li>
           </ul>

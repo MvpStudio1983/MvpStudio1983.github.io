@@ -6,6 +6,15 @@
   <title>Sheet metal flat patterns and bend calculations | BendCALC</title>
   <meta name="description" content="Calculate flat patterns for bent sheet metal, rolled cylinders and truncated cones. BendCALC shows the blank shape and bend-line positions and exports results to DXF or CSV.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
+  <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/">
+  <link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="TECHNOLOG">
@@ -136,6 +145,14 @@
           <h2>Check the flat pattern for a two-bend part</h2>
           <p>Two 90° bends with 2 mm sheet, a 2 mm inside radius and K = 0.4 give a 192.796 × 250 mm blank for the example shown. The separate cone DXF illustrates the flat pattern for diameters of 400 and 240 mm and a height of 300 mm.</p>
           <p>Use the same dimension convention as the drawing when entering the flange lengths. Compare the positions of both bend lines on the flat blank with the bent preview before exporting the DXF.</p>
+          <h3>How do you calculate bend allowance and bend deduction?</h3>
+          <p>In BendCALC, measure the three legs to the virtual outside corners. Enter 50, 100 and 50 mm and leave both BD fields empty.</p>
+          <ol>
+            <li>Bend allowance (BA) = π/2 × (2 + 0.4 × 2) ≈ 4.398 mm</li>
+            <li>Bend deduction (BD) ≈ 2 × (2 + 2) − 4.398 = 3.602 mm</li>
+            <li>Flat length ≈ 50 + 100 + 50 − 2 × 3.602 = 192.796 mm</li>
+          </ol>
+          <p>Bend lines are 48.199 and 144.597 mm from the same end. Check the K-factor with a test bend for your material and tooling. <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">Autodesk bend allowance formula</a>.</p>
           <ul>
             <li><a href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Download the truncated cone example (DXF)</a></li>
           </ul>

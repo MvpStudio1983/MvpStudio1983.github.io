@@ -6,6 +6,15 @@
   <title>Sac açılımı ve büküm hesabı | BendCALC</title>
   <meta name="description" content="BendCALC ile bükülen sac parçaları, silindirler ve kesik koniler için düz açılım hazırlayın. Açılımı ve büküm eksenlerini inceleyin, sonucu DXF veya CSV olarak kaydedin.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
+  <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/">
+  <link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="TECHNOLOG">
@@ -136,6 +145,14 @@
           <h2>İki bükümlü sac parçanın açılımını kontrol etme</h2>
           <p>İki adet 90° büküm, 2 mm sac, 2 mm iç yarıçap ve K = 0,4 olan örnekte düz parça 192,796 × 250 mm’dir. Ayrı DXF dosyası bir kesik koninin açılımını gösterir.</p>
           <p>Kenar uzunluklarını çizimdeki ölçülendirme yöntemine göre girin. DXF dışa aktarımından önce iki büküm çizgisinin konumunu düz açılım ve bükülmüş parça önizlemesinde karşılaştırın.</p>
+          <h3>Büküm payı ve büküm düşümü nasıl hesaplanır?</h3>
+          <p>BendCALC içinde dış yüzeylerin teorik kesişimlerine kadar ölçülen kenar uzunluklarını 50, 100 ve 50 mm olarak girin. Her iki BD alanını da boş bırakın.</p>
+          <ol>
+            <li>Büküm payı (BA) = π/2 × (2 + 0,4 × 2) ≈ 4,398 mm</li>
+            <li>Büküm düşümü (BD) ≈ 2 × (2 + 2) − 4,398 = 3,602 mm</li>
+            <li>Açınım uzunluğu ≈ 50 + 100 + 50 − 2 × 3,602 = 192,796 mm</li>
+          </ol>
+          <p>Büküm eksenleri aynı kenardan 48,199 ve 144,597 mm uzaklıktadır. K faktörünü kullanacağınız malzeme ve takımla deneme bükümü yaparak kontrol edin. <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">Autodesk büküm payı formülü</a>.</p>
           <ul>
             <li><a href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Kesik koni açılımını indirin (DXF)</a></li>
           </ul>

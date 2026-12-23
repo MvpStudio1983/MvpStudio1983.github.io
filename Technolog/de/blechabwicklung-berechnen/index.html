@@ -6,6 +6,15 @@
   <title>Blechabwicklung berechnen | BendCALC</title>
   <meta name="description" content="Berechnen Sie Zuschnitte für gekantete Bleche, Zylinder und Kegelstümpfe. BendCALC zeigt Abwicklung und Biegelinien und exportiert das Ergebnis als DXF oder CSV.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/">
+  <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
+  <link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/">
+  <link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/">
+  <link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/">
+  <link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/">
+  <link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/">
+  <link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/">
+  <link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="TECHNOLOG">
@@ -136,6 +145,14 @@
           <h2>Blechabwicklung für zwei Biegungen prüfen</h2>
           <p>Das gezeigte Beispiel mit zwei 90°-Biegungen, 2 mm Blechdicke, 2 mm Innenradius und K = 0,4 ergibt 192,796 × 250 mm. Die separate DXF-Beispieldatei enthält die Abwicklung eines Kegelstumpfs.</p>
           <p>Verwenden Sie für die Schenkellängen dieselbe Art der Bemaßung wie in der Zeichnung. Vergleichen Sie vor dem DXF-Export beide Biegelinien im flachen Zuschnitt mit der Vorschau des gebogenen Teils.</p>
+          <h3>Wie berechnet man Biegezugabe und Biegeverkürzung?</h3>
+          <p>Messen Sie in BendCALC die Schenkellängen bis zu den theoretischen Außenecken. Geben Sie 50, 100 und 50 mm ein und lassen Sie beide BD-Felder leer.</p>
+          <ol>
+            <li>Biegezugabe (BA) = π/2 × (2 + 0,4 × 2) ≈ 4,398 mm</li>
+            <li>Biegeverkürzung (BD) ≈ 2 × (2 + 2) − 4,398 = 3,602 mm</li>
+            <li>Abwicklungslänge ≈ 50 + 100 + 50 − 2 × 3,602 = 192,796 mm</li>
+          </ol>
+          <p>Die Biegelinien liegen 48,199 und 144,597 mm vom selben Ende entfernt. Prüfen Sie den K-Faktor durch eine Probebiegung mit Ihrem Material und Werkzeug. <a href="https://help.autodesk.com/cloudhelp/2023/ENU/Inventor-Help/files/GUID-7B2525E4-8191-46F2-8CC3-FF422114EAE5.htm">Formel für die Biegezugabe bei Autodesk</a>.</p>
           <ul>
             <li><a href="/Technolog/assets/rozwiniecie-stozka-400-240-300.dxf" download>Kegelstumpf als DXF herunterladen</a></li>
           </ul>

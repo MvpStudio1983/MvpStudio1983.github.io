@@ -41,6 +41,11 @@ function renderStock(card, length, result) {
   card.querySelector("h3").textContent = `${barLabel} ${stockNumber.format(length / 100)} mm`;
   card.querySelector("[data-stock-unavailable]").hidden = Boolean(result);
   card.querySelector("dl").hidden = !result;
+  const weight = card.querySelector("[data-stock-weight]");
+  if (weight) {
+    weight.hidden = !result;
+    if (result) weight.hash = "m=" + length / 100000 + "&n=" + result.bars;
+  }
   if (!result) return;
 
   for (const [field, value] of Object.entries(result)) {

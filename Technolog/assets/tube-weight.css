@@ -1,0 +1,69 @@
+.tube-tool {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: start;
+}
+.tube-tool .calculator-fields { grid-template-columns: repeat(2, minmax(0,1fr)); align-items: end; }
+.tube-tool label:first-child { grid-column: 1 / -1; }
+.tube-tool label, .tube-chart th, .tube-panel { overflow-wrap: anywhere; }
+.tube-panel {
+  background: var(--dark);
+  color: #fff;
+  border-radius: .65rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  font-variant-numeric: tabular-nums;
+}
+.tube-preview {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 700;
+}
+.tube-preview svg {
+  background: linear-gradient(#ffffff0a 1px, transparent 1px), linear-gradient(90deg, #ffffff0a 1px, transparent 1px);
+  background-size: 10px 10px;
+  flex: 0 0 32%;
+  min-width: 0;
+  max-width: 9rem;
+  height: auto;
+  border: 1px solid #ffffff25;
+  border-radius: .4rem;
+}
+.tube-panel dl { margin: .85rem 0; }
+.tube-panel dl > div {
+  padding: .5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem .5rem;
+  border-top: 1px solid #ffffff30;
+}
+.tube-panel dd { font-weight: 700; margin: 0 0 0 auto; }
+.tube-panel dl > div:last-child { color: var(--mint); font-weight: 700; font-size: 1.25rem; }
+.tube-panel small { color: #c5dfe2; }
+.tube-chart { max-width: 100%; }
+.tube-chart button {
+  border: 0;
+  background: none;
+  padding: .25rem 0;
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.tube-chart button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.tube-chart tr:hover td { background: #f0fbf9; }
+.tube-chart tr > th:first-child { width: 38%; }
+.tube-math { padding: .75rem 1rem; border-left: .25rem solid var(--teal); background: #e7f2f2; font-weight: 650; }
+@media (max-width: 51rem) {
+  .tube-tool { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 32rem) {
+  .tube-chart { font-size: clamp(.74rem,3.55vw,.9rem); }
+  .tube-chart :is(th,td) { padding: .5rem .18rem; }
+  .tube-tool .calculator-fields { grid-template-columns: minmax(0,1fr); }
+}

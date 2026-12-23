@@ -83,3 +83,11 @@ https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/
 https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/
 https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/
 https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/
+https://mvpstudio1983.github.io/Technolog/kalkulator-masy-profili-zamknietych/
+https://mvpstudio1983.github.io/Technolog/en/steel-tube-weight-calculator/
+https://mvpstudio1983.github.io/Technolog/de/stahlrohr-gewicht-berechnen/
+https://mvpstudio1983.github.io/Technolog/fr/calcul-poids-tube-acier/
+https://mvpstudio1983.github.io/Technolog/es/calculadora-peso-tubos-acero/
+https://mvpstudio1983.github.io/Technolog/bg/kalkulator-teglo-na-trabi/
+https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-vesa-truby/
+https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/

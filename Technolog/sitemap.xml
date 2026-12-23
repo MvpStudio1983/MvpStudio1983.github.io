@@ -1,17 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-pl.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju-1386.webp</image:loc></image:image>
@@ -24,15 +15,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-nc1.jpg</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-dwg-skala.jpg</image:loc></image:image>
   </url>
@@ -43,16 +25,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-wydruk-planu-rozkroju.png</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-lista-detali.jpg</image:loc></image:image>
@@ -74,135 +47,45 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bendcalc-giecie.jpg</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bendcalc-stozek.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bendcalc-stozek.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/</loc>
     <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecie-stozka-scietego/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/kegelstumpf-abwicklung-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-tronc-de-cone/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-tronco-de-cono/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-presechen-konus/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-usechennogo-konusa/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/kesik-koni-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/truncated-cone-calculator/"/>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/printhub-podglad-wydruku.jpg</image:loc></image:image>
   </url>
   <url>
@@ -212,121 +95,40 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/steel-converter-ipe100.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-sztang/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stangenbedarfsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/calculateur-nombre-de-barres/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/calculadora-numero-de-barras/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/kalkulator-broy-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-kolichestva-shtang/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-boy-adedi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/stock-bar-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/przygotowanie-produkcji-stalowej/</loc>
@@ -337,15 +139,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-en.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-en.webp</image:loc></image:image>
@@ -357,15 +150,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-de.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-de.webp</image:loc></image:image>
@@ -377,15 +161,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-fr.webp</image:loc></image:image>
@@ -397,15 +172,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-es.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-es.webp</image:loc></image:image>
@@ -417,15 +183,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-bg.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-bg.webp</image:loc></image:image>
@@ -437,15 +194,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-ru.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-ru.webp</image:loc></image:image>
@@ -457,15 +205,6 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-tr.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-tr.webp</image:loc></image:image>
@@ -477,715 +216,288 @@
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/"/>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/printhub-podglad-wydruku.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/druk-pdf-dwg-w-skali-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/pdf-dwg-massstab-1-1-drucken/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/imprimir-pdf-dwg-escala-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/print-pdf-dwg-actual-size/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-nc1.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/</loc>
     <lastmod>2026-12-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tekla-nc1-do-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mvpstudio1983.github.io/Technolog/de/tekla-nc1-als-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mvpstudio1983.github.io/Technolog/fr/tekla-nc1-vers-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mvpstudio1983.github.io/Technolog/es/tekla-nc1-a-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="bg" href="https://mvpstudio1983.github.io/Technolog/bg/tekla-nc1-kam-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mvpstudio1983.github.io/Technolog/ru/tekla-nc1-v-dxf/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mvpstudio1983.github.io/Technolog/tr/tekla-nc1-dxf-aktarimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvpstudio1983.github.io/Technolog/en/tekla-nc1-to-dxf/"/>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-tr.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/kalkulator-masy-profili-zamknietych/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/en/steel-tube-weight-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/de/stahlrohr-gewicht-berechnen/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/fr/calcul-poids-tube-acier/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/es/calculadora-peso-tubos-acero/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/bg/kalkulator-teglo-na-trabi/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-vesa-truby/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
