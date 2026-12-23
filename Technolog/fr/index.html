@@ -28,8 +28,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=12">
-  <link rel="stylesheet" href="/Technolog/assets/home.css">
-  <script src="/Technolog/assets/home-motion.js" defer></script>
+  <link rel="stylesheet" href="/Technolog/assets/home.css?v=2">
+  <script type="module" src="/Technolog/assets/home-motion.js?v=2"></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -123,11 +123,23 @@
             </div>
           </div>
           <figcaption>
-            <span>TECHNOLOG sur un poste de travail. Le plan de débit ProfileCUT défile sur le second écran.</span>
-            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
-              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Lancer l’aperçu</span>
-              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Mettre l’aperçu en pause</span>
+            <div class="workstation-choices" hidden>
+              <button type="button" aria-controls="workstation-plan-demo" aria-pressed="true">ProfileCUT</button>
+              <button type="button" aria-controls="workstation-plan-demo" aria-pressed="false">PrintHUB</button>
+            </div>
+            <button type="button" class="workstation-zoom" aria-controls="workstation-plan-demo" aria-pressed="false" aria-label="Agrandir l’écran de droite" title="Agrandir l’écran de droite" hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="zoom-plus" d="M10 7v6"/>
+              </svg>
             </button>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span><span class="motion-label">Lancer l’aperçu</span></span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span><span class="motion-label">Mettre l’aperçu en pause</span></span>
+            </button>
+            <span class="workstation-caption">
+              <span class="is-current">Plan de débit des profilés sur le second écran.</span>
+              <span>Création d’un lot A3 et déplacement de deux PDF du lot A4 vers le lot A3.</span>
+            </span>
           </figcaption>
         </figure>
       </div>

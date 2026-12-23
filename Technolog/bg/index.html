@@ -28,8 +28,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=12">
-  <link rel="stylesheet" href="/Technolog/assets/home.css">
-  <script src="/Technolog/assets/home-motion.js" defer></script>
+  <link rel="stylesheet" href="/Technolog/assets/home.css?v=2">
+  <script type="module" src="/Technolog/assets/home-motion.js?v=2"></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -123,11 +123,23 @@
             </div>
           </div>
           <figcaption>
-            <span>TECHNOLOG на работното място. На втория монитор се превърта планът за разкрой в ProfileCUT.</span>
-            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
-              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Пуснете прегледа</span>
-              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Пауза на прегледа</span>
+            <div class="workstation-choices" hidden>
+              <button type="button" aria-controls="workstation-plan-demo" aria-pressed="true">ProfileCUT</button>
+              <button type="button" aria-controls="workstation-plan-demo" aria-pressed="false">PrintHUB</button>
+            </div>
+            <button type="button" class="workstation-zoom" aria-controls="workstation-plan-demo" aria-pressed="false" aria-label="Увеличаване на десния монитор" title="Увеличаване на десния монитор" hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="zoom-plus" d="M10 7v6"/>
+              </svg>
             </button>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span><span class="motion-label">Пуснете прегледа</span></span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span><span class="motion-label">Пауза на прегледа</span></span>
+            </button>
+            <span class="workstation-caption">
+              <span class="is-current">План за разкрой на профили на втория монитор.</span>
+              <span>Създаване на група A3 и преместване на два PDF файла от група A4 в нея.</span>
+            </span>
           </figcaption>
         </figure>
       </div>

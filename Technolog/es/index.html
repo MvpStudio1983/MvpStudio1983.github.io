@@ -28,8 +28,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=12">
-  <link rel="stylesheet" href="/Technolog/assets/home.css">
-  <script src="/Technolog/assets/home-motion.js" defer></script>
+  <link rel="stylesheet" href="/Technolog/assets/home.css?v=2">
+  <script type="module" src="/Technolog/assets/home-motion.js?v=2"></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
   {
@@ -123,11 +123,23 @@
             </div>
           </div>
           <figcaption>
-            <span>TECHNOLOG en el puesto de trabajo. El plan de corte de ProfileCUT se desplaza en el segundo monitor.</span>
-            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
-              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span>Reproducir la vista previa</span>
-              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span>Pausar la vista previa</span>
+            <div class="workstation-choices" hidden>
+              <button type="button" aria-controls="workstation-plan-demo" aria-pressed="true">ProfileCUT</button>
+              <button type="button" aria-controls="workstation-plan-demo" aria-pressed="false">PrintHUB</button>
+            </div>
+            <button type="button" class="workstation-zoom" aria-controls="workstation-plan-demo" aria-pressed="false" aria-label="Ampliar el monitor derecho" title="Ampliar el monitor derecho" hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="zoom-plus" d="M10 7v6"/>
+              </svg>
             </button>
+            <button type="button" class="workstation-motion" aria-controls="workstation-plan-demo" hidden>
+              <span data-motion-play><span class="motion-icon motion-icon-play" aria-hidden="true"></span><span class="motion-label">Reproducir la vista previa</span></span>
+              <span data-motion-pause hidden><span class="motion-icon motion-icon-pause" aria-hidden="true"></span><span class="motion-label">Pausar la vista previa</span></span>
+            </button>
+            <span class="workstation-caption">
+              <span class="is-current">Plan de corte de perfiles en el segundo monitor.</span>
+              <span>Creación de un lote A3 y traslado de dos PDF del lote A4 al nuevo lote.</span>
+            </span>
           </figcaption>
         </figure>
       </div>
