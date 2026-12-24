@@ -43,15 +43,16 @@ img { display: block; max-width: 100%; height: auto; }
   white-space: nowrap;
 }
 /* The summary inherits the page language. Each menu entry has its own lang. */
-.language-switch :lang(pl) { --flag: url("assets/flags/pl.svg"); }
-.language-switch :lang(en) { --flag: url("assets/flags/gb.svg"); }
-.language-switch :lang(de) { --flag: url("assets/flags/de.svg"); }
-.language-switch :lang(fr) { --flag: url("assets/flags/fr.svg"); }
-.language-switch :lang(es) { --flag: url("assets/flags/es.svg"); }
-.language-switch :lang(bg) { --flag: url("assets/flags/bg.svg"); }
-.language-switch :lang(ru) { --flag: url("assets/flags/ru.svg"); }
-.language-switch :lang(tr) { --flag: url("assets/flags/tr.svg"); }
-.language-switch :is(summary, a, span)::before {
+:is(.language-switch, .language-suggestion) :lang(pl) { --flag: url("assets/flags/pl.svg"); }
+:is(.language-switch, .language-suggestion) :lang(en) { --flag: url("assets/flags/gb.svg"); }
+:is(.language-switch, .language-suggestion) :lang(de) { --flag: url("assets/flags/de.svg"); }
+:is(.language-switch, .language-suggestion) :lang(fr) { --flag: url("assets/flags/fr.svg"); }
+:is(.language-switch, .language-suggestion) :lang(es) { --flag: url("assets/flags/es.svg"); }
+:is(.language-switch, .language-suggestion) :lang(bg) { --flag: url("assets/flags/bg.svg"); }
+:is(.language-switch, .language-suggestion) :lang(ru) { --flag: url("assets/flags/ru.svg"); }
+:is(.language-switch, .language-suggestion) :lang(tr) { --flag: url("assets/flags/tr.svg"); }
+.language-switch :is(summary, a, span)::before,
+.language-suggestion p::before {
   content: "";
   width: 1.25rem;
   aspect-ratio: 4 / 3;
@@ -128,6 +129,52 @@ img { display: block; max-width: 100%; height: auto; }
 .button:hover { background: #114742; }
 .button-outline { border-color: var(--teal); background: transparent; color: var(--teal); }
 .button-outline:hover { background: #d3ebe8; }
+.language-suggestion { background: #e2f4f1; color: var(--dark); border-bottom: 1px solid #acd9d3; }
+.language-suggestion-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .25rem 1.15rem;
+  padding-block: .55rem;
+  font-size: .92rem;
+  line-height: 1.35;
+  text-align: center;
+}
+.language-suggestion p { display: flex; align-items: center; gap: .7rem; margin: 0; font-weight: 600; }
+.language-suggestion p::before { width: 1.45rem; }
+.language-suggestion .button { min-height: 2.4rem; padding: .45rem .9rem; justify-content: center; gap: .75rem; }
+.language-suggestion .button::after {
+  content: "";
+  width: .48rem;
+  height: .48rem;
+  flex: none;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+.language-suggestion button {
+  border: 0;
+  padding: .35rem 0;
+  min-height: 2.4rem;
+  background: none;
+  color: var(--teal);
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.language-suggestion button:hover { color: var(--dark); }
+.language-suggestion button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+@media (max-width: 54rem) {
+  .language-suggestion p { flex-basis: 100%; justify-content: center; margin-bottom: .3rem; }
+  .language-suggestion :is(.button, button) { min-height: 2.75rem; }
+}
+@media (max-width: 30rem) {
+  .language-suggestion-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .6rem; font-size: .875rem; }
+  .language-suggestion p { grid-column: 1 / -1; }
+  .language-suggestion .button { padding-inline: .5rem; gap: .3rem; }
+}
 .hero .button { background: var(--mint); color: #102b30; }
 .hero .button:hover { background: #a8e9df; }
 .hero .button-outline { border-color: #9ab5bd; background: transparent; color: #f4fbfc; }
