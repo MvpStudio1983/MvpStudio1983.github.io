@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -145,9 +146,19 @@
           <h2>Извличане на отделен детайл от DWG в правилния мащаб</h2>
           <p>Позиция 101 в примерния DWG е начертана с размер 120 × 70 mm. След мащабиране по оразмеряването размерът е 240 × 140 mm. В примерния DXF има четири отвора и два маркера за огъване.</p>
           <p>След мащабиране по известен размер проверете втори размер в DXF файла. Сравнете разположението на отворите и проверете дали маркерите за огъване са запазени.</p>
-          <ul>
-            <li><a href="/Technolog/assets/nc-steel-demo.zip" download>Изтеглете примерни NC1 и DWG файлове (ZIP)</a></li>
-          </ul>
+        </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">Как да проверя размерите след конвертиране на NC1 в DXF?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Изтеглете трите NC1 файла и чертежите (ZIP)</a></p>
+          <p>Отворете трите NC1 файла от архива и експортирайте всеки детайл в DXF. Задайте милиметри в CAD и измерете контура и междуосовите разстояния в двете посоки. Всяка ламарина S355 има четири отвора Ø18 mm с центрове на 25 mm от съседните ръбове.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Изходен файл</th><th scope="col">Ламарина в mm</th><th scope="col">Междуосие в mm</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>Ако контурът съвпада, но разстоянията се различават, включете прилепване към центъра на окръжностите. Проверете дебелината в NC1 файла. Само от плоския контур тя не може да се определи.</p>
+          <p><a href="/Technolog/bg/tekla-nc1-kam-dxf/">Подготовка на DSTV файлове от Tekla за конвертиране</a></p>
         </section>
       </div>
     </article>

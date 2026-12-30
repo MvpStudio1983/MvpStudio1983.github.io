@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <style>
@@ -221,6 +222,12 @@
         <p>Wybierając sztangi 12 m, kupisz o 13,83 kg mniej stali. Użyteczne resztki z obu wariantów możesz zachować w magazynie ProfileCUT.</p>
         <p><a href="/Technolog/kalkulator-sztang/#kalkulator">Porównaj rozkrój dla własnych długości</a> · <a href="/Technolog/kalkulator-masy-profili-zamknietych/">Masa profili i rur z wymiarów</a></p>
       </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Czy można zostawić sztangę 6 m w magazynie?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Pobierz dwa projekty ProfileCUT (ZIP)</a></p>
+          <ol><li>Otwórz <code>Jedna-resztka-demo.json</code> z paczki. Dla detalu P-01 o długości 1250 mm wyłącz automatyczny dobór długości handlowych i wspólny magazyn odpadów. Pierwszy plan wykorzysta sztangę 6000 mm.</li><li>W oddzielnej bazie testowej SQLite dodaj jedną resztkę RHS 40×20×2, S355J2 o długości 1800 mm. Włącz wspólny magazyn oraz pierwszeństwo odpadów i oblicz plan ponownie.</li><li>Na mapie cięcia sprawdź źródło materiału. Przy rzazie 2 mm i naddatkach po 5 mm na obu końcach resztka wystarcza, a sztanga 6 m pozostaje cała. Gdy plan nadal wskazuje sztangę, porównaj oznaczenie profilu i gatunek stali w obu wpisach.</li></ol>
+          <p><a href="/Technolog/druk-wsadowy-pdf-dwg-excel/#example">Rozdziel rysunki i zestawienia między drukarki</a></p>
+        </section>
       </div>
     </article>
     <aside class="guide-cta">

@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>Bei der zweiten Variante kaufen Sie 13,83 kg weniger Stahl. Nutzbare Reststücke beider Varianten können Sie in ProfileCUT einlagern.</p>
           <p><a href="/Technolog/de/stangenbedarfsrechner/#kalkulator">Zuschnitt für eigene Längen vergleichen</a> · <a href="/Technolog/de/stahlrohr-gewicht-berechnen/">Rohrgewicht anhand der Maße</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Bleibt die 6-m-Stange mit einem einzigen Reststück unversehrt?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Zwei ProfileCUT-Projekte herunterladen (ZIP)</a></p>
+          <ol><li>Öffnen Sie <code>Jedna-resztka-demo.json</code> aus dem Archiv. Deaktivieren Sie für das 1250 mm lange Teil P-01 die automatische Wahl der Handelslängen und das gemeinsame Restelager. Der erste Plan verwendet die 6000-mm-Stange.</li><li>Legen Sie in einer separaten SQLite-Testdatenbank ein 1800 mm langes Reststück RHS 40×20×2, S355J2 an. Aktivieren Sie das gemeinsame Restelager und den Vorrang für Reststücke. Berechnen Sie den Zuschnitt erneut.</li><li>Prüfen Sie die Materialquelle im Schnittplan. Bei 2 mm Schnittbreite und 5 mm Besäumung je Ende reicht das Reststück aus. Wird weiterhin die 6-m-Stange gewählt, vergleichen Sie Profilbezeichnung und Stahlgüte beider Einträge.</li></ol>
+          <p><a href="/Technolog/de/stapeldruck-pdf-dwg-excel/#example">Zeichnungen und Stücklisten auf verschiedene Drucker verteilen</a></p>
         </section>
       </div>
     </article>

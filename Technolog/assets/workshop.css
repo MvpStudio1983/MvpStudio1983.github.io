@@ -1,0 +1,46 @@
+.workshop {
+  --paper: #eff8f7;
+  margin-block: 2rem;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  border-radius: .75rem;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+.workshop > :last-child { margin-bottom: 0; }
+.workshop a { text-underline-offset: .17em; }
+.workshop .sheet-row {
+  display: grid;
+  grid-template-columns: 1.35rem 1fr;
+  gap: .25rem .75rem;
+  margin: .65rem 0;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .8rem;
+  cursor: pointer;
+}
+.sheet-row strong { color: var(--teal); }
+.sheet-row span, .sheet-row code { grid-column: 2; min-width: 0; }
+.sheet-row code { display: block; font-size: .9rem; }
+.sheet-row input { width: 1.2rem; height: 1.2rem; margin: .2rem 0 0; accent-color: var(--teal); }
+.sheet-row:hover, .sheet-row:focus-within { outline: 2px solid var(--teal); }
+.sheet-row:has(:checked) { background: var(--paper); border-color: var(--teal); }
+.workshop .drawing-data {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(.85rem, 2.8vw, 1rem);
+}
+.drawing-data th, .drawing-data td { border-bottom: 1px solid var(--line); padding: .6rem .4rem; text-align: left; hyphens: auto; }
+.drawing-data thead, .workshop .dimensions, .workshop dl { background: var(--paper); }
+.workshop .dimensions, .workshop dl { border-radius: .5rem; padding: 1rem; font-variant-numeric: tabular-nums; }
+.workshop dt { font-weight: 650; color: var(--teal); }
+.workshop dd { margin: .1rem 0 0; }
+.workshop dd + dt { margin-top: .75rem; }
+.weight-help { max-width: 44rem; border-inline-start: .2rem solid var(--teal); padding-inline-start: .9rem; }
+@media print {
+  .workshop { background: white; border: 0; padding: 0; }
+  .workshop .sheet-row, .workshop .drawing-data { break-inside: avoid; }
+}

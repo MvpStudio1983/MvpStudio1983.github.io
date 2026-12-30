@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>The second option reduces the weight purchased by 13.83 kg. You can keep usable offcuts from either option in ProfileCUT inventory.</p>
           <p><a href="/Technolog/en/stock-bar-calculator/#kalkulator">Compare cuts for your own lengths</a> · <a href="/Technolog/en/steel-tube-weight-calculator/">Tube weight from dimensions</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Can a single offcut save a full 6 m bar?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Download two ProfileCUT projects (ZIP)</a></p>
+          <ol><li>Open <code>Jedna-resztka-demo.json</code> from the ZIP. For part P-01, 1250 mm long, disable automatic stock length selection and shared offcuts. The first plan uses the 6000 mm bar.</li><li>In a separate SQLite test database, add one 1800 mm offcut of RHS 40×20×2, S355J2. Enable shared stock, give offcuts priority and run the cutting plan again.</li><li>Check the material source on the cutting map. With a 2 mm kerf and 5 mm trim at each end, the offcut is long enough to leave the 6 m bar intact. If the bar is still selected, compare the section designation and steel grade in both entries.</li></ol>
+          <p><a href="/Technolog/en/batch-print-pdf-dwg-excel/#example">Route drawings and parts lists to different printers</a></p>
         </section>
       </div>
     </article>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stahlprofil-Tabellen und Gewichtsrechner | Steel Converter</title>
-  <meta name="description" content="IPE-Maße und Metergewicht nachschlagen, das Gewicht von Stahlprofilen berechnen und Preise pro Meter und Kilogramm vergleichen.">
+  <title>Stahlträger-Gewichtsrechner und IPE-Tabelle in kg/m</title>
+  <meta name="description" content="IPE-Abmessungen und Metergewicht nachschlagen. Aus kg/m, Länge und Stückzahl das Gesamtgewicht berechnen und Meterpreis mit Kilopreis vergleichen.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/">
   <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Stahlprofil-Tabellen und Gewichtsrechner | Steel Converter">
-  <meta property="og:description" content="IPE-Maße und Metergewicht nachschlagen, das Gewicht von Stahlprofilen berechnen und Preise pro Meter und Kilogramm vergleichen.">
+  <meta property="og:title" content="Stahlträger-Gewichtsrechner und IPE-Tabelle in kg/m">
+  <meta property="og:description" content="IPE-Abmessungen und Metergewicht nachschlagen. Aus kg/m, Länge und Stückzahl das Gesamtgewicht berechnen und Meterpreis mit Kilopreis vergleichen.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-de.webp">
   <meta property="og:image:width" content="1456">
@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
@@ -38,8 +39,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/",
-        "name": "Stahlprofil-Tabellen und Gewichtsrechner",
-        "description": "IPE-Maße und Metergewicht nachschlagen, das Gewicht von Stahlprofilen berechnen und Preise pro Meter und Kilogramm vergleichen.",
+        "name": "Gewicht von Stahlprofilen berechnen mit der IPE-Tabelle",
+        "description": "IPE-Abmessungen und Metergewicht nachschlagen. Aus kg/m, Länge und Stückzahl das Gesamtgewicht berechnen und Meterpreis mit Kilopreis vergleichen.",
         "inLanguage": "de",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -117,8 +118,8 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Stahlprofil-Tabellen und Gewichtsrechner</h1>
-        <p class="lead">IPE-Maße und Metergewicht nachschlagen, das Gewicht von Stahlprofilen berechnen und Preise pro Meter und Kilogramm vergleichen.</p>
+        <h1>Gewicht von Stahlprofilen berechnen mit der IPE-Tabelle</h1>
+        <p class="lead">IPE-Abmessungen und Metergewicht nachschlagen. Aus kg/m, Länge und Stückzahl das Gesamtgewicht berechnen und Meterpreis mit Kilopreis vergleichen.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=de-DE&amp;cid=technolog-web-de-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
@@ -200,6 +201,13 @@
         <section id="example">
           <h2>Beispiel ausprobieren</h2>
           <p>Für IPE 100 berechnet Steel Converter aus der Nenngeometrie 8,104 kg/m. Ein 6 m langer Abschnitt wiegt etwa 48,624 kg. Ein Meterpreis von 80 entspricht somit rund 9,87 je Kilogramm in derselben Währung.</p>
+        </section>
+        <section class="workshop" id="ipe-100-quote" aria-labelledby="ipe-100-quote-heading">
+          <h2 id="ipe-100-quote-heading">Welches Angebot ist bei zehn IPE 100 günstiger?</h2>
+          <p>Verglichen werden zehn Träger mit je 6 m Länge und 8,104 kg/m. Anbieter A verlangt 80 pro Meter, Anbieter B 10 pro Kilogramm in derselben Währung.</p>
+          <dl><dt>Länge und Gewicht</dt><dd>10 × 6 m = 60 m<br>60 m × 8,104 kg/m = 486,24 kg</dd><dt>Angebot A je Meter</dt><dd>60 m × 80/m = 4 800</dd><dt>Angebot B je Kilogramm</dt><dd>486,24 kg × 10/kg = 4 862,40</dd></dl>
+          <p>Bei gleichen Steuer- und Lieferbedingungen ist Angebot A um 62,40 günstiger. Prüfen Sie Profilbezeichnung und Metergewicht beider Angebote.</p>
+          <p><a href="/Technolog/de/profilzuschnitt-optimieren/">Zuschnitt von 6-m-Stangen planen</a></p>
         </section>
       </div>
     </article>

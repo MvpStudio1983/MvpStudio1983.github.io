@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Contrôlez l’orientation et la zone imprimable dans l’aperçu, puis envoyez une seule file ou toutes les files aux périphériques configurés dans Windows.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>Trier les documents A4 et les plans grand format</h2>
-          <p>Le dossier d’exemple contient deux PDF, un DWG et un classeur Excel. Vous pouvez envoyer les PDF en A4, le classeur en A3 et le dessin vers le traceur.</p>
-          <p>Créez des files par périphérique et format de papier. Après avoir déplacé un plan vers une autre file, vérifiez l’orientation et l’échelle dans son aperçu avant d’imprimer le dossier.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Télécharger le dossier d’exemple (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">Comment imprimer en lot des PDF, DWG et fichiers Excel sur plusieurs imprimantes à partir d’un seul dossier ?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Télécharger le dossier de quatre documents (ZIP)</a></p>
+          <p>Décompressez l’archive. Créez des files A4 et A3 avec une imprimante adaptée à chaque format, puis une file pour le traceur. Dans la file A4, choisissez l’ajout de fichiers, ouvrez le dossier des quatre documents et appuyez sur Ctrl+A. Faites glisser les deux dessins vers les files prévues. Cochez chaque groupe après vérification.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Gardez ici la fiche de pièce et la nomenclature. Vérifiez que la dernière colonne du classeur Excel apparaît dans l’aperçu.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Déplacez ici le plan de la tôle. Vérifiez l’orientation et les quatre coins du cadre.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Traceur</strong><code>03-Zestaw-blach-demo.dwg</code><span>Déplacez le DWG ici, sélectionnez l’espace objet et vérifiez l’échelle et la zone imprimable dans l’aperçu du traceur.</span></label>
+          <p><a href="/Technolog/fr/imprimer-pdf-dwg-echelle-1-1/">Faire un test à l’échelle 1:1 sur A4 avant d’imprimer le lot</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Impression en série de dossiers techniques</h2>

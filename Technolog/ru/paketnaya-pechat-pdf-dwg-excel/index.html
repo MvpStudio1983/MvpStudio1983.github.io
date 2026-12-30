@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Проверьте ориентацию и область печати в окне просмотра и отправьте одну очередь или сразу все очереди на настроенные в Windows устройства.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>Распределение документов A4 и крупноформатных чертежей</h2>
-          <p>В папке-примере два PDF, чертёж DWG и файл Excel. Попробуйте назначить PDF формату A4, таблицу формату A3, а чертёж отправить в очередь плоттера.</p>
-          <p>Создайте очереди для нужных принтеров и форматов бумаги. При переносе чертежа проверьте ориентацию и масштаб в предпросмотре новой очереди до печати всей папки.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Скачать папку-пример (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">Как напечатать PDF, DWG и Excel из одной папки на разных принтерах?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Скачать папку с четырьмя документами (ZIP)</a></p>
+          <p>Распакуйте архив. Создайте очереди A4 и A3, назначьте принтеры для этих форматов и добавьте очередь для плоттера. В очереди A4 выберите добавление файлов, откройте папку с четырьмя документами и нажмите Ctrl+A. Перетащите два чертежа в нужные очереди. Отмечайте каждую группу после проверки.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Оставьте здесь карту детали и перечень деталей. Убедитесь, что в предварительном просмотре виден последний столбец Excel.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Перенесите сюда чертёж листовой детали. Проверьте ориентацию и все четыре угла рамки.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Плоттер</strong><code>03-Zestaw-blach-demo.dwg</code><span>Перенесите сюда DWG, выберите пространство модели и проверьте масштаб и область печати в окне предварительного просмотра плоттера.</span></label>
+          <p><a href="/Technolog/ru/pechat-pdf-dwg-masshtab-1-1/">Проверить масштаб 1:1 на листе A4 перед печатью всего пакета</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Пакетная печать технической документации</h2>

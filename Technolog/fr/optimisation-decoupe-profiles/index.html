@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>La seconde option réduit le poids à acheter de 13,83 kg. Dans les deux cas, vous pouvez conserver les chutes réutilisables dans le stock de ProfileCUT.</p>
           <p><a href="/Technolog/fr/calculateur-nombre-de-barres/#kalkulator">Comparer le débit pour vos longueurs</a> · <a href="/Technolog/fr/calcul-poids-tube-acier/">Poids du tube selon ses dimensions</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Une chute permet-elle de conserver une barre entière de 6 m ?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Télécharger deux projets ProfileCUT (ZIP)</a></p>
+          <ol><li>Ouvrez <code>Jedna-resztka-demo.json</code> dans l’archive. Pour la pièce P-01 de 1250 mm, désactivez la sélection automatique des longueurs commerciales et le stock commun de chutes. Le premier plan utilise la barre de 6000 mm.</li><li>Dans une base SQLite de test distincte, ajoutez une chute de 1800 mm de profil RHS 40×20×2, S355J2. Activez le stock commun et la priorité aux chutes, puis recalculez le plan de débit.</li><li>Vérifiez la provenance de la matière sur le plan. Avec un trait de scie de 2 mm et une surlongueur de 5 mm à chaque extrémité, la chute suffit. Si la barre de 6 m reste sélectionnée, comparez la désignation du profil et la nuance d’acier des deux entrées.</li></ol>
+          <p><a href="/Technolog/fr/impression-par-lots-pdf-dwg-excel/#example">Répartir plans et nomenclatures entre plusieurs imprimantes</a></p>
         </section>
       </div>
     </article>

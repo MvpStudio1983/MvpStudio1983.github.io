@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>Во втором варианте нужно купить на 13,83 кг меньше стали. Пригодные остатки в обоих случаях можно сохранить на складе ProfileCUT.</p>
           <p><a href="/Technolog/ru/kalkulyator-kolichestva-shtang/#kalkulator">Сравнить раскрой для своих размеров</a> · <a href="/Technolog/ru/kalkulyator-vesa-truby/">Вес трубы по размерам</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Можно ли использовать остаток и сохранить целый шестиметровый хлыст?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Скачать два проекта ProfileCUT (ZIP)</a></p>
+          <ol><li>Откройте <code>Jedna-resztka-demo.json</code> из архива. Для детали P-01 длиной 1250 мм отключите автоматический подбор стандартных длин и общий склад остатков. В первом плане используется хлыст длиной 6000 мм.</li><li>В отдельную тестовую базу SQLite добавьте один остаток RHS 40×20×2, S355J2 длиной 1800 мм. Включите общий склад и приоритет остатков, затем пересчитайте раскрой.</li><li>Проверьте источник материала в карте раскроя. При ширине пропила 2 мм и припусках по 5 мм с каждого конца остатка достаточно. Если по-прежнему выбран шестиметровый хлыст, сравните обозначение профиля и марку стали в обеих записях.</li></ol>
+          <p><a href="/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/#example">Распределить чертежи и спецификации между принтерами</a></p>
         </section>
       </div>
     </article>

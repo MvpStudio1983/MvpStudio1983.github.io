@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -126,6 +127,7 @@
           <a href="/Technolog/drukowanie-plikow-z-folderu/">Ćwiczenie z plikami PDF, DWG i Excel</a>
           <a href="#druk-calego-katalogu">Wydruk całego katalogu</a>
           <a href="#przenoszenie-miedzy-koszykami">Przenoszenie między koszykami</a>
+          <a href="#example">Przykład z czterema plikami</a>
           <a href="#print-workflows">PDF, rysunki DWG i arkusze Excel</a>
         </nav>
       </header>
@@ -166,6 +168,15 @@
         <p>Przy rysunku DWG wybierz obszar Model lub konkretny arkusz. Moduł obsługuje tabele stylów wydruku CTB, a podgląd pozwala ocenić obszar zadruku określony przez sterownik. Przy rysunkach z odnośnikami XREF lub obiektami 3D sprawdź, czy podgląd zawiera wszystkie potrzebne elementy.</p>
         <p>W przypadku Excela PrintHUB odczytuje widoczne arkusze wraz z zapisanymi obszarami wydruku i podziałem na strony. Jeśli na podglądzie tabela zajmuje zbyt wiele arkuszy papieru, sprawdź ustawienia obszaru wydruku w skoroszycie.</p>
       </section>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">Jak wydrukować PDF, DWG i Excel z jednego folderu na różnych drukarkach?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Pobierz folder z 4 dokumentami (ZIP)</a></p>
+          <p>Rozpakuj paczkę. Utwórz koszyki A4 i A3, przypisz im drukarki obsługujące te formaty i dodaj koszyk dla plotera. W koszyku A4 wybierz „Dodaj pliki”, otwórz folder z czterema dokumentami i zaznacz je skrótem Ctrl+A. Przeciągnij dwa rysunki do docelowych koszyków. Zaznacz poniżej sprawdzone grupy.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Zostaw kartę detalu i zestawienie. Sprawdź, czy w podglądzie Excela widać ostatnią kolumnę.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Przenieś rysunek blachy. Sprawdź orientację i wszystkie cztery narożniki ramki.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Ploter</strong><code>03-Zestaw-blach-demo.dwg</code><span>Przenieś DWG, wybierz obszar Model i sprawdź skalę oraz obszar zadruku w podglądzie plotera.</span></label>
+          <p><a href="/Technolog/druk-pdf-dwg-w-skali-1-1/">Przed wydrukiem całej serii wykonaj próbę 1:1 na A4</a></p>
+        </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Seryjny wydruk dokumentacji technicznej w praktyce</h2>
           <h3>Drukowanie wielu plików PDF naraz</h3>

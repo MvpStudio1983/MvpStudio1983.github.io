@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Check orientation, scale and page ranges in the preview. Print a single queue or send all queues to the configured Windows print devices.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>Sort A4 documents and larger drawings before printing</h2>
-          <p>The example archive contains two PDF documents, a DWG drawing and an Excel sheet. Try assigning the paperwork to an A4 queue, the sheet to A3 and the DWG to the plotter.</p>
-          <p>Create queues for the paper sizes used on each device. If a drawing is moved to another queue, check the page orientation and scale in the destination preview before printing the whole folder.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Download the sample folder (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">How do I batch print PDF, DWG and Excel files from one folder to different printers?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Download the folder with four documents (ZIP)</a></p>
+          <p>Unzip the files. Create A4 and A3 queues, assign printers that support those sizes and add a plotter queue. In the A4 queue choose Add files, open the folder containing the four documents and press Ctrl+A. Drag the two drawings to their destination queues. Tick each group below as you check it.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Keep the part sheet and parts list here. Check that the last Excel column is visible in the preview.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Move the plate drawing here. Check the orientation and all four corners of the border.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Plotter</strong><code>03-Zestaw-blach-demo.dwg</code><span>Move the DWG here, select Model and check the scale and printable area in the plotter preview.</span></label>
+          <p><a href="/Technolog/en/print-pdf-dwg-actual-size/">Run a 1:1 test on A4 before printing the full batch</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Batch printing technical documentation</h2>

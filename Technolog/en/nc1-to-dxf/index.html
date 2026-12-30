@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -145,9 +146,19 @@
           <h2>Extract a single DWG part at the correct scale</h2>
           <p>In the sample DWG, position 101 is drawn at 120 × 70 mm. Scaling from the dimensions gives 240 × 140 mm. Check that the DXF has four holes and two bend markers. The ZIP includes the drawings and a reference export.</p>
           <p>After scaling from a known dimension, compare a second dimension in the DXF and check the position of the holes. Keep the bend markers visible so the drawing can be checked before cutting.</p>
-          <ul>
-            <li><a href="/Technolog/assets/nc-steel-demo.zip" download>Download NC1 and DWG examples (ZIP)</a></li>
-          </ul>
+        </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">How can I verify dimensions after converting NC1 to DXF?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Download three NC1 files and drawings (ZIP)</a></p>
+          <p>Open the three NC1 files in the download and export each part to DXF. Set CAD units to millimetres. Measure the outline and the hole centre distances along both axes. Each S355 plate has four Ø18 mm holes with centres 25 mm from the adjacent edges.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Source file</th><th scope="col">Plate size in mm</th><th scope="col">Hole spacing in mm</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>If the outline matches but the spacing differs, snap to the circle centres. Check thickness in the NC1 file. A flat outline alone cannot tell you the plate thickness.</p>
+          <p><a href="/Technolog/en/tekla-nc1-to-dxf/">Prepare DSTV files from Tekla for conversion</a></p>
         </section>
       </div>
     </article>

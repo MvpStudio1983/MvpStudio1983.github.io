@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Çelik profil tabloları ve ağırlık hesaplayıcı | Steel Converter</title>
-  <meta name="description" content="IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.">
+  <title>Çelik profil ağırlık hesaplama ve IPE tablosu kg/m</title>
+  <meta name="description" content="IPE kiriş ölçülerini ve metre ağırlığını bulun. kg/m, uzunluk ve adet ile toplam ağırlığı hesaplayıp metre ve kilogram fiyatlarını karşılaştırın.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/">
   <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Çelik profil tabloları ve ağırlık hesaplayıcı | Steel Converter">
-  <meta property="og:description" content="IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.">
+  <meta property="og:title" content="Çelik profil ağırlık hesaplama ve IPE tablosu kg/m">
+  <meta property="og:description" content="IPE kiriş ölçülerini ve metre ağırlığını bulun. kg/m, uzunluk ve adet ile toplam ağırlığı hesaplayıp metre ve kilogram fiyatlarını karşılaştırın.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-tr.webp">
   <meta property="og:image:width" content="1456">
@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
@@ -38,8 +39,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/",
-        "name": "Çelik profil tabloları ve ağırlık hesaplayıcı",
-        "description": "IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.",
+        "name": "Çelik profil ağırlık hesabı ve IPE kiriş tablosu",
+        "description": "IPE kiriş ölçülerini ve metre ağırlığını bulun. kg/m, uzunluk ve adet ile toplam ağırlığı hesaplayıp metre ve kilogram fiyatlarını karşılaştırın.",
         "inLanguage": "tr",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -117,8 +118,8 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Çelik profil tabloları ve ağırlık hesaplayıcı</h1>
-        <p class="lead">IPE profillerinin ölçülerini ve metre ağırlığını bulun, parti ağırlığını hesaplayın ve metre fiyatını kilogram fiyatına dönüştürün.</p>
+        <h1>Çelik profil ağırlık hesabı ve IPE kiriş tablosu</h1>
+        <p class="lead">IPE kiriş ölçülerini ve metre ağırlığını bulun. kg/m, uzunluk ve adet ile toplam ağırlığı hesaplayıp metre ve kilogram fiyatlarını karşılaştırın.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=tr-TR&amp;cid=technolog-web-tr-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
@@ -200,6 +201,13 @@
         <section id="example">
           <h2>Örnekle deneyin</h2>
           <p>Steel Converter nominal kesit geometrisinden IPE 100 için 8,104 kg/m hesaplar. Altı metrelik profil yaklaşık 48,624 kg gelir. Metre fiyatı 80 ise aynı para biriminde kilogram fiyatı yaklaşık 9,87 olur.</p>
+        </section>
+        <section class="workshop" id="ipe-100-quote" aria-labelledby="ipe-100-quote-heading">
+          <h2 id="ipe-100-quote-heading">On adet IPE 100 kiriş için hangi teklif daha uygun?</h2>
+          <p>Her biri 6 m uzunluğunda ve 8,104 kg/m ağırlığında on kiriş düşünün. Aynı para biriminde A firması metre başına 80, B firması kilogram başına 10 istiyor.</p>
+          <dl><dt>Uzunluk ve ağırlık</dt><dd>10 × 6 m = 60 m<br>60 m × 8,104 kg/m = 486,24 kg</dd><dt>A teklifinde metre fiyatı</dt><dd>60 m × 80/m = 4 800</dd><dt>B teklifinde kilogram fiyatı</dt><dd>486,24 kg × 10/kg = 4 862,40</dd></dl>
+          <p>Vergi ve teslim koşulları aynıysa A teklifi 62,40 daha ucuzdur. İki teklifte de profil kodunu ve metre ağırlığını kontrol edin.</p>
+          <p><a href="/Technolog/tr/profil-kesim-optimizasyonu/">6 m çubuklar için kesim planı</a></p>
         </section>
       </div>
     </article>

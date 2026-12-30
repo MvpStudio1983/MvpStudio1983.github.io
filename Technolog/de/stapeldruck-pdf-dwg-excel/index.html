@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Kontrollieren Sie Ausrichtung, Maßstab und Seitenbereiche in der Vorschau. Senden Sie anschließend eine Warteschlange oder alle Warteschlangen an die in Windows eingerichteten Geräte.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>A4-Dokumente und großformatige Zeichnungen getrennt drucken</h2>
-          <p>Der Beispielordner enthält zwei PDF-Dateien, eine DWG-Zeichnung und eine Excel-Tabelle. Legen Sie die PDFs in A4, die Tabelle in A3 und die Zeichnung in die Plotter-Warteschlange.</p>
-          <p>Legen Sie Warteschlangen für die Papierformate Ihrer Geräte an. Wenn Sie eine Zeichnung verschieben, prüfen Sie vor dem Stapeldruck die Ausrichtung und den Maßstab in der Vorschau der neuen Warteschlange.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Beispielordner herunterladen (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">Wie drucke ich PDF, DWG und Excel aus einem Ordner auf verschiedenen Druckern?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Ordner mit vier Dokumenten herunterladen (ZIP)</a></p>
+          <p>Entpacken Sie das Archiv. Legen Sie für A4 und A3 jeweils eine Warteschlange mit passendem Drucker an und fügen Sie eine für den Plotter hinzu. Öffnen Sie in der A4-Warteschlange über „Dateien hinzufügen“ den Ordner mit den vier Dateien und drücken Sie Strg+A. Ziehen Sie die beiden Zeichnungen in die passenden Warteschlangen. Haken Sie jede geprüfte Gruppe unten ab.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Lassen Sie das Teileblatt und die Stückliste hier. Ist die letzte Excel-Spalte in der Vorschau sichtbar?</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Verschieben Sie die Blechzeichnung hierher. Prüfen Sie die Ausrichtung und alle vier Ecken des Zeichnungsrahmens.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Plotter</strong><code>03-Zestaw-blach-demo.dwg</code><span>Verschieben Sie die DWG hierher, wählen Sie den Modellbereich und prüfen Sie Maßstab und Druckbereich in der Plottervorschau.</span></label>
+          <p><a href="/Technolog/de/pdf-dwg-massstab-1-1-drucken/">Vor dem Stapeldruck einen Test im Maßstab 1:1 auf A4 durchführen</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Technische Unterlagen im Stapel drucken</h2>

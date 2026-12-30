@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -145,9 +146,19 @@
           <h2>Extraer una pieza de un DWG a la escala correcta</h2>
           <p>La posición 101 del DWG de ejemplo mide 120 × 70 mm en el dibujo. Al tomar la escala de las cotas, mide 240 × 140 mm. El DXF de referencia contiene cuatro agujeros y dos marcas de plegado.</p>
           <p>Después de aplicar la escala a partir de una cota, comprueba otra medida en el DXF. Verifica también la posición de los taladros y que se hayan conservado las marcas de plegado.</p>
-          <ul>
-            <li><a href="/Technolog/assets/nc-steel-demo.zip" download>Descargar ejemplos NC1 y DWG (ZIP)</a></li>
-          </ul>
+        </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">¿Cómo comprobar las medidas tras convertir NC1 a DXF?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Descargar los tres NC1 y los planos (ZIP)</a></p>
+          <p>Abre los tres archivos NC1 del paquete y exporta cada pieza a DXF. Configura el CAD en milímetros y mide el contorno y la separación entre centros en ambos ejes. Cada chapa S355 lleva cuatro taladros de Ø18 mm con los centros a 25 mm de los bordes adyacentes.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Archivo original</th><th scope="col">Chapa en mm</th><th scope="col">Entre centros en mm</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>Si coincide el contorno pero cambia la separación, activa la referencia al centro de los círculos. Consulta el espesor en el archivo NC1, ya que el contorno plano por sí solo no lo indica.</p>
+          <p><a href="/Technolog/es/tekla-nc1-a-dxf/">Preparar archivos DSTV de Tekla para la conversión</a></p>
         </section>
       </div>
     </article>

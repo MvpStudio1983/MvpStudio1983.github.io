@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -145,9 +146,19 @@
           <h2>Извлечение отдельной детали из DWG с правильным масштабом</h2>
           <p>Позиция 101 в примере DWG начерчена размером 120 × 70 мм. После масштабирования по размерам получается 240 × 140 мм. В эталонном DXF четыре отверстия и две метки гиба.</p>
           <p>После масштабирования по известному размеру проверьте в DXF второй размер. Сверьте положение отверстий и убедитесь, что имеющиеся метки гиба сохранились.</p>
-          <ul>
-            <li><a href="/Technolog/assets/nc-steel-demo.zip" download>Скачать примеры NC1 и DWG (ZIP)</a></li>
-          </ul>
+        </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">Как проверить размеры после преобразования NC1 в DXF?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Скачать три файла NC1 и чертежи (ZIP)</a></p>
+          <p>Откройте три файла NC1 из архива и экспортируйте каждую деталь в DXF. Задайте миллиметры в САПР и измерьте контур и межосевые расстояния по обеим осям. В каждой пластине S355 четыре отверстия Ø18 мм. Их центры находятся в 25 мм от смежных кромок.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Исходный файл</th><th scope="col">Пластина в мм</th><th scope="col">Шаг отверстий в мм</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>Если контур совпадает, а расстояния отличаются, включите привязку к центру окружности. Проверьте толщину в файле NC1. По одному плоскому контуру её определить нельзя.</p>
+          <p><a href="/Technolog/ru/tekla-nc1-v-dxf/">Подготовка файлов DSTV из Tekla к преобразованию</a></p>
         </section>
       </div>
     </article>

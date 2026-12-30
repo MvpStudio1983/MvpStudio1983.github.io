@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Comprueba la orientación y el área de impresión en la vista previa. Envía una sola cola o todas las colas a los dispositivos configurados en Windows.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>Separar documentos A4 y planos de gran formato</h2>
-          <p>La carpeta de ejemplo contiene dos PDF, un plano DWG y un archivo de Excel. Prueba a imprimir los PDF en A4, pasar la hoja de cálculo a A3 y enviar el plano al plóter.</p>
-          <p>Crea colas según el formato de papel de cada dispositivo. Al mover un plano a otra cola, revisa su orientación y escala en la vista previa de destino antes de imprimir toda la carpeta.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Descargar la carpeta de ejemplo (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">¿Cómo imprimir por lotes PDF, DWG y Excel de una carpeta en distintas impresoras?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Descargar la carpeta con los cuatro documentos (ZIP)</a></p>
+          <p>Descomprime el archivo. Crea colas A4 y A3, asigna una impresora compatible con cada formato y añade una cola para el plóter. En la cola A4, elige añadir archivos, abre la carpeta con los cuatro documentos y pulsa Ctrl+A. Arrastra los dos planos a las colas correspondientes. Marca cada grupo cuando lo hayas revisado.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Deja aquí la ficha de pieza y la lista de materiales. Comprueba que se vea la última columna de Excel en la vista previa.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Mueve aquí el plano de la chapa. Revisa la orientación y las cuatro esquinas del marco.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Plóter</strong><code>03-Zestaw-blach-demo.dwg</code><span>Mueve aquí el DWG, elige el espacio modelo y comprueba la escala y el área imprimible en la vista previa del plóter.</span></label>
+          <p><a href="/Technolog/es/imprimir-pdf-dwg-escala-1-1/">Hacer una prueba a escala 1:1 en A4 antes de imprimir todo el lote</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Impresión en serie de documentación técnica</h2>

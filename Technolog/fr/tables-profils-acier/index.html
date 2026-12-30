@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tables et calculateur de masse des profilés acier | Steel Converter</title>
-  <meta name="description" content="Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.">
+  <title>Calcul du poids des profilés acier et tableau IPE en kg/m</title>
+  <meta name="description" content="Consultez les dimensions et la masse linéique des IPE. Calculez le poids du lot avec la longueur et la quantité, puis comparez prix au mètre et prix au kilo.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/">
   <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Tables et calculateur de masse des profilés acier | Steel Converter">
-  <meta property="og:description" content="Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.">
+  <meta property="og:title" content="Calcul du poids des profilés acier et tableau IPE en kg/m">
+  <meta property="og:description" content="Consultez les dimensions et la masse linéique des IPE. Calculez le poids du lot avec la longueur et la quantité, puis comparez prix au mètre et prix au kilo.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-fr.webp">
   <meta property="og:image:width" content="1456">
@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
@@ -38,8 +39,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/",
-        "name": "Tables et calculateur de masse des profilés acier",
-        "description": "Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.",
+        "name": "Poids des profilés en acier et tableau des poutrelles IPE",
+        "description": "Consultez les dimensions et la masse linéique des IPE. Calculez le poids du lot avec la longueur et la quantité, puis comparez prix au mètre et prix au kilo.",
         "inLanguage": "fr",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -117,8 +118,8 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Tables et calculateur de masse des profilés acier</h1>
-        <p class="lead">Consultez les dimensions et la masse linéique des IPE, calculez le poids d’un lot et convertissez un prix au mètre en prix au kilogramme.</p>
+        <h1>Poids des profilés en acier et tableau des poutrelles IPE</h1>
+        <p class="lead">Consultez les dimensions et la masse linéique des IPE. Calculez le poids du lot avec la longueur et la quantité, puis comparez prix au mètre et prix au kilo.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=fr-FR&amp;cid=technolog-web-fr-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
@@ -200,6 +201,13 @@
         <section id="example">
           <h2>Essayer avec un exemple</h2>
           <p>Pour l’IPE 100, Steel Converter calcule 8,104 kg/m à partir de la géométrie nominale. Une longueur de 6 m pèse environ 48,624 kg. Un prix de 80 par mètre correspond à environ 9,87 par kilogramme, dans la même devise.</p>
+        </section>
+        <section class="workshop" id="ipe-100-quote" aria-labelledby="ipe-100-quote-heading">
+          <h2 id="ipe-100-quote-heading">Quelle offre choisir pour dix poutrelles IPE 100 ?</h2>
+          <p>Prenons dix longueurs de 6 m à 8,104 kg/m. Le fournisseur A propose 80 par mètre et le fournisseur B propose 10 par kilogramme, dans la même devise.</p>
+          <dl><dt>Longueur et masse</dt><dd>10 × 6 m = 60 m<br>60 m × 8,104 kg/m = 486,24 kg</dd><dt>Offre A au mètre</dt><dd>60 m × 80/m = 4 800</dd><dt>Offre B au kilogramme</dt><dd>486,24 kg × 10/kg = 4 862,40</dd></dl>
+          <p>À fiscalité et livraison identiques, l’offre A permet d’économiser 62,40. Vérifiez la référence exacte et la masse linéique retenue par chaque fournisseur.</p>
+          <p><a href="/Technolog/fr/optimisation-decoupe-profiles/">Planifier le débit de barres de 6 m</a></p>
         </section>
       </div>
     </article>

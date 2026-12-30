@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -174,6 +175,19 @@
         <h3 id="znaczniki-giecia">Nanoszenie znaczników gięcia w DXF</h3>
         <p>Jeśli detal zawiera osie gięcia na warstwie <code>BEND_LINES</code> lub <code>Biegungsmittellinie (ISO)</code>, zostaw zaznaczoną opcję „Znaczniki gięcia 10 mm”. Po dopasowaniu skali NC Steel zapisuje przy każdym końcu osi odcinek o długości 10 mm, zaczynający się 5 mm od obrysu. Znaczniki trafiają na warstwę <code>BEND_MARKS</code>, którą w programie do nestingu możesz przypisać do znakowania.</p>
       </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">Jak sprawdzić wymiary po konwersji NC1 do DXF?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Pobierz trzy pliki NC1 i rysunki (ZIP)</a></p>
+          <p>Otwórz trzy pliki NC1 z paczki i wyeksportuj każdy detal do DXF. W programie CAD ustaw milimetry i zmierz obrys oraz rozstaw środków otworów w obu kierunkach. Każda blacha S355 ma cztery otwory Ø18 mm. Ich środki leżą 25 mm od sąsiednich krawędzi.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Plik źródłowy</th><th scope="col">Blacha w mm</th><th scope="col">Rozstaw w mm</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>Jeżeli obrys się zgadza, a rozstaw jest inny, włącz przyciąganie do środka okręgu. Grubość sprawdź w pliku NC1, bo sam płaski obrys jej nie określa.</p>
+          <p><a href="/Technolog/tekla-nc1-do-dxf/">Jak przygotować pliki DSTV z Tekli do konwersji</a></p>
+        </section>
       </div>
     </article>
     <aside class="guide-cta">

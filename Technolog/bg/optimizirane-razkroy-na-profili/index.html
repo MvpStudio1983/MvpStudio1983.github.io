@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>При втория вариант купувате с 13,83 kg по-малко стомана. И при двата варианта можете да запазите използваемите остатъци в склада на ProfileCUT.</p>
           <p><a href="/Technolog/bg/kalkulator-broy-profili/#kalkulator">Сравнете разкроя за вашите дължини</a> · <a href="/Technolog/bg/kalkulator-teglo-na-trabi/">Тегло на тръби по размери</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Може ли един остатък да спести цял прът от 6 m?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Изтеглете два проекта на ProfileCUT (ZIP)</a></p>
+          <ol><li>Отворете <code>Jedna-resztka-demo.json</code> от архива. За детайл P-01 с дължина 1250 mm изключете автоматичния избор на търговски дължини и общия склад за остатъци. Първият план използва пръта от 6000 mm.</li><li>В отделна тестова база SQLite добавете един остатък RHS 40×20×2, S355J2 с дължина 1800 mm. Включете общия склад и приоритета на остатъците и преизчислете разкроя.</li><li>Проверете източника на материала в картата за рязане. При ширина на среза 2 mm и припуск по 5 mm в двата края остатъкът е достатъчен. Ако все още е избран прътът от 6 m, сравнете означението на профила и марката стомана в двата записа.</li></ol>
+          <p><a href="/Technolog/bg/paketen-pechat-pdf-dwg-excel/#example">Разпределяне на чертежи и спецификации между принтери</a></p>
         </section>
       </div>
     </article>

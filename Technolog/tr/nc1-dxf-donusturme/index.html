@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -145,9 +146,19 @@
           <h2>DWG çiziminden tek parçayı doğru ölçekte çıkarma</h2>
           <p>Örnek DWG’deki 101 numaralı parça 120 × 70 mm çizilmiştir. Ölçülendirmeye göre ölçeklendiğinde 240 × 140 mm olur. Referans DXF’de dört delik ve iki büküm işareti bulunur.</p>
           <p>Bilinen bir ölçüye göre ölçeklendirdikten sonra DXF dosyasında ikinci bir ölçüyü kontrol edin. Delik konumlarını ve mevcut büküm işaretlerini de karşılaştırın.</p>
-          <ul>
-            <li><a href="/Technolog/assets/nc-steel-demo.zip" download>NC1 ve DWG örneklerini indirin (ZIP)</a></li>
-          </ul>
+        </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">NC1 dosyasını DXF’ye dönüştürdükten sonra ölçüler nasıl kontrol edilir?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Üç NC1 dosyasını ve çizimleri indirin (ZIP)</a></p>
+          <p>Arşivdeki üç NC1 dosyasını açın ve her parçayı DXF olarak dışa aktarın. CAD birimini milimetreye ayarlayıp dış sınırları ve her iki yöndeki delik merkezleri arasındaki mesafeyi ölçün. Her S355 sacda dört adet Ø18 mm delik vardır. Merkezler bitişik kenarlardan 25 mm uzaktadır.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Kaynak dosya</th><th scope="col">Sac ölçüleri (mm)</th><th scope="col">Merkez aralığı (mm)</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>Dış ölçüler aynıyken aralıklar farklıysa daire merkezine yakalama özelliğini açın. Kalınlığı NC1 dosyasından kontrol edin. Tek başına düz kontur kalınlığı göstermez.</p>
+          <p><a href="/Technolog/tr/tekla-nc1-dxf-aktarimi/">Tekla DSTV dosyalarını dönüşüme hazırlayın</a></p>
         </section>
       </div>
     </article>

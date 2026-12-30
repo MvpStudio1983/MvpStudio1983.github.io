@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-pl.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju-1386.webp</image:loc></image:image>
@@ -14,9 +14,10 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/konwersja-nc1-do-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-nc1.jpg</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/nc-steel-detale-dwg-skala.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/detale-z-dwg-do-dxf/</loc>
@@ -25,7 +26,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/rozkroj-profili-stalowych/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-plan-rozkroju.jpg</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-wydruk-planu-rozkroju.png</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/profilecut-lista-detali.jpg</image:loc></image:image>
@@ -46,7 +47,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/rozwiniecia-blach/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bendcalc-giecie.jpg</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bendcalc-stozek.jpg</image:loc></image:image>
   </url>
@@ -85,7 +86,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/druk-wsadowy-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/printhub-podglad-wydruku.jpg</image:loc></image:image>
   </url>
   <url>
@@ -95,7 +96,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/steel-converter-ipe100.jpg</image:loc></image:image>
   </url>
   <url>
@@ -138,7 +139,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-en.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-en.webp</image:loc></image:image>
@@ -149,7 +150,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-de.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-de.webp</image:loc></image:image>
@@ -160,7 +161,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-fr.webp</image:loc></image:image>
@@ -171,7 +172,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-es.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-es.webp</image:loc></image:image>
@@ -182,7 +183,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-bg.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-bg.webp</image:loc></image:image>
@@ -193,7 +194,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-ru.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-ru.webp</image:loc></image:image>
@@ -204,7 +205,7 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/technolog-workbench-1536.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/technolog-tr.webp</image:loc></image:image>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-tr.webp</image:loc></image:image>
@@ -215,177 +216,184 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/nc1-to-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/nc1-in-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-de.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/conversion-nc1-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/convertir-nc1-a-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-es.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/nc1-kam-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-bg.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/konvertaciya-nc1-v-dxf/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-ru.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/nc1-dxf-donusturme/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/nc-steel-tr.webp</image:loc></image:image>
+    <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/bl-101-nc1.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/steel-profile-cutting-optimization/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/profilzuschnitt-optimieren/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/optimisation-decoupe-profiles/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/optimizar-corte-de-perfiles/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/optimizirane-razkroy-na-profili/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/raskroy-stalnyh-profiley/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/profil-kesim-optimizasyonu/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/profilecut-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/sheet-metal-flat-pattern/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/blechabwicklung-berechnen/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/developpe-de-tole/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/desarrollo-de-chapa/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/razgavnka-na-lamarina/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/razvertka-listovogo-metalla/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/sac-acilimi-hesaplama/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/bendcalc-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/batch-print-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/stapeldruck-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/impression-par-lots-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/impresion-por-lotes-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/paketen-pechat-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/paketnaya-pechat-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/printhub-tr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/stahlprofil-tabellen/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-de.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/tables-profils-acier/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/tablas-perfiles-de-acero/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-es.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/tablici-za-stomaneni-profili/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-bg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/tablicy-stalnyh-profiley/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-ru.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/celik-profil-tablolari/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-tr.webp</image:loc></image:image>
   </url>
   <url>
@@ -470,34 +478,34 @@
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/kalkulator-masy-profili-zamknietych/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/en/steel-tube-weight-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/de/stahlrohr-gewicht-berechnen/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/fr/calcul-poids-tube-acier/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/es/calculadora-peso-tubos-acero/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/bg/kalkulator-teglo-na-trabi/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/ru/kalkulyator-vesa-truby/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>

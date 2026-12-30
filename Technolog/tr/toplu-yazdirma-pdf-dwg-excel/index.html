@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Önizlemede kâğıt yönünü ve yazdırma alanını doğrulayın. Ardından bir kuyruğu veya tüm kuyrukları Windows’ta tanımlı cihazlara gönderin.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>A4 belgeleriyle büyük çizimleri baskıdan önce ayırma</h2>
-          <p>Örnek klasörde iki PDF, bir DWG çizimi ve bir Excel dosyası bulunur. PDF’leri A4, çalışma sayfasını A3, DWG çizimini ise çizici kuyruğuna atamayı deneyin.</p>
-          <p>Her yazıcı ve kâğıt boyutu için ayrı kuyruk oluşturun. Bir çizimi taşıdıktan sonra tüm klasörü yazdırmadan önce yeni kuyruğun önizlemesinde yönü ve ölçeği kontrol edin.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Örnek klasörü indirin (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">Tek klasördeki PDF, DWG ve Excel dosyaları farklı yazıcılarda toplu olarak nasıl yazdırılır?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Dört belgeli örnek klasörü indirin (ZIP)</a></p>
+          <p>Arşivi açın. A4 ve A3 için kuyruk oluşturup her birine uygun bir yazıcı atayın. Çizici için ayrı bir kuyruk ekleyin. A4 kuyruğunda dosya ekleme seçeneğiyle dört belgenin bulunduğu klasörü açıp Ctrl+A tuşlarına basın. İki çizimi ilgili kuyruklara sürükleyin. Kontrol ettiğiniz grupları aşağıda işaretleyin.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Parça kartını ve parça listesini burada bırakın. Excel önizlemesinde son sütunun göründüğünden emin olun.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Sac çizimini buraya taşıyın. Sayfa yönünü ve çerçevenin dört köşesini kontrol edin.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Çizici</strong><code>03-Zestaw-blach-demo.dwg</code><span>DWG dosyasını buraya taşıyın, model alanını seçin ve çizici önizlemesinde ölçeği ve yazdırılabilir alanı kontrol edin.</span></label>
+          <p><a href="/Technolog/tr/pdf-dwg-1-1-olcekte-yazdirma/">Tüm dosyaları yazdırmadan önce A4 üzerinde 1:1 ölçek testi yapın</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Teknik dokümanları toplu yazdırma örnekleri</h2>

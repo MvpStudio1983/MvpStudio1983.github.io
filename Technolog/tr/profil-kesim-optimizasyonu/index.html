@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>İkinci seçenekte 13,83 kg daha az çelik satın alırsınız. Her iki seçenekte de kullanılabilir artan parçaları ProfileCUT stoklarına kaydedebilirsiniz.</p>
           <p><a href="/Technolog/tr/profil-boy-adedi-hesaplama/#kalkulator">Kendi ölçülerinizle kesimleri karşılaştırın</a> · <a href="/Technolog/tr/celik-profil-boru-agirlik-hesaplama/">Ölçülere göre profil ve boru ağırlığı</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">Tek bir artık parçayla 6 m’lik çubuğu kesmeden bırakabilir misiniz?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>İki ProfileCUT projesini indirin (ZIP)</a></p>
+          <ol><li>Arşivden <code>Jedna-resztka-demo.json</code> dosyasını açın. 1250 mm uzunluğundaki P-01 parçası için otomatik ticari boy seçimini ve ortak artık deposunu devre dışı bırakın. İlk plan 6000 mm’lik çubuğu kullanır.</li><li>Ayrı bir SQLite deneme veritabanına 1800 mm uzunluğunda bir RHS 40×20×2, S355J2 artık parçası ekleyin. Ortak depoyu ve artıklara öncelik verme seçeneğini açıp kesim planını yeniden hesaplayın.</li><li>Kesim haritasında malzeme kaynağını kontrol edin. Testere kesim genişliği 2 mm ve her uçtaki düzeltme payı 5 mm olduğunda artık parça yeterlidir. Hâlâ 6 m’lik çubuk seçiliyorsa iki kayıttaki profil tanımını ve çelik sınıfını karşılaştırın.</li></ol>
+          <p><a href="/Technolog/tr/toplu-yazdirma-pdf-dwg-excel/#example">Çizimleri ve parça listelerini farklı yazıcılara dağıtın</a></p>
         </section>
       </div>
     </article>

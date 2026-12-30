@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Steel Section Tables and Weight Calculator | Steel Converter</title>
-  <meta name="description" content="Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.">
+  <title>Steel weight calculator and IPE beam tables in kg/m</title>
+  <meta name="description" content="Look up IPE beam dimensions and weight per metre. Enter kg/m, length and quantity to find the total weight and compare quotes per metre and per kilogram.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
   <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/tablice-profili-stalowych/">
   <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Steel Section Tables and Weight Calculator | Steel Converter">
-  <meta property="og:description" content="Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.">
+  <meta property="og:title" content="Steel weight calculator and IPE beam tables in kg/m">
+  <meta property="og:description" content="Look up IPE beam dimensions and weight per metre. Enter kg/m, length and quantity to find the total weight and compare quotes per metre and per kilogram.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-en.webp">
   <meta property="og:image:width" content="1456">
@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/kalkulator-ceny-stali.js?v=3" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
@@ -38,8 +39,8 @@
       {
         "@type": "WebPage",
         "url": "https://mvpstudio1983.github.io/Technolog/en/steel-section-tables/",
-        "name": "Steel section tables and weight calculator",
-        "description": "Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.",
+        "name": "Steel section weight calculator and IPE tables",
+        "description": "Look up IPE beam dimensions and weight per metre. Enter kg/m, length and quantity to find the total weight and compare quotes per metre and per kilogram.",
         "inLanguage": "en",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -117,8 +118,8 @@
             <li aria-current="page">Steel Converter</li>
           </ol>
         </nav>
-        <h1>Steel section tables and weight calculator</h1>
-        <p class="lead">Look up IPE beam dimensions and weight per metre. Calculate the weight of a steel section or a batch, and convert prices between cost per metre and per kilogram.</p>
+        <h1>Steel section weight calculator and IPE tables</h1>
+        <p class="lead">Look up IPE beam dimensions and weight per metre. Enter kg/m, length and quantity to find the total weight and compare quotes per metre and per kilogram.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9nqbpmndwgb2?hl=en-US&amp;cid=technolog-web-en-steel-converter">
             <img src="/Technolog/assets/microsoft-store.svg" width="40" height="40" alt="">
@@ -200,6 +201,13 @@
         <section id="example">
           <h2>Check an IPE 100 quote</h2>
           <p>Steel Converter calculates 8.104 kg/m from nominal IPE 100 geometry. You can compare that value with the supplier’s figure, then use the <a href="#weight-calculator">weight calculator</a> and <a href="#price-calculator">price converter</a> to quote a batch of cut lengths.</p>
+        </section>
+        <section class="workshop" id="ipe-100-quote" aria-labelledby="ipe-100-quote-heading">
+          <h2 id="ipe-100-quote-heading">Which quote costs less for ten IPE 100 beams?</h2>
+          <p>Take ten 6 m lengths at 8.104 kg/m. Supplier A quotes 80 per metre and supplier B quotes 10 per kilogram, both in the same currency.</p>
+          <dl><dt>Length and weight</dt><dd>10 × 6 m = 60 m<br>60 m × 8.104 kg/m = 486.24 kg</dd><dt>Quote A per metre</dt><dd>60 m × 80/m = 4 800</dd><dt>Quote B per kilogram</dt><dd>486.24 kg × 10/kg = 4 862.40</dd></dl>
+          <p>With the same tax and delivery terms, quote A saves 62.40. Check the full section designation and the unit weight used by both suppliers.</p>
+          <p><a href="/Technolog/en/steel-profile-cutting-optimization/">Plan cuts from 6 m bars</a></p>
         </section>
       </div>
     </article>

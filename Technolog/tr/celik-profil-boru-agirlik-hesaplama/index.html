@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Çelik profil ve boru ağırlık hesaplama | TECHNOLOG</title>
-  <meta name="description" content="Ölçüleri mm, uzunluğu metre olarak girin ve adet belirtin. Kare profil, dikdörtgen profil ve yuvarlak borunun metre ağırlığını (kg/m) ve toplam ağırlığını (kg) hesaplayın.">
+  <title>Kare, dikdörtgen ve yuvarlak çelik boru ağırlık hesabı</title>
+  <meta name="description" content="40×40×2 mm kutu profil kaç kg gelir? Dış ölçüleri ve et kalınlığını girerek metre ağırlığını ve partinin toplam ağırlığını hesaplayın.">
   <link rel="canonical" href="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/">
   <link rel="alternate" hreflang="pl" href="https://mvpstudio1983.github.io/Technolog/kalkulator-masy-profili-zamknietych/">
   <link rel="alternate" hreflang="en" href="https://mvpstudio1983.github.io/Technolog/en/steel-tube-weight-calculator/">
@@ -18,8 +18,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="TECHNOLOG">
-  <meta property="og:title" content="Çelik profil ve boru ağırlık hesaplama | TECHNOLOG">
-  <meta property="og:description" content="Ölçüleri mm, uzunluğu metre olarak girin ve adet belirtin. Kare profil, dikdörtgen profil ve yuvarlak borunun metre ağırlığını (kg/m) ve toplam ağırlığını (kg) hesaplayın.">
+  <meta property="og:title" content="Kare, dikdörtgen ve yuvarlak çelik boru ağırlık hesabı">
+  <meta property="og:description" content="40×40×2 mm kutu profil kaç kg gelir? Dış ölçüleri ve et kalınlığını girerek metre ağırlığını ve partinin toplam ağırlığını hesaplayın.">
   <meta property="og:url" content="https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/">
   <meta property="og:image" content="https://mvpstudio1983.github.io/Technolog/assets/screenshots/steel-converter-tr.webp">
   <meta property="og:image:width" content="1456">
@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <link rel="stylesheet" href="/Technolog/assets/tube-weight.css">
@@ -39,9 +40,9 @@
       {
         "@type": "WebApplication",
         "@id": "https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/#kalkulator",
-        "name": "Çelik profil ve boru ağırlık hesaplama",
+        "name": "Ölçülere göre çelik boru ve kutu profil ağırlık hesabı",
         "url": "https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/",
-        "description": "Ölçüleri mm, uzunluğu metre olarak girin ve adet belirtin. Kare profil, dikdörtgen profil ve yuvarlak borunun metre ağırlığını (kg/m) ve toplam ağırlığını (kg) hesaplayın.",
+        "description": "40×40×2 mm kutu profil kaç kg gelir? Dış ölçüleri ve et kalınlığını girerek metre ağırlığını ve partinin toplam ağırlığını hesaplayın.",
         "inLanguage": "tr",
         "isAccessibleForFree": true,
         "applicationCategory": "UtilitiesApplication",
@@ -65,7 +66,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Çelik profil ve boru ağırlık hesaplama",
+            "name": "Ölçülere göre çelik boru ve kutu profil ağırlık hesabı",
             "item": "https://mvpstudio1983.github.io/Technolog/tr/celik-profil-boru-agirlik-hesaplama/"
           }
         ]
@@ -123,8 +124,9 @@
           </ol>
         </nav>
 
-        <h1>Çelik profil ve boru ağırlık hesaplama</h1>
-        <p class="lead">Ölçüleri mm, uzunluğu metre olarak girin ve adet belirtin. Kare profil, dikdörtgen profil ve yuvarlak borunun metre ağırlığını (kg/m) ve toplam ağırlığını (kg) hesaplayın.</p>
+        <h1>Ölçülere göre çelik boru ve kutu profil ağırlık hesabı</h1>
+        <p class="lead">40×40×2 mm kutu profil kaç kg gelir? Dış ölçüleri ve et kalınlığını girerek metre ağırlığını ve partinin toplam ağırlığını hesaplayın.</p>
+        <p class="weight-help">Metre ağırlığını veya IPE kodunu biliyorsanız <a href="/Technolog/tr/celik-profil-tablolari/#weight-calculator">çelik profil ağırlık hesabı ve IPE tablosunu kullanın</a>. Bu sonuç yaklaşık kütleyi verir. Taşıma kapasitesi için ayrı bir statik hesap gerekir.</p>
       </header>
       <section class="price-calculator tube-tool" id="kalkulator" aria-labelledby="calc-title">
         <div>

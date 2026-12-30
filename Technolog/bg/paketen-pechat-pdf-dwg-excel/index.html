@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -142,13 +143,14 @@
             <li>Проверете ориентацията и печатната зона в предварителния преглед, след което изпратете една или всички опашки към устройствата в Windows.</li>
           </ol>
         </section>
-        <section id="example">
-          <h2>Разпределяне на документи A4 и голямоформатни чертежи</h2>
-          <p>Примерната папка съдържа два PDF файла, DWG чертеж и Excel таблица. Поставете PDF файловете в опашка за A4, таблицата в A3, а чертежа в опашката на плотера.</p>
-          <p>Създайте опашки според устройството и формата на хартията. Ако преместите чертеж в друга опашка, проверете ориентацията и мащаба в новия преглед преди печат на цялата папка.</p>
-          <ul>
-            <li><a href="/Technolog/assets/printhub-demo.zip" download>Изтеглете примерната папка (ZIP)</a></li>
-          </ul>
+        <section class="workshop" id="example" aria-labelledby="example-heading">
+          <h2 id="example-heading">Как да отпечатам пакетно PDF, DWG и Excel от една папка на различни принтери?</h2>
+          <p><a href="/Technolog/assets/printhub-demo.zip" download>Изтеглете папката с четирите документа (ZIP)</a></p>
+          <p>Разархивирайте файловете. Създайте опашки за A4 и A3, задайте принтер за съответния формат и добавете опашка за плотера. В опашката за A4 изберете добавяне на файлове, отворете папката с четирите документа и натиснете Ctrl+A. Преместете двата чертежа с мишката в съответните опашки. Отметнете всяка група след проверка.</p>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A4</strong><code>02-Karta-detalu-A4.pdf</code><code>04-Zestawienie-detali-A4.xlsx</code><span>Оставете тук картата на детайла и спецификацията. Проверете дали последната колона на Excel се вижда в прегледа.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>A3</strong><code>01-Blacha-montazowa-A3.pdf</code><span>Преместете тук чертежа на ламарината. Проверете ориентацията и четирите ъгъла на рамката.</span></label>
+          <label class="sheet-row"><input type="checkbox" autocomplete="off"><strong>Плотер</strong><code>03-Zestaw-blach-demo.dwg</code><span>Преместете DWG тук, изберете моделното пространство и проверете мащаба и зоната за печат в прегледа за плотера.</span></label>
+          <p><a href="/Technolog/bg/pechat-pdf-dwg-mashtab-1-1/">Направете пробен печат 1:1 на A4 преди целия пакет</a></p>
         </section>
         <section id="print-workflows" aria-labelledby="print-workflows-title">
           <h2 id="print-workflows-title">Сериен печат на техническа документация</h2>

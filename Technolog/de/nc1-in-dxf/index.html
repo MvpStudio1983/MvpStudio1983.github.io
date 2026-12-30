@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -145,9 +146,19 @@
           <h2>Einzelteil aus einer DWG-Zeichnung maßstäblich exportieren</h2>
           <p>Die Position 101 der Beispiel-DWG ist mit 120 × 70 mm gezeichnet. Die Bemaßung ergibt das Sollmaß 240 × 140 mm. Die DXF-Datei enthält vier Bohrungen und zwei Biegemarkierungen.</p>
           <p>Prüfen Sie nach dem Skalieren anhand einer Bemaßung ein zweites Maß in der DXF-Datei. Kontrollieren Sie außerdem die Lage der Bohrungen und ob vorhandene Biegelinien übernommen wurden.</p>
-          <ul>
-            <li><a href="/Technolog/assets/nc-steel-demo.zip" download>NC1- und DWG-Beispieldateien (ZIP)</a></li>
-          </ul>
+        </section>
+        <section class="workshop" id="nc1-check" aria-labelledby="nc1-check-heading">
+          <h2 id="nc1-check-heading">Wie prüfe ich die Maße nach der Umwandlung von NC1 in DXF?</h2>
+          <p><a href="/Technolog/assets/nc-steel-demo.zip" download>Drei NC1-Dateien und Zeichnungen herunterladen (ZIP)</a></p>
+          <p>Öffnen Sie die drei NC1-Dateien aus dem Archiv und exportieren Sie jedes Teil als DXF. Stellen Sie im CAD Millimeter ein und messen Sie Kontur und Lochmittenabstände in beiden Richtungen. Jedes S355-Blech hat vier Bohrungen Ø18 mm. Die Mittelpunkte liegen jeweils 25 mm von den benachbarten Kanten entfernt.</p>
+          <img src="/Technolog/assets/bl-101-nc1.svg" alt="BL-101 · 240 × 140 × 10 mm · 4 × Ø18 · 190 × 90 mm" style="display:block;width:100%;height:auto;max-width:32rem;margin:1.5rem auto" width="1200" height="840" loading="lazy" decoding="async">
+          <table class="drawing-data" aria-labelledby="nc1-check-heading"><thead><tr><th scope="col">Quelldatei</th><th scope="col">Blechmaße in mm</th><th scope="col">Lochabstand in mm</th></tr></thead><tbody>
+            <tr><th scope="row">BL-101.nc1</th><td>240 × 140 × 10</td><td>190 × 90</td></tr>
+            <tr><th scope="row">BL-102.nc1</th><td>180 × 120 × 8</td><td>130 × 70</td></tr>
+            <tr><th scope="row">BL-103.nc1</th><td>300 × 160 × 12</td><td>250 × 110</td></tr>
+          </tbody></table>
+          <p>Stimmt die Kontur, aber der Lochabstand weicht ab, aktivieren Sie den Mittelpunktfang. Prüfen Sie die Blechdicke in der NC1-Datei. Sie lässt sich aus der ebenen Kontur allein nicht ablesen.</p>
+          <p><a href="/Technolog/de/tekla-nc1-als-dxf/">DSTV-Dateien aus Tekla für die Konvertierung vorbereiten</a></p>
         </section>
       </div>
     </article>

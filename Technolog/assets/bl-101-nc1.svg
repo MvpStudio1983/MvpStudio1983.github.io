@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 600 420">
+  <title>BL-101.nc1 · 240 × 140 × 10 mm · 4 × Ø18</title>
+  <defs>
+    <g id="hole" stroke="#132735">
+      <circle r="18" stroke-width="2.5" fill="#fff"/>
+      <path d="M-25 0h50 M0-25v50" fill="none" stroke-width="1.5"/>
+    </g>
+    <marker id="arrow" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse">
+      <path d="M0 0 7 3.5 0 7Z" fill="#075e5a"/>
+    </marker>
+  </defs>
+  <rect x="60" y="70" width="480" height="280" fill="#eff8f7" stroke="#132735" stroke-width="3"/>
+  <g stroke="#609590" stroke-width="1.5" stroke-dasharray="10 5 2 5" fill="none">
+    <path d="M110 120H490V300H110Z"/>
+  </g>
+  <use href="#hole" x="110" y="120"/><use href="#hole" x="490" y="120"/>
+  <use href="#hole" x="110" y="300"/><use href="#hole" x="490" y="300"/>
+  <g fill="none" stroke="#075e5a" stroke-width="1.8">
+    <path d="M60 64V22 M540 64V22 M54 70H20 M54 350H20 M110 327V398 M490 327V398 M517 120H582 M517 300H582"/>
+    <g marker-start="url(#arrow)" marker-end="url(#arrow)">
+      <path d="M60 32H540"/><path d="M30 70V350"/><path d="M110 388H490"/><path d="M571 120V300"/>
+    </g>
+    <path d="M358 246H407L477 135" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="white">
+    <rect x="261" y="14" width="78" height="36"/><rect x="261" y="370" width="78" height="36"/>
+    <rect x="12" y="171" width="36" height="78"/><rect x="553" y="178" width="36" height="64"/>
+  </g>
+  <g text-anchor="middle" fill="#075e5a" font-family="Arial,sans-serif" font-weight="bold" font-size="30">
+    <text x="300" y="42">240</text><text x="300" y="398">190</text>
+    <text transform="translate(40 210) rotate(-90)">140</text>
+    <text transform="translate(581 210) rotate(-90)">90</text>
+    <text x="300" y="190" font-size="34" fill="#132735">BL-101 · S355</text>
+    <text x="300" y="254">4 × Ø18</text>
+    <text x="300" y="220" font-size="24" font-weight="normal" fill="#465e6a">240 × 140 × 10 mm</text>
+  </g>
+</svg>

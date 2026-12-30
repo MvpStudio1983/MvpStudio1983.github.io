@@ -28,6 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/Technolog/assets/technolog.png" type="image/png">
   <link rel="stylesheet" href="/Technolog/styles.css?v=13">
+  <link rel="stylesheet" href="/Technolog/assets/workshop.css?v=1">
   <script src="/Technolog/assets/language-suggestion.js?v=1" defer></script>
   <script src="/Technolog/assets/price-window.js" defer></script>
   <script type="application/ld+json">
@@ -160,6 +161,12 @@
           </ul>
           <p>Con la segunda opción compras 13,83 kg menos de acero. En ambos casos puedes guardar los retales aprovechables en el inventario de ProfileCUT.</p>
           <p><a href="/Technolog/es/calculadora-numero-de-barras/#kalkulator">Comparar cortes con otras longitudes</a> · <a href="/Technolog/es/calculadora-peso-tubos-acero/">Peso de tubos según sus medidas</a></p>
+        </section>
+        <section class="workshop" id="offcut-test" aria-labelledby="offcut-test-heading">
+          <h2 id="offcut-test-heading">¿Se puede aprovechar un retal y conservar entera una barra de 6 m?</h2>
+          <p><a href="/Technolog/assets/profilecut-demo.zip" download>Descargar dos proyectos de ProfileCUT (ZIP)</a></p>
+          <ol><li>Abre <code>Jedna-resztka-demo.json</code> del paquete. Para la pieza P-01 de 1250 mm, desactiva la selección automática de longitudes comerciales y el inventario compartido de retales. El primer plan utiliza la barra de 6000 mm.</li><li>En una base de pruebas SQLite independiente, añade un retal de 1800 mm de RHS 40×20×2, S355J2. Activa el inventario compartido y la prioridad de retales y vuelve a calcular el despiece.</li><li>Revisa el origen del material en el plano de corte. Con un ancho de corte de 2 mm y un recorte de 5 mm por extremo basta el retal. Si sigue seleccionada la barra de 6 m, compara la referencia del perfil y la calidad del acero de ambas entradas.</li></ol>
+          <p><a href="/Technolog/es/impresion-por-lotes-pdf-dwg-excel/#example">Repartir planos y listas de piezas entre varias impresoras</a></p>
         </section>
       </div>
     </article>
