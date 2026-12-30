@@ -56,6 +56,14 @@ function play(language) {
   return app + '&hl=' + language;
 }
 
+function campaign(language, topic, placement) {
+  const url = new URL(play(language));
+  url.searchParams.set('utm_source', 'sciemniacz_web');
+  url.searchParams.set('utm_campaign', topic + '_' + language);
+  url.searchParams.set('utm_content', placement);
+  return escape(url.href);
+}
+
 function jsonLd(data) {
   return '<script type="application/ld+json">' + JSON.stringify({
     '@context': 'https://schema.org', ...data,
@@ -79,6 +87,7 @@ function metadata(language, topic) {
     '<meta property="og:url" content="' + url + '">',
     '<meta property="og:image" content="' + origin + imageFor(language) + '">',
     '<meta name="twitter:card" content="summary_large_image">',
+    ...(['home', 'roles', 'words'].includes(topic) ? ['<link rel="stylesheet" href="' + base + 'film.css">'] : []),
   ].join('\n');
 }
 
@@ -96,12 +105,31 @@ function navigation(language, topic) {
   const { nav, pages } = languages[language];
   const targets = topic === 'home' ? topics.slice(1) : related[topic];
   return [
+    ...(['home', 'roles', 'words'].includes(topic) ? [videoChallenge(language, topic)] : []),
     '<section class="section section-alt" id="guides" aria-labelledby="guides-heading">',
     '  <div class="wrap">',
     '    <h2 id="guides-heading">' + escape(topic === 'home' ? nav.guides : nav.related) + '</h2>',
     '    <ul class="guide-links">',
     ...targets.map(target => '      <li>' + topicLink(language, target, pages[target][3]) + '</li>'),
     '    </ul>',
+    '  </div>',
+    '</section>',
+  ].join('\n');
+}
+
+function videoChallenge(language, topic) {
+  const { promotion: copy } = languages[language];
+  const [title, prompt, show, solution] = copy.film;
+  const media = base + 'assets/quiz-' + language;
+  return [
+    '<section class="video-quiz wrap" aria-labelledby="video-title">',
+    '  <video controls playsinline preload="none" width="270" height="480" aria-labelledby="video-title" poster="' + media + '.jpg" src="' + media + '.mp4"></video>',
+    '  <div>',
+    '    <h2 id="video-title">' + escape(title) + '</h2>',
+    '    <p>' + escape(prompt) + '</p>',
+    '    <details><summary>' + escape(show) + '</summary><p>' + escape(solution) + '</p></details>',
+    '    <div class="actions"><a class="button button-primary" href="' + campaign(language, topic, 'video') + '">' + escape(copy.get) + '</a>',
+    '      <a class="button button-secondary" href="' + route(language, 'roles') + '#quiz">' + escape(copy.quiz) + '</a></div>',
     '  </div>',
     '</section>',
   ].join('\n');
@@ -136,6 +164,62 @@ function wordTables(groups, labels) {
   ].join('\n')).join('\n');
 }
 
+function wordPicker(language) {
+  const { promotion: copy, nav, wordLists } = languages[language];
+  return [
+    '<section class="try-game picker" hidden aria-labelledby="picker-heading">',
+    '  <h2 id="picker-heading">' + escape(copy.generator) + '</h2>',
+    '  <label for="category">' + escape(copy.category) + '</label>',
+    '  <select id="category">',
+    '    <option value="all">' + escape(copy.any) + '</option>',
+    ...wordLists.map(([category], index) => '    <option value="' + index + '">' + escape(category) + '</option>'),
+    '  </select>',
+    '  <div class="draw" aria-live="polite" aria-atomic="true">',
+    '    <span>' + escape(nav.wordList.hint) + '</span><strong id="draw-hint"></strong>',
+    '    <div id="secret" hidden><span>' + escape(nav.wordList.word) + '</span><strong id="draw-word"></strong></div>',
+    '  </div>',
+    '  <div class="controls">',
+    '    <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="' + escape(copy.hide) + '">' + escape(copy.reveal) + '</button>',
+    '    <button class="button button-secondary" id="draw">' + escape(copy.another) + '</button>',
+    '  </div>',
+    '</section>',
+  ].join('\n');
+}
+
+function challenge(language) {
+  const { promotion: copy } = languages[language];
+  const rounds = JSON.stringify(copy.rounds).replaceAll('<', '\\u003c');
+  return [
+    '<section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">',
+    '  <h2 id="quiz-heading">' + escape(copy.quiz) + '</h2>',
+    '  <p>' + escape(copy.instructions) + '</p>',
+    '  <div class="suspects">',
+    ...copy.players.map((name, i) => '    <button class="suspect" type="button"><img width="56" height="56" alt="" src="' +
+      base + 'assets/player-' + i + '.png"><span><strong>' + escape(name) + '</strong><span class="clues"></span></span></button>'),
+    '  </div>',
+    '  <p class="verdict" aria-live="polite" data-right="' + escape(copy.correct) + '" data-wrong="' + escape(copy.miss) + '"></p>',
+    '  <a hidden class="play-round" href="' + campaign(language, 'roles', 'answer') + '">' + escape(copy.play) + ' · Google Play</a>',
+    '  <div class="controls">',
+    '    <button class="button gold" id="next-round" hidden>' + escape(copy.next) + '</button>',
+    '    <button class="copy-link" data-copied="' + escape(copy.copied) + '">' + escape(copy.copy) + '</button>',
+    '  </div>',
+    '  <input type="text" readonly hidden aria-label="' + escape(copy.copy) + '">',
+    '  <script type="application/json" id="rounds">' + rounds + '</script>',
+    '</section>',
+  ].join('\n');
+}
+
+function gameInvite(language, topic) {
+  const { promotion: copy } = languages[language];
+  return [
+    '<aside class="game-invite wrap">',
+    '  <img src="' + base + 'assets/app-icon.png" alt="" width="76" height="76" loading="lazy">',
+    '  <div><h2>' + escape(copy.invite) + '</h2><p>' + escape(copy.pitch) + '</p></div>',
+    '  <a class="button button-primary" href="' + campaign(language, topic, 'invite') + '">' + escape(copy.get) + '</a>',
+    '</aside>',
+  ].join('\n');
+}
+
 function replaceMarked(html, name, content, indent) {
   const pattern = new RegExp('^ *<!-- SEO ' + name + ' -->[\\s\\S]*?<!-- /SEO ' + name + ' -->', 'm');
   const block = ['<!-- SEO ' + name + ' -->', content, '<!-- /SEO ' + name + ' -->'].join('\n');
@@ -163,13 +247,12 @@ function existingPage(path, language, topic) {
 }
 
 function generatedPage(language, topic) {
-  const { name, nav, pages, wordLists, image } = languages[language];
+  const { name, nav, pages, wordLists, image, promotion } = languages[language];
   const [, title, description, heading, ...sections] = pages[topic];
   const home = topic === 'home';
   const showWordList = topic === 'words' && Boolean(wordLists);
+  const interactive = showWordList || topic === 'roles';
   const wordsNav = nav.wordList;
-  const homeGuide = wordLists ? 'roles' : 'rules';
-  const homeGuideLabel = wordLists ? pages.roles[3] : nav.rules;
   const imageSize = image?.size ?? 900;
   const homeUrl = canonical(language, 'home');
   const url = canonical(language, topic);
@@ -209,6 +292,7 @@ function generatedPage(language, topic) {
     indentLines(metadata(language, topic), '  '),
     '  ' + favicon,
     '  <link rel="stylesheet" href="' + base + 'styles.css?v=seo-20261208">',
+    interactive ? '  <link rel="stylesheet" href="' + base + 'play.css">\n  <script defer src="' + base + 'play.js"></script>' : '',
     '  ' + (home ? jsonLd(application) : jsonLd(article) + '\n  ' + jsonLd(breadcrumbs)),
     '</head>',
     '<body>',
@@ -216,27 +300,32 @@ function generatedPage(language, topic) {
     '  <header class="site-header">',
     '    <nav class="wrap nav" aria-label="' + escape(nav.main) + '">',
     '      <a class="brand" href="' + route(language, 'home') + '" aria-label="' + escape(nav.home) + '"><img class="brand-icon" src="' + base + 'assets/app-icon.png" width="44" height="44" alt=""><span>' + escape(name) + '</span></a>',
-    '      <div class="nav-links">' + topicLink(language, 'rules', nav.rules) + ' <a href="' + route(language, 'home') + '#guides">' + escape(nav.guides) + '</a> <a class="nav-download" href="' + escape(play(language)) + '">' + escape(nav.download) + '</a></div>',
+    '      <div class="nav-links">' + topicLink(language, 'rules', nav.rules) + ' <a href="' + route(language, 'home') + '#guides">' + escape(nav.guides) + '</a> <a class="nav-download" href="' + (interactive ? campaign(language, topic, 'nav') : escape(play(language))) + '">' + escape(nav.download) + '</a></div>',
     '    </nav>',
     '  </header>',
     '  <main id="main">',
     home ? '' : '    <nav class="wrap breadcrumbs" aria-label="' + escape(nav.breadcrumbs) + '">' + topicLink(language, 'home', nav.home) + ' / <span aria-current="page">' + escape(heading) + '</span></nav>',
     '    <section class="page-hero">',
-    '      <div class="wrap' + (home ? ' hero-grid' : '') + '">',
+    '      <div class="wrap' + (home ? ' hero-grid' : interactive ? ' play-grid' : '') + '">',
     '        <div>',
     '          <h1>' + escape(heading) + '</h1>',
     '          <p class="lead">' + escape(description) + '</p>',
-    '          <div class="actions"><a class="button button-primary" href="' + escape(play(language)) + '">Google Play</a>' +
-      (home ? ' <a class="button button-secondary" href="' + route(language, homeGuide) + '">' + escape(homeGuideLabel) + '</a>' : '') +
-      (showWordList ? ' <a class="button button-secondary" href="#' + escape(wordsNav.id) + '">' + escape(wordsNav.jump) + '</a>' : '') + '</div>',
+    '          <div class="actions">' +
+      (interactive ? '' : '<a class="button button-primary" href="' + escape(play(language)) + '">Google Play</a>') +
+      (home ? ' <a class="button button-secondary" href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a>' : '') +
+      (showWordList ? '<a href="#' + escape(wordsNav.id) + '">' + escape(wordsNav.jump) + '</a> <a href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a>' : '') +
+      (topic === 'roles' ? topicLink(language, 'words', promotion.tools) + ' ' + topicLink(language, 'rules', nav.rules) : '') + '</div>',
     '        </div>',
+    interactive ? indentLines(showWordList ? wordPicker(language) : challenge(language), '        ') : '',
     home ? '        <figure class="photo-frame square-frame"><img src="' + imageFor(language) + '" width="' + imageSize +
       '" height="' + imageSize + '" alt="' + escape(nav.image) + '"></figure>' : '',
     '      </div>',
     '    </section>',
+    interactive ? indentLines(gameInvite(language, topic), '    ') : '',
     '    <article class="section section-alt"><div class="wrap prose">',
     showWordList ? '      <h2 class="word-list-heading" id="' + escape(wordsNav.id) + '">' + escape(wordsNav.title) +
       '</h2>\n' + wordTables(wordLists, wordsNav) : '',
+    showWordList ? '      <p class="after-list"><a href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a> · <a href="' + campaign(language, topic, 'list') + '">' + escape(promotion.get) + '</a></p>' : '',
     sectionList,
     '    </div></article>',
     indentLines(navigation(language, topic), '    '),
