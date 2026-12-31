@@ -70,6 +70,7 @@ export default {
       "Voir la réponse",
       "Nina bluffait. Le mot secret était « aéroport », mais elle pensait à une gare.",
     ],
+    guess: "Choisissez une catégorie et devinez le mot secret à partir d’un seul indice. Révélez la réponse ou tirez un nouvel indice.",
     generator: "Générateur de mots",
     category: "Catégorie",
     any: "Toutes les catégories",

@@ -23,10 +23,10 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
-  <link rel="stylesheet" href="/Sciemniacz/play.css">
-  <script defer src="/Sciemniacz/play.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Parole per il gioco dell’impostore","description":"Scegli una categoria, leggi l’indizio e prova a indovinare la parola segreta. Usa il generatore o sfoglia le 64 parole facili e difficili.","inLanguage":"it","mainEntityOfPage":"https://mvpstudio1983.github.io/Sciemniacz/it/parole-per-il-gioco-dell-impostore/","image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","author":{"@type":"Organization","name":"MvpStudio1983","url":"https://mvpstudio1983.github.io/Sciemniacz/it/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chi finge?","item":"https://mvpstudio1983.github.io/Sciemniacz/it/"},{"@type":"ListItem","position":2,"name":"Parole per il gioco dell’impostore","item":"https://mvpstudio1983.github.io/Sciemniacz/it/parole-per-il-gioco-dell-impostore/"}]}</script>
 </head>
@@ -47,7 +47,7 @@
           <p class="lead">Scegli una categoria, leggi l’indizio e prova a indovinare la parola segreta. Usa il generatore o sfoglia le 64 parole facili e difficili.</p>
           <div class="actions"><a href="#elenco-parole">Vai alle parole</a> <a href="/Sciemniacz/it/gioco-dell-impostore/#quiz">Scopri chi bluffa</a></div>
         </div>
-        <section class="try-game picker" hidden aria-labelledby="picker-heading">
+        <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
           <h2 id="picker-heading">Generatore di parole</h2>
           <label for="category">Categoria</label>
           <select id="category">

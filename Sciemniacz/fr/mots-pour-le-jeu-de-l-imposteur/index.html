@@ -23,10 +23,10 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
-  <link rel="stylesheet" href="/Sciemniacz/play.css">
-  <script defer src="/Sciemniacz/play.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Mots pour le jeu de l’imposteur","description":"Tirez un indice au hasard et devinez le mot secret. Retrouvez 64 mots faciles ou difficiles pour jouer à l’imposteur, répartis en huit catégories.","inLanguage":"fr","mainEntityOfPage":"https://mvpstudio1983.github.io/Sciemniacz/fr/mots-pour-le-jeu-de-l-imposteur/","image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","author":{"@type":"Organization","name":"MvpStudio1983","url":"https://mvpstudio1983.github.io/Sciemniacz/fr/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Qui fait semblant ?","item":"https://mvpstudio1983.github.io/Sciemniacz/fr/"},{"@type":"ListItem","position":2,"name":"Mots pour le jeu de l’imposteur","item":"https://mvpstudio1983.github.io/Sciemniacz/fr/mots-pour-le-jeu-de-l-imposteur/"}]}</script>
 </head>
@@ -47,7 +47,7 @@
           <p class="lead">Tirez un indice au hasard et devinez le mot secret. Retrouvez 64 mots faciles ou difficiles pour jouer à l’imposteur, répartis en huit catégories.</p>
           <div class="actions"><a href="#liste-de-mots">Voir la liste de mots</a> <a href="/Sciemniacz/fr/jeu-de-l-imposteur/#quiz">Démasquez l’imposteur</a></div>
         </div>
-        <section class="try-game picker" hidden aria-labelledby="picker-heading">
+        <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
           <h2 id="picker-heading">Générateur de mots</h2>
           <label for="category">Catégorie</label>
           <select id="category">

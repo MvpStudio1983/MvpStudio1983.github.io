@@ -70,6 +70,7 @@ export default {
       "Antwort anzeigen",
       "Nina hat geblufft. Das geheime Wort war „Flughafen“, aber sie dachte an einen Bahnhof.",
     ],
+    guess: "Wähle eine Kategorie und errate das Geheimwort mit nur einem Hinweis. Decke die Lösung auf oder zieh einen neuen Hinweis.",
     generator: "Zufallsgenerator",
     category: "Kategorie",
     any: "Alle Kategorien",

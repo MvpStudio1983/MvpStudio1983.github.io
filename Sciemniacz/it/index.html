@@ -23,6 +23,8 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chi finge?","alternateName":"Ściemniacz","url":"https://mvpstudio1983.github.io/Sciemniacz/it/","description":"Una parola segreta, ruoli nascosti e due giri di indizi. Giocate da 3 a 12 sullo stesso telefono o tablet Android.","operatingSystem":"Android 8.0+","applicationCategory":"GameApplication","inLanguage":["pl","en","de","fr","es","it"],"image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","offers":{"@type":"Offer","price":0},"installUrl":"https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&hl=it"}</script>
@@ -41,11 +43,56 @@
         <div>
           <h1>Chi finge? Il gioco di gruppo</h1>
           <p class="lead">Una parola segreta, ruoli nascosti e due giri di indizi. Giocate da 3 a 12 sullo stesso telefono o tablet Android.</p>
-          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=it">Google Play</a> <a class="button button-secondary" href="/Sciemniacz/it/gioco-dell-impostore/#quiz">Scopri chi bluffa</a></div>
+          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=it">Google Play</a> <a class="button button-secondary" href="#quiz">Scopri chi bluffa</a> <a class="button button-secondary" href="#generator">Generatore di parole</a></div>
         </div>
         <figure class="photo-frame square-frame"><img src="/Sciemniacz/assets/app-icon.png" width="512" height="512" alt="Icona di Chi finge? con una maschera"></figure>
       </div>
     </section>
+    <div class="wrap home-games">
+      <section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">
+        <div class="round-heading"><h2 id="quiz-heading">Scopri chi bluffa</h2><span class="round-count"></span></div>
+        <p>Ogni persona ha detto due parole. Chi ha ricevuto solo un indizio e ha dovuto improvvisare?</p>
+        <div class="suspects">
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-0.png"><span><strong>Mia</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-1.png"><span><strong>Leo</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-2.png"><span><strong>Nina</strong><span class="clues"></span></span></button>
+        </div>
+        <p class="verdict" aria-live="polite" data-right="Hai indovinato!" data-wrong="Riprova!"></p>
+        <a hidden class="play-round" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=it&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_it&amp;utm_content=answer">Gioca a Chi finge? · Google Play</a>
+        <div class="controls">
+          <button class="button gold" id="next-round" hidden>Prossima sfida</button>
+          <button class="copy-link" data-copied="Link copiato">Copia il link della sfida</button>
+        </div>
+        <input type="text" readonly hidden aria-label="Copia il link della sfida">
+        <script type="application/json" id="rounds">[{"clues":["Popcorn · trailer","Sipario · applausi","Schermo · proiezione"],"answer":1,"explanation":"Leo ha bluffato. La parola era «cinema». L’indizio «spettacolo» gli ha fatto pensare al teatro."},{"clues":["Cuscino · lenzuola","Tenda · cerniera","Campeggio · calore"],"answer":0,"explanation":"Mia ha bluffato. La parola era «sacco a pelo». L’indizio «riposo» le ha fatto pensare a un letto."},{"clues":["Onde · tavola","Cera · equilibrio","Neve · pista"],"answer":2,"explanation":"Nina ha bluffato. La parola era «surf». L’indizio «tavola» le ha fatto pensare allo snowboard."}]</script>
+      </section>
+      <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
+        <h2 id="picker-heading">Generatore di parole</h2>
+        <p>Scegli una categoria e prova a indovinare la parola segreta con un solo indizio. Scopri la risposta o estrai un altro indizio.</p>
+        <label for="category">Categoria</label>
+        <select id="category">
+          <option value="all">Tutte le categorie</option>
+          <option value="0">Cibi e bevande</option>
+          <option value="1">Luoghi</option>
+          <option value="2">Animali</option>
+          <option value="3">Oggetti di uso quotidiano</option>
+          <option value="4">Viaggi e natura</option>
+          <option value="5">Arte e passatempi</option>
+          <option value="6">Parole facili</option>
+          <option value="7">Parole difficili</option>
+        </select>
+        <div class="draw" aria-live="polite" aria-atomic="true">
+          <span>Indizio per l’impostore</span><strong id="draw-hint"></strong>
+          <div id="secret" hidden><span>Parola segreta</span><strong id="draw-word"></strong></div>
+        </div>
+        <div class="controls">
+          <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="Nascondi la parola">Mostra la parola</button>
+          <button class="button button-secondary" id="draw">Estrai un altro indizio</button>
+        </div>
+        <a class="all-words" href="/Sciemniacz/it/parole-per-il-gioco-dell-impostore/#elenco-parole">64 parole segrete con indizi →</a>
+        <script type="application/json" id="word-groups">[[["Risotto","Brodo"],["Ravioli","Ripieno"],["Tiramisù","Caffè"],["Focaccia","Olio"],["Ramen","Ciotola"],["Limonata","Caraffa"],["Biscotto","Briciole"],["Cappuccino","Schiuma"]],[["Biblioteca","Prestito"],["Stazione","Binario"],["Panificio","Forno"],["Faro","Costa"],["Osservatorio","Cupola"],["Teatro","Sipario"],["Mercato","Bancarella"],["Serra","Vetro"]],[["Polpo","Mimetismo"],["Gufo","Notte"],["Castoro","Ramo"],["Riccio","Spine"],["Rondine","Migrazione"],["Pavone","Ventaglio"],["Lucciola","Bagliore"],["Scoiattolo","Scorta"]],[["Lucchetto","Chiave"],["Torcia","Pila"],["Scolapasta","Fori"],["Ombrello","Manico"],["Sveglia","Mattina"],["Forbici","Lama"],["Mestolo","Pentola"],["Temperamatite","Trucioli"]],[["Traghetto","Rampa"],["Cartolina","Francobollo"],["Bussola","Nord"],["Funivia","Cabina"],["Binocolo","Distanza"],["Falò","Calore"],["Zaino","Spallacci"],["Rifugio","Sentiero"]],[["Acquerello","Pennello"],["Fumetto","Vignetta"],["Chitarra","Corde"],["Cruciverba","Caselle"],["Coro","Voci"],["Mosaico","Tessere"],["Scacchi","Torre"],["Origami","Piega"]],[["Pizza","Cartone"],["Cinema","Biglietto"],["Spiaggia","Asciugamano"],["Bicicletta","Catena"],["Pioggia","Pozzanghera"],["Gatto","Baffi"],["Armadio","Gruccia"],["Gelato","Cono"]],[["Clessidra","Sabbia"],["Diapason","Vibrazione"],["Contagocce","Dose"],["Periscopio","Specchio"],["Vetrata","Luce"],["Mulinello","Lenza"],["Telaio","Filo"],["Rebus","Disegno"]]]</script>
+      </section>
+    </div>
     <article class="section section-alt"><div class="wrap prose">
       <h2>Chi conosce davvero la parola?</h2>
       <p>La maggior parte delle persone legge la stessa parola. Chi finge riceve di solito un indizio collegato. Tutti propongono due associazioni, poi si vota.</p>
@@ -61,7 +108,7 @@
         <p>Mia dice «bagagli» e «imbarco», Leo dice «decollo» e «atterraggio», Nina dice «binario» e «rotaie». Chi ha ricevuto solo un indizio?</p>
         <details><summary>Scopri la risposta</summary><p>Nina ha bluffato. La parola segreta era «aeroporto», ma lei pensava a una stazione ferroviaria.</p></details>
         <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=it&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_it&amp;utm_content=video">Scarica da Google Play</a>
-          <a class="button button-secondary" href="/Sciemniacz/it/gioco-dell-impostore/#quiz">Scopri chi bluffa</a></div>
+          <a class="button button-secondary" href="#quiz">Scopri chi bluffa</a></div>
       </div>
     </section>
     <section class="section section-alt" id="guides" aria-labelledby="guides-heading">

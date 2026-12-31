@@ -23,6 +23,8 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Wer täuscht?","alternateName":"Ściemniacz","url":"https://mvpstudio1983.github.io/Sciemniacz/de/","description":"Ein Partyspiel mit verdeckten Rollen, einem Geheimwort und einer Abstimmung. Spielt zu dritt bis zu zwölft auf einem Android-Handy oder Tablet.","operatingSystem":"Android 8.0+","applicationCategory":"GameApplication","inLanguage":["pl","en","de","fr","es","it"],"image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","offers":{"@type":"Offer","price":0},"installUrl":"https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&hl=de"}</script>
@@ -41,11 +43,56 @@
         <div>
           <h1>Wer täuscht?</h1>
           <p class="lead">Ein Partyspiel mit verdeckten Rollen, einem Geheimwort und einer Abstimmung. Spielt zu dritt bis zu zwölft auf einem Android-Handy oder Tablet.</p>
-          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=de">Google Play</a> <a class="button button-secondary" href="/Sciemniacz/de/impostor-spiel/#quiz">Wer ist der Impostor?</a></div>
+          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=de">Google Play</a> <a class="button button-secondary" href="#quiz">Wer ist der Impostor?</a> <a class="button button-secondary" href="#generator">Zufallsgenerator</a></div>
         </div>
         <figure class="photo-frame square-frame"><img src="/Sciemniacz/assets/app-icon.png" width="512" height="512" alt="Maske auf dem App-Symbol von „Wer täuscht?“"></figure>
       </div>
     </section>
+    <div class="wrap home-games">
+      <section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">
+        <div class="round-heading"><h2 id="quiz-heading">Wer ist der Impostor?</h2><span class="round-count"></span></div>
+        <p>Alle haben zwei Begriffe genannt. Wer hat nur einen Hinweis bekommen und musste bluffen?</p>
+        <div class="suspects">
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-0.png"><span><strong>Mia</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-1.png"><span><strong>Leo</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-2.png"><span><strong>Nina</strong><span class="clues"></span></span></button>
+        </div>
+        <p class="verdict" aria-live="polite" data-right="Richtig geraten!" data-wrong="Knapp daneben!"></p>
+        <a hidden class="play-round" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=de&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_de&amp;utm_content=answer">„Wer täuscht?“ spielen · Google Play</a>
+        <div class="controls">
+          <button class="button gold" id="next-round" hidden>Nächstes Rätsel</button>
+          <button class="copy-link" data-copied="Link kopiert">Link zum Rätsel kopieren</button>
+        </div>
+        <input type="text" readonly hidden aria-label="Link zum Rätsel kopieren">
+        <script type="application/json" id="rounds">[{"clues":["Popcorn · Trailer","Vorhang · Applaus","Leinwand · Vorstellung"],"answer":1,"explanation":"Leo hat geblufft. Das Wort war „Kino“. Beim Hinweis „Aufführung“ hat er ans Theater gedacht."},{"clues":["Kissen · Bettdecke","Zelt · Reißverschluss","Camping · Wärme"],"answer":0,"explanation":"Mia hat geblufft. Das Wort war „Schlafsack“. Beim Hinweis „Übernachtung“ hat sie an ein Bett gedacht."},{"clues":["Wellen · Brett","Wachs · Gleichgewicht","Schnee · Piste"],"answer":2,"explanation":"Nina hat geblufft. Das Wort war „Wellenreiten“. Der Hinweis „Brett“ hat sie ans Snowboarden erinnert."}]</script>
+      </section>
+      <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
+        <h2 id="picker-heading">Zufallsgenerator</h2>
+        <p>Wähle eine Kategorie und errate das Geheimwort mit nur einem Hinweis. Decke die Lösung auf oder zieh einen neuen Hinweis.</p>
+        <label for="category">Kategorie</label>
+        <select id="category">
+          <option value="all">Alle Kategorien</option>
+          <option value="0">Essen und Getränke</option>
+          <option value="1">Orte</option>
+          <option value="2">Tiere</option>
+          <option value="3">Gegenstände</option>
+          <option value="4">Reisen und Ausflüge</option>
+          <option value="5">Kunst und Hobbys</option>
+          <option value="6">Leichte Wörter</option>
+          <option value="7">Knifflige Wörter</option>
+        </select>
+        <div class="draw" aria-live="polite" aria-atomic="true">
+          <span>Hinweis für den Impostor</span><strong id="draw-hint"></strong>
+          <div id="secret" hidden><span>Geheimwort</span><strong id="draw-word"></strong></div>
+        </div>
+        <div class="controls">
+          <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="Wort verdecken">Wort aufdecken</button>
+          <button class="button button-secondary" id="draw">Nächster Hinweis</button>
+        </div>
+        <a class="all-words" href="/Sciemniacz/de/woerter-fuers-impostor-spiel/#wortliste">64 Geheimwörter mit Hinweisen →</a>
+        <script type="application/json" id="word-groups">[[["Apfelstrudel","Zimt"],["Brezel","Knoten"],["Spätzle","Teig"],["Kartoffelpuffer","Reibe"],["Milchreis","Topf"],["Rhabarberschorle","Sprudel"],["Gugelhupf","Backform"],["Kräuterquark","Schnittlauch"]],[["Bücherei","Ausleihe"],["Bahnhof","Gleis"],["Gewächshaus","Glas"],["Eislaufhalle","Kufen"],["Sternwarte","Kuppel"],["Flohmarkt","Handeln"],["Bäckerei","Ofen"],["Theater","Vorhang"]],[["Eichhörnchen","Vorrat"],["Biber","Ast"],["Fledermaus","Echo"],["Waschbär","Maske"],["Frosch","Teich"],["Waldkauz","Dämmerung"],["Seehund","Schnurrhaare"],["Glühwürmchen","Leuchten"]],[["Taschenlampe","Batterie"],["Sieb","Löcher"],["Maßband","Zentimeter"],["Korkenzieher","Spirale"],["Kleiderbügel","Haken"],["Wecker","Schlummern"],["Schlüsselbund","Ring"],["Dosenöffner","Blech"]],[["Schlafsack","Reißverschluss"],["Seilbahn","Gondel"],["Fähre","Rampe"],["Wanderkarte","Legende"],["Fernglas","Scharfstellen"],["Aussichtsturm","Horizont"],["Lagerfeuer","Glut"],["Postkarte","Briefmarke"]],[["Aquarell","Wasser"],["Töpferscheibe","Ton"],["Kreuzworträtsel","Kästchen"],["Marionette","Fäden"],["Comic","Sprechblase"],["Gitarre","Saiten"],["Kaleidoskop","Spiegel"],["Chor","Stimmen"]],[["Pizza","Karton"],["Kino","Eintrittskarte"],["Strand","Handtuch"],["Fahrrad","Kette"],["Regen","Pfütze"],["Katze","Schnurrhaare"],["Kleiderschrank","Bügel"],["Eis","Waffel"]],[["Sanduhr","Rieseln"],["Stimmgabel","Schwingung"],["Pipette","Dosierung"],["Periskop","Spiegel"],["Glasmalerei","Licht"],["Angelrolle","Schnur"],["Webstuhl","Faden"],["Bilderrätsel","Lösung"]]]</script>
+      </section>
+    </div>
     <article class="section section-alt"><div class="wrap prose">
       <h2>Ein Wort, das am Tisch geheim bleibt</h2>
       <p>Die meisten lesen dasselbe Geheimwort. Wer blufft, bekommt in der Regel einen passenden Hinweis. Alle nennen reihum zwei Hinweise und stimmen anschließend ab.</p>
@@ -61,7 +108,7 @@
         <p>Mia sagt „Gepäck“ und „Check-in“, Leo sagt „Start“ und „Landung“, Nina sagt „Bahnsteig“ und „Gleise“. Wer hat nur einen Hinweis bekommen?</p>
         <details><summary>Antwort anzeigen</summary><p>Nina hat geblufft. Das geheime Wort war „Flughafen“, aber sie dachte an einen Bahnhof.</p></details>
         <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=de&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_de&amp;utm_content=video">Bei Google Play herunterladen</a>
-          <a class="button button-secondary" href="/Sciemniacz/de/impostor-spiel/#quiz">Wer ist der Impostor?</a></div>
+          <a class="button button-secondary" href="#quiz">Wer ist der Impostor?</a></div>
       </div>
     </section>
     <section class="section section-alt" id="guides" aria-labelledby="guides-heading">

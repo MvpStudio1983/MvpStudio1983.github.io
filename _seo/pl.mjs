@@ -101,6 +101,7 @@ export default {
       "Sprawdź odpowiedź",
       "Nina blefowała. Hasło to „lotnisko”, a ona pomyślała o dworcu kolejowym.",
     ],
+    guess: "Wybierz kategorię i spróbuj odgadnąć hasło na podstawie jednej podpowiedzi. Odkryj odpowiedź albo losuj dalej.",
     generator: "Generator haseł",
     category: "Kategoria",
     any: "Wszystkie kategorie",

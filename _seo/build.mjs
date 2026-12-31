@@ -87,7 +87,11 @@ function metadata(language, topic) {
     '<meta property="og:url" content="' + url + '">',
     '<meta property="og:image" content="' + origin + imageFor(language) + '">',
     '<meta name="twitter:card" content="summary_large_image">',
-    ...(['home', 'roles', 'words'].includes(topic) ? ['<link rel="stylesheet" href="' + base + 'film.css">'] : []),
+    ...(['home', 'roles', 'words'].includes(topic) ? [
+      '<link rel="stylesheet" href="' + base + 'film.css">',
+      '<link rel="stylesheet" href="' + base + 'play.css?v=2">',
+      '<script defer src="' + base + 'play.js?v=2"></script>',
+    ] : []),
   ].join('\n');
 }
 
@@ -129,7 +133,7 @@ function videoChallenge(language, topic) {
     '    <p>' + escape(prompt) + '</p>',
     '    <details><summary>' + escape(show) + '</summary><p>' + escape(solution) + '</p></details>',
     '    <div class="actions"><a class="button button-primary" href="' + campaign(language, topic, 'video') + '">' + escape(copy.get) + '</a>',
-    '      <a class="button button-secondary" href="' + route(language, 'roles') + '#quiz">' + escape(copy.quiz) + '</a></div>',
+    '      <a class="button button-secondary" href="' + (topic === 'home' ? '' : route(language, 'roles')) + '#quiz">' + escape(copy.quiz) + '</a></div>',
     '  </div>',
     '</section>',
   ].join('\n');
@@ -164,11 +168,12 @@ function wordTables(groups, labels) {
   ].join('\n')).join('\n');
 }
 
-function wordPicker(language) {
+function wordPicker(language, home = false) {
   const { promotion: copy, nav, wordLists } = languages[language];
   return [
-    '<section class="try-game picker" hidden aria-labelledby="picker-heading">',
+    '<section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">',
     '  <h2 id="picker-heading">' + escape(copy.generator) + '</h2>',
+    ...(home ? ['  <p>' + escape(copy.guess) + '</p>'] : []),
     '  <label for="category">' + escape(copy.category) + '</label>',
     '  <select id="category">',
     '    <option value="all">' + escape(copy.any) + '</option>',
@@ -182,23 +187,28 @@ function wordPicker(language) {
     '    <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="' + escape(copy.hide) + '">' + escape(copy.reveal) + '</button>',
     '    <button class="button button-secondary" id="draw">' + escape(copy.another) + '</button>',
     '  </div>',
+    ...(home ? [
+      '  <a class="all-words" href="' + route(language, 'words') + '#' + nav.wordList.id + '">' + escape(nav.wordList.title) + ' →</a>',
+      '  <script type="application/json" id="word-groups">' +
+        JSON.stringify(wordLists.map(([, entries]) => entries)).replaceAll('<', '\\u003c') + '</script>',
+    ] : []),
     '</section>',
   ].join('\n');
 }
 
-function challenge(language) {
+function challenge(language, topic = 'roles') {
   const { promotion: copy } = languages[language];
   const rounds = JSON.stringify(copy.rounds).replaceAll('<', '\\u003c');
   return [
     '<section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">',
-    '  <h2 id="quiz-heading">' + escape(copy.quiz) + '</h2>',
+    '  <div class="round-heading"><h2 id="quiz-heading">' + escape(copy.quiz) + '</h2><span class="round-count"></span></div>',
     '  <p>' + escape(copy.instructions) + '</p>',
     '  <div class="suspects">',
     ...copy.players.map((name, i) => '    <button class="suspect" type="button"><img width="56" height="56" alt="" src="' +
       base + 'assets/player-' + i + '.png"><span><strong>' + escape(name) + '</strong><span class="clues"></span></span></button>'),
     '  </div>',
     '  <p class="verdict" aria-live="polite" data-right="' + escape(copy.correct) + '" data-wrong="' + escape(copy.miss) + '"></p>',
-    '  <a hidden class="play-round" href="' + campaign(language, 'roles', 'answer') + '">' + escape(copy.play) + ' · Google Play</a>',
+    '  <a hidden class="play-round" href="' + campaign(language, topic, 'answer') + '">' + escape(copy.play) + ' · Google Play</a>',
     '  <div class="controls">',
     '    <button class="button gold" id="next-round" hidden>' + escape(copy.next) + '</button>',
     '    <button class="copy-link" data-copied="' + escape(copy.copied) + '">' + escape(copy.copy) + '</button>',
@@ -206,6 +216,23 @@ function challenge(language) {
     '  <input type="text" readonly hidden aria-label="' + escape(copy.copy) + '">',
     '  <script type="application/json" id="rounds">' + rounds + '</script>',
     '</section>',
+  ].join('\n');
+}
+
+function homeButtons(language) {
+  const { promotion: copy } = languages[language];
+  return [
+    '<a class="button button-secondary" href="#quiz">' + escape(copy.quiz) + '</a>',
+    '<a class="button button-secondary" href="#generator">' + escape(copy.generator) + '</a>',
+  ].join(' ');
+}
+
+function homeGames(language) {
+  return [
+    '<div class="wrap home-games">',
+    indentLines(challenge(language, 'home'), '  '),
+    indentLines(wordPicker(language, true), '  '),
+    '</div>',
   ].join('\n');
 }
 
@@ -242,6 +269,10 @@ function existingPage(path, language, topic) {
       .replace('</footer>', '\n<!-- SEO languages --><!-- /SEO languages -->\n  </footer>');
   }
   html = replaceMarked(html, 'metadata', metadata(language, topic), '  ');
+  if (topic === 'home') {
+    html = replaceMarked(html, 'play-buttons', homeButtons(language), '            ');
+    html = replaceMarked(html, 'games', homeGames(language), '    ');
+  }
   html = replaceMarked(html, 'guides', navigation(language, topic), '    ');
   return replaceMarked(html, 'languages', languageNavigation(language, topic), '    ');
 }
@@ -292,7 +323,6 @@ function generatedPage(language, topic) {
     indentLines(metadata(language, topic), '  '),
     '  ' + favicon,
     '  <link rel="stylesheet" href="' + base + 'styles.css?v=seo-20261208">',
-    interactive ? '  <link rel="stylesheet" href="' + base + 'play.css">\n  <script defer src="' + base + 'play.js"></script>' : '',
     '  ' + (home ? jsonLd(application) : jsonLd(article) + '\n  ' + jsonLd(breadcrumbs)),
     '</head>',
     '<body>',
@@ -312,7 +342,7 @@ function generatedPage(language, topic) {
     '          <p class="lead">' + escape(description) + '</p>',
     '          <div class="actions">' +
       (interactive ? '' : '<a class="button button-primary" href="' + escape(play(language)) + '">Google Play</a>') +
-      (home ? ' <a class="button button-secondary" href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a>' : '') +
+      (home ? ' ' + homeButtons(language) : '') +
       (showWordList ? '<a href="#' + escape(wordsNav.id) + '">' + escape(wordsNav.jump) + '</a> <a href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a>' : '') +
       (topic === 'roles' ? topicLink(language, 'words', promotion.tools) + ' ' + topicLink(language, 'rules', nav.rules) : '') + '</div>',
     '        </div>',
@@ -321,6 +351,7 @@ function generatedPage(language, topic) {
       '" height="' + imageSize + '" alt="' + escape(nav.image) + '"></figure>' : '',
     '      </div>',
     '    </section>',
+    home ? indentLines(homeGames(language), '    ') : '',
     interactive ? indentLines(gameInvite(language, topic), '    ') : '',
     '    <article class="section section-alt"><div class="wrap prose">',
     showWordList ? '      <h2 class="word-list-heading" id="' + escape(wordsNav.id) + '">' + escape(wordsNav.title) +

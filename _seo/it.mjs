@@ -100,6 +100,7 @@ export default {
       "Scopri la risposta",
       "Nina ha bluffato. La parola segreta era «aeroporto», ma lei pensava a una stazione ferroviaria.",
     ],
+    guess: "Scegli una categoria e prova a indovinare la parola segreta con un solo indizio. Scopri la risposta o estrai un altro indizio.",
     generator: "Generatore di parole",
     category: "Categoria",
     any: "Tutte le categorie",

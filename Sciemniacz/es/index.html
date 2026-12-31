@@ -23,6 +23,8 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"¿Quién finge?","alternateName":"Ściemniacz","url":"https://mvpstudio1983.github.io/Sciemniacz/es/","description":"¿Quién finge? es un juego de fiesta para 3 a 12 personas. Compartan un teléfono o una tableta Android y descubran quién finge conocer la palabra secreta.","operatingSystem":"Android 8.0+","applicationCategory":"GameApplication","inLanguage":["pl","en","de","fr","es","it"],"image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","offers":{"@type":"Offer","price":0},"installUrl":"https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&hl=es"}</script>
@@ -41,11 +43,56 @@
         <div>
           <h1>¿Quién finge?</h1>
           <p class="lead">¿Quién finge? es un juego de fiesta para 3 a 12 personas. Compartan un teléfono o una tableta Android y descubran quién finge conocer la palabra secreta.</p>
-          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=es">Google Play</a> <a class="button button-secondary" href="/Sciemniacz/es/juego-del-impostor/#quiz">Descubre al impostor</a></div>
+          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=es">Google Play</a> <a class="button button-secondary" href="#quiz">Descubre al impostor</a> <a class="button button-secondary" href="#generator">Generador de palabras</a></div>
         </div>
         <figure class="photo-frame square-frame"><img src="/Sciemniacz/assets/app-icon.png" width="512" height="512" alt="Máscara del juego «¿Quién finge?»"></figure>
       </div>
     </section>
+    <div class="wrap home-games">
+      <section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">
+        <div class="round-heading"><h2 id="quiz-heading">Descubre al impostor</h2><span class="round-count"></span></div>
+        <p>Cada persona dijo dos palabras. ¿Quién recibió solo una pista y tuvo que improvisar?</p>
+        <div class="suspects">
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-0.png"><span><strong>Mia</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-1.png"><span><strong>Leo</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-2.png"><span><strong>Nina</strong><span class="clues"></span></span></button>
+        </div>
+        <p class="verdict" aria-live="polite" data-right="¡Acertaste!" data-wrong="¡Casi!"></p>
+        <a hidden class="play-round" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=es&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_es&amp;utm_content=answer">Jugar a ¿Quién finge? · Google Play</a>
+        <div class="controls">
+          <button class="button gold" id="next-round" hidden>Otro reto</button>
+          <button class="copy-link" data-copied="Enlace copiado">Copiar enlace del reto</button>
+        </div>
+        <input type="text" readonly hidden aria-label="Copiar enlace del reto">
+        <script type="application/json" id="rounds">[{"clues":["Palomitas · tráiler","Telón · aplausos","Pantalla · sesión"],"answer":1,"explanation":"Leo fingía. La palabra era «cine». La pista «espectáculo» le hizo pensar en el teatro."},{"clues":["Almohada · sábanas","Tienda · cremallera","Campamento · abrigo"],"answer":0,"explanation":"Mia fingía. La palabra era «saco de dormir». Al leer «descanso», pensó en una cama."},{"clues":["Olas · tabla","Cera · equilibrio","Nieve · pista"],"answer":2,"explanation":"Nina fingía. La palabra era «surf». La pista «tabla» le hizo pensar en el snowboard."}]</script>
+      </section>
+      <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
+        <h2 id="picker-heading">Generador de palabras</h2>
+        <p>Elige una categoría e intenta adivinar la palabra secreta con una sola pista. Descubre la respuesta o saca otra pista.</p>
+        <label for="category">Categoría</label>
+        <select id="category">
+          <option value="all">Todas las categorías</option>
+          <option value="0">Comida y bebidas</option>
+          <option value="1">Lugares</option>
+          <option value="2">Animales</option>
+          <option value="3">Objetos cotidianos</option>
+          <option value="4">Viajes y aire libre</option>
+          <option value="5">Arte y pasatiempos</option>
+          <option value="6">Palabras fáciles</option>
+          <option value="7">Palabras difíciles</option>
+        </select>
+        <div class="draw" aria-live="polite" aria-atomic="true">
+          <span>Pista para el impostor</span><strong id="draw-hint"></strong>
+          <div id="secret" hidden><span>Palabra secreta</span><strong id="draw-word"></strong></div>
+        </div>
+        <div class="controls">
+          <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="Ocultar la palabra">Ver la palabra</button>
+          <button class="button button-secondary" id="draw">Sacar otra pista</button>
+        </div>
+        <a class="all-words" href="/Sciemniacz/es/palabras-para-el-impostor/#lista-de-palabras">64 palabras secretas con pistas →</a>
+        <script type="application/json" id="word-groups">[[["Arepa","Maíz"],["Empanada","Relleno"],["Churro","Azúcar"],["Guacamole","Aguacate"],["Paella","Arroz"],["Tamal","Envoltura"],["Limonada","Jarra"],["Flan","Caramelo"]],[["Biblioteca","Préstamo"],["Aeropuerto","Embarque"],["Panadería","Horno"],["Faro","Costa"],["Museo","Sala"],["Zoológico","Hábitat"],["Estación de tren","Andén"],["Observatorio","Cúpula"]],[["Armadillo","Caparazón"],["Colibrí","Néctar"],["Castor","Rama"],["Pulpo","Camuflaje"],["Búho","Noche"],["Tortuga marina","Arena"],["Lagartija","Sol"],["Pingüino","Colonia"]],[["Candado","Llave"],["Linterna","Batería"],["Cinta métrica","Centímetros"],["Colador","Orificios"],["Paraguas","Mango"],["Brújula","Norte"],["Ventilador","Aspas"],["Sacapuntas","Viruta"]],[["Tienda de campaña","Estacas"],["Teleférico","Cable"],["Tarjeta postal","Sello"],["Cascada","Rocío"],["Excursión","Sendero"],["Mirador","Horizonte"],["Isla","Travesía"],["Maleta","Equipaje"]],[["Acuarela","Agua"],["Marioneta","Hilos"],["Crucigrama","Casillas"],["Rompecabezas","Borde"],["Guitarra","Cuerdas"],["Collage","Recortes"],["Alfarería","Arcilla"],["Cómic","Viñetas"]],[["Pizza","Caja"],["Cine","Entrada"],["Playa","Toalla"],["Bicicleta","Cadena"],["Lluvia","Charco"],["Gato","Bigotes"],["Armario","Percha"],["Helado","Cono"]],[["Reloj de arena","Tiempo"],["Diapasón","Vibración"],["Cuentagotas","Dosis"],["Periscopio","Espejo"],["Vitral","Luz"],["Carrete de pesca","Hilo"],["Telar","Tejido"],["Acertijo","Enigma"]]]</script>
+      </section>
+    </div>
     <article class="section section-alt"><div class="wrap prose">
       <h2>Un juego de palabras con roles ocultos</h2>
       <p>Quienes conocen la palabra secreta intentan dar pistas sin revelarla. El impostor recibe normalmente una pista relacionada y trata de pasar desapercibido.</p>
@@ -61,7 +108,7 @@
         <p>Mia dice «equipaje» y «embarque». Leo dice «despegue» y «aterrizaje». Nina dice «andén» y «vías». ¿Quién recibió solo una pista?</p>
         <details><summary>Ver la respuesta</summary><p>Nina fingía. La palabra secreta era «aeropuerto», pero ella pensó en una estación de tren.</p></details>
         <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=es&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_es&amp;utm_content=video">Descargar en Google Play</a>
-          <a class="button button-secondary" href="/Sciemniacz/es/juego-del-impostor/#quiz">Descubre al impostor</a></div>
+          <a class="button button-secondary" href="#quiz">Descubre al impostor</a></div>
       </div>
     </section>
     <section class="section section-alt" id="guides" aria-labelledby="guides-heading">

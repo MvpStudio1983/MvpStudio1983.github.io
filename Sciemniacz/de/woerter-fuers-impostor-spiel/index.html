@@ -23,10 +23,10 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
-  <link rel="stylesheet" href="/Sciemniacz/play.css">
-  <script defer src="/Sciemniacz/play.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wörter fürs Impostor-Spiel","description":"Wählt eine Kategorie und ratet das Geheimwort anhand eines Hinweises. Der Wortgenerator und die Liste bieten 64 leichte und knifflige Begriffe.","inLanguage":"de","mainEntityOfPage":"https://mvpstudio1983.github.io/Sciemniacz/de/woerter-fuers-impostor-spiel/","image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","author":{"@type":"Organization","name":"MvpStudio1983","url":"https://mvpstudio1983.github.io/Sciemniacz/de/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wer täuscht?","item":"https://mvpstudio1983.github.io/Sciemniacz/de/"},{"@type":"ListItem","position":2,"name":"Wörter fürs Impostor-Spiel","item":"https://mvpstudio1983.github.io/Sciemniacz/de/woerter-fuers-impostor-spiel/"}]}</script>
 </head>
@@ -47,7 +47,7 @@
           <p class="lead">Wählt eine Kategorie und ratet das Geheimwort anhand eines Hinweises. Der Wortgenerator und die Liste bieten 64 leichte und knifflige Begriffe.</p>
           <div class="actions"><a href="#wortliste">Zur Wortliste</a> <a href="/Sciemniacz/de/impostor-spiel/#quiz">Wer ist der Impostor?</a></div>
         </div>
-        <section class="try-game picker" hidden aria-labelledby="picker-heading">
+        <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
           <h2 id="picker-heading">Zufallsgenerator</h2>
           <label for="category">Kategorie</label>
           <select id="category">

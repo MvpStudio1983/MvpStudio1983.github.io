@@ -70,6 +70,7 @@ export default {
       "Ver la respuesta",
       "Nina fingía. La palabra secreta era «aeropuerto», pero ella pensó en una estación de tren.",
     ],
+    guess: "Elige una categoría e intenta adivinar la palabra secreta con una sola pista. Descubre la respuesta o saca otra pista.",
     generator: "Generador de palabras",
     category: "Categoría",
     any: "Todas las categorías",

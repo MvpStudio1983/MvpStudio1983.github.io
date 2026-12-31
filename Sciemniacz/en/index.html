@@ -53,6 +53,8 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/hero-en.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <!-- /SEO metadata -->
 </head>
 <body>
@@ -78,7 +80,9 @@
           <p class="lead">Who's Pretending? is an <a href="/Sciemniacz/en/impostor-game/">impostor word game for Android</a>. Share one phone or tablet with 3–12 players, give clues about the secret word, and vote for the impostor.</p>
           <div class="actions">
             <a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=en" rel="noopener">Get it on Google Play</a>
-            <a class="button button-secondary" href="/Sciemniacz/en/impostor-game/#quiz">Spot the impostor</a>
+            <!-- SEO play-buttons -->
+            <a class="button button-secondary" href="#quiz">Spot the impostor</a> <a class="button button-secondary" href="#generator">Random word generator</a>
+            <!-- /SEO play-buttons -->
           </div>
           <div class="pill-row" aria-label="Key features">
             <span class="pill">3–12 players</span><span class="pill">one device</span><span class="pill">quick rounds</span><span class="pill">6 languages</span>
@@ -90,6 +94,53 @@
       </div>
     </section>
 
+    <!-- SEO games -->
+    <div class="wrap home-games">
+      <section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">
+        <div class="round-heading"><h2 id="quiz-heading">Spot the impostor</h2><span class="round-count"></span></div>
+        <p>Each player gave two clues. Who only got a hint instead of the secret word?</p>
+        <div class="suspects">
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-0.png"><span><strong>Mia</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-1.png"><span><strong>Leo</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-2.png"><span><strong>Nina</strong><span class="clues"></span></span></button>
+        </div>
+        <p class="verdict" aria-live="polite" data-right="You got it!" data-wrong="Good try!"></p>
+        <a hidden class="play-round" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=en&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_en&amp;utm_content=answer">Play Who’s Pretending? · Google Play</a>
+        <div class="controls">
+          <button class="button gold" id="next-round" hidden>Next challenge</button>
+          <button class="copy-link" data-copied="Link copied">Copy challenge link</button>
+        </div>
+        <input type="text" readonly hidden aria-label="Copy challenge link">
+        <script type="application/json" id="rounds">[{"clues":["Popcorn · trailers","Curtain · applause","Screen · showtimes"],"answer":1,"explanation":"Leo bluffed. The word was “movie theater.” His hint was “show,” so he pictured a live performance."},{"clues":["Pillow · sheets","Tent · zipper","Camping · warmth"],"answer":0,"explanation":"Mia bluffed. The word was “sleeping bag.” Her hint was “bedtime,” so she pictured a bed."},{"clues":["Waves · board","Wax · balance","Snow · slopes"],"answer":2,"explanation":"Nina bluffed. The word was “surfing.” Her hint was “board,” so she thought of snowboarding."}]</script>
+      </section>
+      <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
+        <h2 id="picker-heading">Random word generator</h2>
+        <p>Pick a category and try to guess the secret word from a single hint. Reveal the answer or draw another hint.</p>
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="all">All categories</option>
+          <option value="0">Food and drinks</option>
+          <option value="1">Places</option>
+          <option value="2">Animals</option>
+          <option value="3">Everyday objects</option>
+          <option value="4">Travel and outdoors</option>
+          <option value="5">Arts and hobbies</option>
+          <option value="6">Easy words</option>
+          <option value="7">Hard words</option>
+        </select>
+        <div class="draw" aria-live="polite" aria-atomic="true">
+          <span>Hint for the impostor</span><strong id="draw-hint"></strong>
+          <div id="secret" hidden><span>Secret word</span><strong id="draw-word"></strong></div>
+        </div>
+        <div class="controls">
+          <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="Hide the word">Reveal the word</button>
+          <button class="button button-secondary" id="draw">Draw another hint</button>
+        </div>
+        <a class="all-words" href="/Sciemniacz/en/secret-word-ideas/#word-list">64 secret words with hints →</a>
+        <script type="application/json" id="word-groups">[[["Grilled cheese","Skillet"],["Banana bread","Loaf"],["Iced tea","Pitcher"],["Baked potato","Toppings"],["Waffle","Grid"],["Blueberry muffin","Wrapper"],["Pretzel","Twist"],["Peanut butter","Spread"]],[["Bookstore","Shelves"],["Bowling alley","Lane"],["Greenhouse","Glass"],["Lighthouse","Beacon"],["Farmers market","Stall"],["Theater","Curtain"],["Train station","Platform"],["Planetarium","Dome"]],[["Hummingbird","Nectar"],["Raccoon","Mask"],["Otter","River"],["Peacock","Fan"],["Firefly","Glow"],["Seahorse","Current"],["Armadillo","Armor"],["Puffin","Cliff"]],[["Flashlight","Battery"],["Colander","Holes"],["Tape measure","Inches"],["Umbrella","Handle"],["Key ring","Loop"],["Alarm clock","Snooze"],["Pencil sharpener","Shavings"],["Stapler","Paper"]],[["Sleeping bag","Zipper"],["Cable car","Suspended"],["Ferry","Ramp"],["Trail map","Legend"],["Binoculars","Focus"],["Lookout tower","Horizon"],["Campfire","Embers"],["Postcard","Stamp"]],[["Watercolor","Wash"],["Pottery wheel","Clay"],["Crossword puzzle","Grid"],["Marionette","Strings"],["Comic strip","Panels"],["Guitar","Frets"],["Kaleidoscope","Reflections"],["Choir","Harmony"]],[["Pizza","Box"],["Movie theater","Ticket"],["Beach","Towel"],["Bicycle","Chain"],["Rain","Puddle"],["Cat","Whiskers"],["Closet","Hanger"],["Ice cream","Cone"]],[["Hourglass","Sand"],["Tuning fork","Vibration"],["Eyedropper","Dose"],["Periscope","Mirror"],["Stained glass","Light"],["Fishing reel","Line"],["Loom","Thread"],["Rebus","Picture"]]]</script>
+      </section>
+    </div>
+    <!-- /SEO games -->
     <section class="section felt-section" id="how">
       <div class="wrap">
         <div class="section-head">
@@ -170,7 +221,7 @@
         <p>Mia says “check-in” and “gate.” Leo says “takeoff” and “landing.” Nina says “platform” and “tracks.” Who got a hint instead of the secret word?</p>
         <details><summary>Reveal the answer</summary><p>Nina was bluffing. The secret word was “airport,” but she pictured a train station.</p></details>
         <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=en&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_en&amp;utm_content=video">Get it on Google Play</a>
-          <a class="button button-secondary" href="/Sciemniacz/en/impostor-game/#quiz">Spot the impostor</a></div>
+          <a class="button button-secondary" href="#quiz">Spot the impostor</a></div>
       </div>
     </section>
     <section class="section section-alt" id="guides" aria-labelledby="guides-heading">

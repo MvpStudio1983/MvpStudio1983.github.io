@@ -23,6 +23,8 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
   <link rel="stylesheet" href="/Sciemniacz/styles.css?v=seo-20261208">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Qui fait semblant ?","alternateName":"Ściemniacz","url":"https://mvpstudio1983.github.io/Sciemniacz/fr/","description":"Qui fait semblant ? est un jeu de bluff pour 3 à 12 personnes. Partagez un téléphone ou une tablette Android et découvrez qui ignore le mot secret.","operatingSystem":"Android 8.0+","applicationCategory":"GameApplication","inLanguage":["pl","en","de","fr","es","it"],"image":"https://mvpstudio1983.github.io/Sciemniacz/assets/app-icon.png","offers":{"@type":"Offer","price":0},"installUrl":"https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&hl=fr"}</script>
@@ -41,11 +43,56 @@
         <div>
           <h1>Qui fait semblant ?</h1>
           <p class="lead">Qui fait semblant ? est un jeu de bluff pour 3 à 12 personnes. Partagez un téléphone ou une tablette Android et découvrez qui ignore le mot secret.</p>
-          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=fr">Google Play</a> <a class="button button-secondary" href="/Sciemniacz/fr/jeu-de-l-imposteur/#quiz">Démasquez l’imposteur</a></div>
+          <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=fr">Google Play</a> <a class="button button-secondary" href="#quiz">Démasquez l’imposteur</a> <a class="button button-secondary" href="#generator">Générateur de mots</a></div>
         </div>
         <figure class="photo-frame square-frame"><img src="/Sciemniacz/assets/app-icon.png" width="512" height="512" alt="Icône de Qui fait semblant ? avec un masque"></figure>
       </div>
     </section>
+    <div class="wrap home-games">
+      <section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">
+        <div class="round-heading"><h2 id="quiz-heading">Démasquez l’imposteur</h2><span class="round-count"></span></div>
+        <p>Chaque personne a donné deux indices. Qui a dû improviser sans connaître le mot secret ?</p>
+        <div class="suspects">
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-0.png"><span><strong>Mia</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-1.png"><span><strong>Léo</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-2.png"><span><strong>Nina</strong><span class="clues"></span></span></button>
+        </div>
+        <p class="verdict" aria-live="polite" data-right="Bien vu !" data-wrong="Raté !"></p>
+        <a hidden class="play-round" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=fr&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_fr&amp;utm_content=answer">Jouer à Qui fait semblant ? · Google Play</a>
+        <div class="controls">
+          <button class="button gold" id="next-round" hidden>Défi suivant</button>
+          <button class="copy-link" data-copied="Lien copié">Copier le lien du défi</button>
+        </div>
+        <input type="text" readonly hidden aria-label="Copier le lien du défi">
+        <script type="application/json" id="rounds">[{"clues":["Pop-corn · bande-annonce","Rideau · applaudissements","Écran · séance"],"answer":1,"explanation":"Léo bluffait. Le mot était « cinéma ». L’indice « spectacle » lui a fait penser au théâtre."},{"clues":["Oreiller · draps","Tente · fermeture éclair","Camping · chaleur"],"answer":0,"explanation":"Mia bluffait. Le mot était « sac de couchage ». L’indice « nuit » lui a fait penser à un lit."},{"clues":["Vagues · planche","Cire · équilibre","Neige · piste"],"answer":2,"explanation":"Nina bluffait. Le mot était « surf ». L’indice « planche » lui a fait penser au snowboard."}]</script>
+      </section>
+      <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
+        <h2 id="picker-heading">Générateur de mots</h2>
+        <p>Choisissez une catégorie et devinez le mot secret à partir d’un seul indice. Révélez la réponse ou tirez un nouvel indice.</p>
+        <label for="category">Catégorie</label>
+        <select id="category">
+          <option value="all">Toutes les catégories</option>
+          <option value="0">Cuisine et boissons</option>
+          <option value="1">Lieux</option>
+          <option value="2">Animaux</option>
+          <option value="3">Objets du quotidien</option>
+          <option value="4">Voyages et plein air</option>
+          <option value="5">Arts et loisirs</option>
+          <option value="6">Mots faciles</option>
+          <option value="7">Mots difficiles</option>
+        </select>
+        <div class="draw" aria-live="polite" aria-atomic="true">
+          <span>Indice pour l’imposteur</span><strong id="draw-hint"></strong>
+          <div id="secret" hidden><span>Mot secret</span><strong id="draw-word"></strong></div>
+        </div>
+        <div class="controls">
+          <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="Masquer le mot">Révéler le mot</button>
+          <button class="button button-secondary" id="draw">Tirer un autre indice</button>
+        </div>
+        <a class="all-words" href="/Sciemniacz/fr/mots-pour-le-jeu-de-l-imposteur/#liste-de-mots">64 mots secrets et leurs indices →</a>
+        <script type="application/json" id="word-groups">[[["Quiche","Moule"],["Baguette","Croûte"],["Île flottante","Crème anglaise"],["Crêpe","Poêle"],["Ratatouille","Aubergine"],["Infusion","Tasse"],["Gratin dauphinois","Four"],["Éclair au chocolat","Glaçage"]],[["Boulangerie","Fournée"],["Gare","Quai"],["Médiathèque","Emprunt"],["Patinoire","Glissade"],["Observatoire","Coupole"],["Marché aux puces","Brocante"],["Aquarium","Vitre"],["Coulisses","Rideau"]],[["Hérisson","Boule"],["Hirondelle","Migration"],["Castor","Branche"],["Grenouille","Mare"],["Hibou","Crépuscule"],["Phoque","Moustaches"],["Méduse","Dérive"],["Écureuil","Noisette"]],[["Passoire","Trous"],["Gourde","Bouchon"],["Mètre ruban","Enroulement"],["Cintre","Crochet"],["Agrafeuse","Papier"],["Ouvre-boîte","Lame"],["Télécommande","Piles"],["Boussole","Nord"]],[["Sac de couchage","Fermeture"],["Refuge de montagne","Étape"],["Télésiège","Barre"],["Pique-nique","Nappe"],["Carte postale","Timbre"],["Pédalo","Pédales"],["Sentier côtier","Falaise"],["Longue-vue","Horizon"]],[["Aquarelle","Eau"],["Marionnette","Fils"],["Chorale","Voix"],["Poterie","Argile"],["Kaléidoscope","Reflets"],["Mots croisés","Grille"],["Flûte traversière","Souffle"],["Bande dessinée","Bulles"]],[["Pizza","Boîte"],["Cinéma","Billet"],["Plage","Serviette"],["Vélo","Chaîne"],["Pluie","Flaque"],["Chat","Moustaches"],["Armoire","Cintre"],["Glace","Cornet"]],[["Sablier","Écoulement"],["Diapason","Vibration"],["Compte-gouttes","Dosage"],["Périscope","Miroir"],["Vitrail","Lumière"],["Moulinet","Fil"],["Métier à tisser","Trame"],["Rébus","Image"]]]</script>
+      </section>
+    </div>
     <article class="section section-alt"><div class="wrap prose">
       <h2>Un jeu de bluff sur un seul téléphone</h2>
       <p>Passez le téléphone à chaque personne pour qu’elle découvre sa carte à l’abri des regards. Les joueurs qui connaissent le mot donnent un indice sans le prononcer. L’imposteur essaie de se fondre dans le groupe.</p>
@@ -61,7 +108,7 @@
         <p>Mia dit « bagages » et « embarquement ». Léo dit « décollage » et « atterrissage ». Nina dit « quai » et « rails ». Qui n’a reçu qu’un indice ?</p>
         <details><summary>Voir la réponse</summary><p>Nina bluffait. Le mot secret était « aéroport », mais elle pensait à une gare.</p></details>
         <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=fr&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_fr&amp;utm_content=video">Télécharger sur Google Play</a>
-          <a class="button button-secondary" href="/Sciemniacz/fr/jeu-de-l-imposteur/#quiz">Démasquez l’imposteur</a></div>
+          <a class="button button-secondary" href="#quiz">Démasquez l’imposteur</a></div>
       </div>
     </section>
     <section class="section section-alt" id="guides" aria-labelledby="guides-heading">

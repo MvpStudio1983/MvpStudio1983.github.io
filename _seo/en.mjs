@@ -69,6 +69,7 @@ export default {
       "Reveal the answer",
       "Nina was bluffing. The secret word was “airport,” but she pictured a train station.",
     ],
+    guess: "Pick a category and try to guess the secret word from a single hint. Reveal the answer or draw another hint.",
     generator: "Random word generator",
     category: "Category",
     any: "All categories",

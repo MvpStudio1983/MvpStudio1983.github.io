@@ -53,6 +53,8 @@
   <meta property="og:image" content="https://mvpstudio1983.github.io/Sciemniacz/assets/hero-pl.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/Sciemniacz/film.css">
+  <link rel="stylesheet" href="/Sciemniacz/play.css?v=2">
+  <script defer src="/Sciemniacz/play.js?v=2"></script>
   <!-- /SEO metadata -->
 </head>
 <body>
@@ -78,7 +80,9 @@
           <p class="lead">Ściemniacz to <a href="/Sciemniacz/gra-w-impostora/">gra w impostora po polsku</a> dla 3–12 osób. Przekazujcie jeden telefon lub tablet, podawajcie skojarzenia do tajnego hasła i zagłosujcie, kto blefuje.</p>
           <div class="actions">
             <a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=pl" rel="noopener">Pobierz z Google Play</a>
-            <a class="button button-secondary" href="/Sciemniacz/gra-w-impostora/#quiz">Zgadnij, kto blefuje</a>
+            <!-- SEO play-buttons -->
+            <a class="button button-secondary" href="#quiz">Zgadnij, kto blefuje</a> <a class="button button-secondary" href="#generator">Generator haseł</a>
+            <!-- /SEO play-buttons -->
           </div>
           <div class="pill-row" aria-label="Najważniejsze cechy">
             <span class="pill">3–12 graczy</span><span class="pill">jedno urządzenie</span><span class="pill">krótkie rundy</span><span class="pill">6 języków</span>
@@ -90,6 +94,53 @@
       </div>
     </section>
 
+    <!-- SEO games -->
+    <div class="wrap home-games">
+      <section class="try-game challenge" hidden id="quiz" aria-labelledby="quiz-heading">
+        <div class="round-heading"><h2 id="quiz-heading">Zgadnij, kto blefuje</h2><span class="round-count"></span></div>
+        <p>Każda osoba podała dwa skojarzenia. Kto dostał tylko podpowiedź i musiał blefować?</p>
+        <div class="suspects">
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-0.png"><span><strong>Mia</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-1.png"><span><strong>Leo</strong><span class="clues"></span></span></button>
+          <button class="suspect" type="button"><img width="56" height="56" alt="" src="/Sciemniacz/assets/player-2.png"><span><strong>Nina</strong><span class="clues"></span></span></button>
+        </div>
+        <p class="verdict" aria-live="polite" data-right="Trafiony typ!" data-wrong="Tym razem pudło."></p>
+        <a hidden class="play-round" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=pl&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_pl&amp;utm_content=answer">Zagraj w Ściemniacza · Google Play</a>
+        <div class="controls">
+          <button class="button gold" id="next-round" hidden>Kolejna zagadka</button>
+          <button class="copy-link" data-copied="Link skopiowany">Kopiuj link do zagadki</button>
+        </div>
+        <input type="text" readonly hidden aria-label="Kopiuj link do zagadki">
+        <script type="application/json" id="rounds">[{"clues":["Popcorn · zwiastun","Kurtyna · oklaski","Ekran · seans"],"answer":1,"explanation":"Leo blefował. Hasło to „kino”, a podpowiedź „widowisko” naprowadziła go na teatr."},{"clues":["Poduszka · kołdra","Namiot · zamek","Biwak · suwak"],"answer":0,"explanation":"Mia blefowała. Hasło to „śpiwór”. Po podpowiedzi „nocleg” pomyślała o łóżku."},{"clues":["Fale · deska","Wosk · równowaga","Śnieg · stok"],"answer":2,"explanation":"Nina blefowała. Hasło to „surfing”. Podpowiedź „deska” skojarzyła jej się ze snowboardem."}]</script>
+      </section>
+      <section class="try-game picker" hidden id="generator" aria-labelledby="picker-heading">
+        <h2 id="picker-heading">Generator haseł</h2>
+        <p>Wybierz kategorię i spróbuj odgadnąć hasło na podstawie jednej podpowiedzi. Odkryj odpowiedź albo losuj dalej.</p>
+        <label for="category">Kategoria</label>
+        <select id="category">
+          <option value="all">Wszystkie kategorie</option>
+          <option value="0">Jedzenie i napoje</option>
+          <option value="1">Miejsca</option>
+          <option value="2">Zwierzęta</option>
+          <option value="3">Przedmioty</option>
+          <option value="4">Podróże i wypoczynek</option>
+          <option value="5">Szkoła i hobby</option>
+          <option value="6">Na rozgrzewkę</option>
+          <option value="7">Trudniejsze hasła</option>
+        </select>
+        <div class="draw" aria-live="polite" aria-atomic="true">
+          <span>Podpowiedź dla impostora</span><strong id="draw-hint"></strong>
+          <div id="secret" hidden><span>Tajne hasło</span><strong id="draw-word"></strong></div>
+        </div>
+        <div class="controls">
+          <button class="button gold" id="reveal" aria-controls="secret" aria-expanded="false" data-hide="Ukryj hasło">Pokaż hasło</button>
+          <button class="button button-secondary" id="draw">Losuj następne</button>
+        </div>
+        <a class="all-words" href="/Sciemniacz/hasla-do-sciemniacza/#lista-hasel">64 hasła z podpowiedziami →</a>
+        <script type="application/json" id="word-groups">[[["Gofr","Kratka"],["Pieróg","Zlepienie"],["Lemoniada","Dzbanek"],["Budyń","Gęstość"],["Pesto","Moździerz"],["Rogal","Półksiężyc"],["Ogórek kiszony","Słoik"],["Kluski śląskie","Zagłębienie"]],[["Planetarium","Kopuła"],["Piekarnia","Poranek"],["Kemping","Parcela"],["Kręgielnia","Tor"],["Garderoba teatralna","Lustro"],["Dworzec autobusowy","Stanowisko"],["Palmiarnia","Wilgoć"],["Targ staroci","Targowanie"]],[["Bóbr","Nora"],["Paw","Wachlarz"],["Sowa","Cisza"],["Foka","Wąsy"],["Jeleń","Poroże"],["Ropucha","Brodawki"],["Surkatka","Warta"],["Ważka","Staw"]],[["Spinacz","Drut"],["Termos","Korek"],["Sekator","Sprężyna"],["Taboret","Noga"],["Latarka","Bateria"],["Tarka","Oczka"],["Kłódka","Pałąk"],["Waga kuchenna","Gramy"]],[["Pamiątka","Magnes"],["Mapa papierowa","Zgięcie"],["Śpiwór","Zamek"],["Biwak","Palenisko"],["Prom samochodowy","Rampa"],["Schronisko górskie","Recepcja"],["Wyciąg krzesełkowy","Barierka"],["Kolejka wąskotorowa","Rozstaw"]],[["Długopis","Wkład"],["Modelina","Ugniatanie"],["Próba chóru","Głos"],["Akwarela","Zaciek"],["Kolaż","Wycinek"],["Puzzle","Brzeg"],["Igła do szycia","Ucho"],["Metr krawiecki","Obwód"]],[["Pizza","Pudełko"],["Kino","Bilet"],["Plaża","Ręcznik"],["Rower","Łańcuch"],["Deszcz","Kałuża"],["Kot","Wąsy"],["Szafa","Wieszak"],["Lody","Wafelek"]],[["Klepsydra","Przesypywanie"],["Kamerton","Drgania"],["Kroplomierz","Dawka"],["Peryskop","Lustro"],["Witraż","Światło"],["Kołowrotek","Żyłka"],["Krosno","Nić"],["Rebus","Obrazek"]]]</script>
+      </section>
+    </div>
+    <!-- /SEO games -->
     <section class="section felt-section" id="jak-to-dziala">
       <div class="wrap">
         <div class="section-head">
@@ -171,7 +222,7 @@
         <p>Mia mówi „odprawa” i „bramka”, Leo wybiera „start” i „lądowanie”, a Nina mówi „peron” i „tory”. Kto z nich dostał tylko podpowiedź?</p>
         <details><summary>Sprawdź odpowiedź</summary><p>Nina blefowała. Hasło to „lotnisko”, a ona pomyślała o dworcu kolejowym.</p></details>
         <div class="actions"><a class="button button-primary" href="https://play.google.com/store/apps/details?id=pl.ciemniacz.game.adult&amp;hl=pl&amp;utm_source=sciemniacz_web&amp;utm_campaign=home_pl&amp;utm_content=video">Pobierz z Google Play</a>
-          <a class="button button-secondary" href="/Sciemniacz/gra-w-impostora/#quiz">Zgadnij, kto blefuje</a></div>
+          <a class="button button-secondary" href="#quiz">Zgadnij, kto blefuje</a></div>
       </div>
     </section>
     <section class="section section-alt" id="guides" aria-labelledby="guides-heading">

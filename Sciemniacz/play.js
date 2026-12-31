@@ -1,8 +1,9 @@
 'use strict';
 
 function setupPicker(picker) {
-  // The visible tables are also the source of the draw, including translated hints.
-  const groups = Array.from(document.querySelectorAll('.word-table tbody'), body =>
+  // Home uses the same translated entries as the tables on the word-list page.
+  const data = picker.querySelector('#word-groups');
+  const groups = data?.textContent ? JSON.parse(data.textContent) : Array.from(document.querySelectorAll('.word-table tbody'), body =>
     Array.from(body.rows, row => [row.cells[0].textContent, row.cells[1].textContent]));
   const category = picker.querySelector('select');
   const reveal = picker.querySelector('#reveal');
@@ -40,6 +41,7 @@ function setupPicker(picker) {
   picker.querySelector('#draw').addEventListener('click', draw);
   draw();
   picker.hidden = false;
+  if (location.hash === '#generator') picker.scrollIntoView({ behavior: 'instant' });
 }
 
 function setupChallenge(quiz) {
@@ -56,6 +58,7 @@ function setupChallenge(quiz) {
 
   function display(index) {
     current = index;
+    quiz.querySelector('.round-count').textContent = (index + 1) + ' / ' + rounds.length;
     verdict.textContent = '';
     next.hidden = true;
     install.hidden = true;
@@ -70,8 +73,8 @@ function setupChallenge(quiz) {
 
   function openRound() {
     const requested = Number(location.hash.match(/^#quiz-(\d+)$/)?.[1]) - 1;
-    display(rounds[requested] ? requested : 0);
-    if (location.hash === '#quiz' || rounds[requested]) quiz.scrollIntoView();
+    if (rounds[requested]) display(requested);
+    if (location.hash === '#quiz' || rounds[requested]) quiz.scrollIntoView({ behavior: 'instant' });
   }
 
   choices.forEach((choice, i) => choice.addEventListener('click', () => {
@@ -99,6 +102,7 @@ function setupChallenge(quiz) {
       fallback.select();
     }
   });
+  display(0);
   quiz.hidden = false;
   openRound();
   window.addEventListener('hashchange', openRound);
@@ -106,8 +110,8 @@ function setupChallenge(quiz) {
 
 const picker = document.querySelector('.picker');
 const quiz = document.querySelector('.challenge');
-if (picker) setupPicker(picker);
 if (quiz) setupChallenge(quiz);
+if (picker) setupPicker(picker);
 
 // Only known campaign sources can replace the default website attribution.
 const source = new URLSearchParams(location.search).get('utm_source');
