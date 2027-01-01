@@ -64,6 +64,14 @@ function campaign(language, topic, placement) {
   return escape(url.href);
 }
 
+// Original localized artwork from https://play.google.com/intl/en_us/badges/static/images/badges/{lang}_badge_web_generic.png
+function playBadge(language, href, variant = '') {
+  const classes = variant ? 'play-badge ' + variant : 'play-badge';
+  return '<a ' + (variant === 'play-round' ? 'hidden ' : '') + 'class="' + classes + '" href="' + href + '">' +
+    '<img src="' + base + 'assets/google-play-' + language + '.png" width="646" height="250" alt="' +
+    escape(languages[language].promotion.get) + '"></a>';
+}
+
 function jsonLd(data) {
   return '<script type="application/ld+json">' + JSON.stringify({
     '@context': 'https://schema.org', ...data,
@@ -89,7 +97,7 @@ function metadata(language, topic) {
     '<meta name="twitter:card" content="summary_large_image">',
     ...(['home', 'roles', 'words'].includes(topic) ? [
       '<link rel="stylesheet" href="' + base + 'film.css">',
-      '<link rel="stylesheet" href="' + base + 'play.css?v=2">',
+      '<link rel="stylesheet" href="' + base + 'play.css?v=3">',
       '<script defer src="' + base + 'play.js?v=2"></script>',
     ] : []),
   ].join('\n');
@@ -132,7 +140,7 @@ function videoChallenge(language, topic) {
     '    <h2 id="video-title">' + escape(title) + '</h2>',
     '    <p>' + escape(prompt) + '</p>',
     '    <details><summary>' + escape(show) + '</summary><p>' + escape(solution) + '</p></details>',
-    '    <div class="actions"><a class="button button-primary" href="' + campaign(language, topic, 'video') + '">' + escape(copy.get) + '</a>',
+    '    <div class="actions">' + playBadge(language, campaign(language, topic, 'video')),
     '      <a class="button button-secondary" href="' + (topic === 'home' ? '' : route(language, 'roles')) + '#quiz">' + escape(copy.quiz) + '</a></div>',
     '  </div>',
     '</section>',
@@ -208,7 +216,7 @@ function challenge(language, topic = 'roles') {
       base + 'assets/player-' + i + '.png"><span><strong>' + escape(name) + '</strong><span class="clues"></span></span></button>'),
     '  </div>',
     '  <p class="verdict" aria-live="polite" data-right="' + escape(copy.correct) + '" data-wrong="' + escape(copy.miss) + '"></p>',
-    '  <a hidden class="play-round" href="' + campaign(language, topic, 'answer') + '">' + escape(copy.play) + ' · Google Play</a>',
+    '  ' + playBadge(language, campaign(language, topic, 'answer'), 'play-round'),
     '  <div class="controls">',
     '    <button class="button gold" id="next-round" hidden>' + escape(copy.next) + '</button>',
     '    <button class="copy-link" data-copied="' + escape(copy.copied) + '">' + escape(copy.copy) + '</button>',
@@ -242,7 +250,7 @@ function gameInvite(language, topic) {
     '<aside class="game-invite wrap">',
     '  <img src="' + base + 'assets/app-icon.png" alt="" width="76" height="76" loading="lazy">',
     '  <div><h2>' + escape(copy.invite) + '</h2><p>' + escape(copy.pitch) + '</p></div>',
-    '  <a class="button button-primary" href="' + campaign(language, topic, 'invite') + '">' + escape(copy.get) + '</a>',
+    '  ' + playBadge(language, campaign(language, topic, 'invite')),
     '</aside>',
   ].join('\n');
 }
@@ -258,7 +266,7 @@ function existingPage(path, language, topic) {
   html = html.replace(/<title>[^<]*<\/title>\s*<meta name="description" content="[^"]*">/,
     () => textMetadata(language, topic))
     .replace(/\n{3,}/g, '\n')
-    .replace(/styles\.css\?v=[^"]+/, 'styles.css?v=seo-20261208')
+    .replace(/styles\.css\?v=[^"]+/, 'styles.css?v=play-badges-1')
     .replace(/<link rel="icon" [^>]+>/, favicon)
     .replaceAll('href="' + app + '"', 'href="' + escape(play(language)) + '"')
     .replaceAll('"installUrl": "' + app + '"', '"installUrl": "' + play(language) + '"');
@@ -322,7 +330,7 @@ function generatedPage(language, topic) {
     '  <meta name="robots" content="index,follow,max-image-preview:large">',
     indentLines(metadata(language, topic), '  '),
     '  ' + favicon,
-    '  <link rel="stylesheet" href="' + base + 'styles.css?v=seo-20261208">',
+    '  <link rel="stylesheet" href="' + base + 'styles.css?v=play-badges-1">',
     '  ' + (home ? jsonLd(application) : jsonLd(article) + '\n  ' + jsonLd(breadcrumbs)),
     '</head>',
     '<body>',
@@ -330,7 +338,7 @@ function generatedPage(language, topic) {
     '  <header class="site-header">',
     '    <nav class="wrap nav" aria-label="' + escape(nav.main) + '">',
     '      <a class="brand" href="' + route(language, 'home') + '" aria-label="' + escape(nav.home) + '"><img class="brand-icon" src="' + base + 'assets/app-icon.png" width="44" height="44" alt=""><span>' + escape(name) + '</span></a>',
-    '      <div class="nav-links">' + topicLink(language, 'rules', nav.rules) + ' <a href="' + route(language, 'home') + '#guides">' + escape(nav.guides) + '</a> <a class="nav-download" href="' + (interactive ? campaign(language, topic, 'nav') : escape(play(language))) + '">' + escape(nav.download) + '</a></div>',
+    '      <div class="nav-links">' + topicLink(language, 'rules', nav.rules) + ' <a href="' + route(language, 'home') + '#guides">' + escape(nav.guides) + '</a> ' + playBadge(language, interactive ? campaign(language, topic, 'nav') : escape(play(language)), 'nav-download') + '</div>',
     '    </nav>',
     '  </header>',
     '  <main id="main">',
@@ -341,7 +349,7 @@ function generatedPage(language, topic) {
     '          <h1>' + escape(heading) + '</h1>',
     '          <p class="lead">' + escape(description) + '</p>',
     '          <div class="actions">' +
-      (interactive ? '' : '<a class="button button-primary" href="' + escape(play(language)) + '">Google Play</a>') +
+      (interactive ? '' : playBadge(language, escape(play(language)))) +
       (home ? ' ' + homeButtons(language) : '') +
       (showWordList ? '<a href="#' + escape(wordsNav.id) + '">' + escape(wordsNav.jump) + '</a> <a href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a>' : '') +
       (topic === 'roles' ? topicLink(language, 'words', promotion.tools) + ' ' + topicLink(language, 'rules', nav.rules) : '') + '</div>',
@@ -356,7 +364,7 @@ function generatedPage(language, topic) {
     '    <article class="section section-alt"><div class="wrap prose">',
     showWordList ? '      <h2 class="word-list-heading" id="' + escape(wordsNav.id) + '">' + escape(wordsNav.title) +
       '</h2>\n' + wordTables(wordLists, wordsNav) : '',
-    showWordList ? '      <p class="after-list"><a href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a> · <a href="' + campaign(language, topic, 'list') + '">' + escape(promotion.get) + '</a></p>' : '',
+    showWordList ? '      <p class="after-list"><a href="' + route(language, 'roles') + '#quiz">' + escape(promotion.quiz) + '</a> ' + playBadge(language, campaign(language, topic, 'list')) + '</p>' : '',
     sectionList,
     '    </div></article>',
     indentLines(navigation(language, topic), '    '),

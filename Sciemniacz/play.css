@@ -88,12 +88,14 @@
 .suspect .clues { display: block; }
 .suspect:enabled:hover, .suspect.solution { background: #175638; border-color: var(--gold); }
 .try-game .suspect:disabled { cursor: default; opacity: 1; }
-.play-round { display: block; color: var(--gold-soft); margin: .5rem 0 1rem; text-underline-offset: .22em; font-weight: 750; }
+.play-round, .after-list .play-badge { --badge-height: 42px; }
+.play-round { margin-bottom: .8rem; }
+.after-list { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; }
 .try-game .copy-link { background: transparent; padding: .6rem 0; border: 0; color: var(--gold-soft); text-decoration: underline; text-underline-offset: .22em; }
 .game-invite { display: flex; align-items: center; gap: 1.3rem; padding: 1rem 0 2.6rem; }
 .game-invite h2 { font-size: 1.4rem; margin-bottom: .35rem; }
 .game-invite p { margin: 0; color: var(--muted); line-height: 1.5; }
-.game-invite .button { margin-left: auto; flex-shrink: 0; }
+.game-invite .play-badge { margin-left: auto; flex-shrink: 0; }
 .word-table { overflow-wrap: anywhere; }
 .word-table th, .word-table td { width: 50%; }
 .section:has(.word-table) { padding-top: 1.25rem; }
@@ -103,7 +105,7 @@
   .play-grid h1 { max-width: none; }
   .game-invite { display: grid; grid-template-columns: 56px 1fr; gap: 1rem; }
   .game-invite img { height: auto; }
-  .game-invite .button { grid-column: 1 / -1; margin: 0; }
+  .game-invite .play-badge { grid-column: 1 / -1; margin: 0; justify-self: center; }
   .try-game .button { flex: 1 1 auto; }
   .breadcrumbs { display: none; }
 }
